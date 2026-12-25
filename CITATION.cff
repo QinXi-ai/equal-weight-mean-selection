@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these proofs, examples or programs."
+title: "Equal-weight mean selection in every dimension"
+type: software
+authors:
+  - family-names: Qin
+    given-names: Xi
+    affiliation: Wuhan University
+version: "3.0"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+repository-code: "https://github.com/QinXi-ai/equal-weight-mean-selection"
+url: "https://github.com/QinXi-ai/equal-weight-mean-selection/releases/tag/v3.0"
+preferred-citation:
+  type: unpublished
+  title: "Equal-weight mean selection in every dimension"
+  authors:
+    - family-names: Qin
+      given-names: Xi
+      affiliation: Wuhan University
+  year: 2026
+  version: "3.0"
+  doi: "10.5281/zenodo.25623809"
+  url: "https://doi.org/10.5281/zenodo.25623809"

@@ -1,0 +1,20 @@
+PASS small 6 profile 4624 small 167 volume 1287/64000
+PASS rectangle R6-partition5 profile 15257 axis 1131 cells 31 ratio 999914
+PASS rectangle R6-partition6 profile 29915 axis 2184 cells 38 ratio 999988
+PASS rectangle R6-edge7 profile 4244 axis 6522 cells 45 ratio 999998
+PASS rectangle R6-edge9 profile 16305 axis 6238 cells 23 ratio 999996
+PASS rectangle R6-joint1 profile 2242 axis 8784 cells 14 ratio 1000000
+PASS band 6 original 151 covered 151 overlap 0 residual 0 profile leaves 67963 axis leaves 24859
+PASS small 7 profile 1769 small 2154 volume 2469/10000
+PASS rectangle R7-polyfast4 profile 1086 axis 2302 cells 4 ratio 999877
+PASS rectangle R7-many12 profile 7736 axis 2036 cells 18 ratio 999915
+PASS rectangle R7-many13 profile 6647 axis 2102 cells 18 ratio 999982
+PASS rectangle R7-many11 profile 14354 axis 2197 cells 43 ratio 999995
+PASS rectangle R7-many9 profile 3820 axis 2376 cells 80 ratio 999978
+PASS rectangle R7-polyfast7 profile 3681 axis 639 cells 88 ratio 999858
+PASS rectangle R7-polyfast8 profile 3548 axis 288 cells 87 ratio 998952
+PASS band 7 original 338 covered 338 overlap 0 residual 0 profile leaves 40872 axis leaves 11940
+PASS preflight review_band67_bridge1.json files 72 jobs 14
+BEGIN replay R7-many9 python -B -u review_band7_mix.py 7.25 7.5 .7578 .781 .0065 .185 .29 54 6000 many
+PASS replay R7-many9 stable lines 9
+PASS full requested replay 1 ['R7-many9']

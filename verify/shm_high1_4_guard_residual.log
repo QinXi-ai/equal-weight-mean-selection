@@ -1,0 +1,16 @@
+PASS scalar constants 27000 V< 268/25 U> 179/200 T> 405 C> 270 small-variance B upper 1065228823/250000000000
+PASS root and water boxes 110 depth 10 area 1/45
+PASS residual boxes 1460 excluded 353 depth 14 volume 147950677/18000000
+M <= 67824435 / 1000000
+activation <= 850017 / 1000000
+eps <= 423706 / 1000000
+epsA <= 518574 / 1000000
+small <= 121801 / 1000000
+Lam <= 1108383 / 1000000
+R <= 292729 / 1000000
+energy <= 837122 / 1000000
+kdy <= 16926 / 1000000
+dz <= 791205 / 1000000
+ratio <= 999914 / 1000000
+inv_k <= 5699 / 1000000
+inv_S <= 6167 / 1000000

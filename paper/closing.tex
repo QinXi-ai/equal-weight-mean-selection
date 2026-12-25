@@ -1,0 +1,33 @@
+\section{What the formula does and does not determine}\label{sec:closing}
+
+The search gives the sharp ratio for all $d,n$. For $d\ge4$ and
+$n\ge2$ it also lists every worst population up to similarity.
+Finding an optimal selection for a given large dataset is a separate
+computational problem.
+
+For constant predictors with $m$ response coordinates, Question~3
+of~\cite{open} has ratio $F(m,n)$. This also gives a lower bound for
+general linear prediction. With identical nonzero features, least squares
+predicts the selected response mean at the common feature vector.
+
+The equality classification also explains a distinction between a
+maximum and a supremum. In nine dimensions the size of a dataset can
+permit or prevent exact equality. In eight dimensions, with the same
+budget, no size permits it. The next quantitative question is how
+close a prescribed size can come, especially when the optimal masses
+are irrational. The two nonnegative terms in~\eqref{eq:deficit}
+separate a change of average mass from the spread among the tails in
+the auxiliary geometry. A global estimate for arbitrary near-optimal
+datasets would require further control of their geometry.
+
+\paragraph{Proof materials.}
+The \href{https://github.com/QinXi-ai/equal-weight-mean-selection/releases/tag/v3.0}{GitHub release (v3.0)}
+contains the sources, offline calculator, mathematical notes and
+verification records. See \texttt{README.md} to replay Appendix~\ref{app:worked}
+and projection batch~8 with the Python standard library.
+
+\paragraph{Status and assistance.}
+This research preprint has not been formalized in a proof assistant.
+OpenAI's ChatGPT and Codex assisted with derivations, checks, code
+and exposition. The upper bound and the equality classification use
+Sun~\cite[Theorem~1.2]{sun}.

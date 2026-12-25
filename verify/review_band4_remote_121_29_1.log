@@ -1,0 +1,77 @@
+ranked triangle vertices
+signed common regression penalty
+integer initial conditions and U/b regression
+small-count clique and signed coordinate cap
+integer-sector Bernstein restriction
+integer pairs 1 [(121, 29)]
+integer adjacent bounds 93/121 3842975257/5000000000 265032777/10000000000 102137361/200000000
+joint integer amplitude and variance 38822481421512265421/25000000000000000000 22736/14641
+mean-zero residual reciprocal bound
+sign restricted amplitude and positive edge energy
+separate regression directions
+two-sided exceptional mass and signed regression
+one-sided weighted cap
+centered edge norm and signed extremes
+one high label, integer lower limit
+outcome dependent amplitude
+joint subdivision with signed shift 8 R4
+centred edge and finite k
+half-grid radius and chi partition 0
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+target 121 29 2473/500 49461/10000 337419531/400000000 8435829383/10000000000 93/121 3842975257/5000000000 5722760331/5000000000
+PASS preliminary 121 29 theta 1188524591/5000000000 sigma 4411157027/10000000000 J 2498683577/10000000000
+PASS fixed water (121, 29) leaves 62 excluded 11 depth 8 length 2
+outward millionths {'T': 578125, 'C': 171900, 'U': 452582, 'H': 312737, 'b': 768595, 'kap': 510677, 'g': 303417, 'pair': 118566, 'tau': 338427, 'sig': 303417, 'defect': 433572, 'e': 883571, 'peak': 7411472, 'V': 3845483, 'beta': 26505, 'eta': 231400, 'ell': 139157, 'Tup': 976808, 'G': 166862, 'Gmin': 65644, 'S': 607822, 'floorG': -82947, 'tcap': 275895, 'x': 843549, 'z': 843583, 'etaR': 1144553, 'scale': 4000000}
+PASS small 2473/500 49461/10000 337419531/400000000 8435829383/10000000000 4/25 37/200 29/100 e 943665159/2000000000 leaves 34 excluded 11 depth 13 volume 54321449/26094304640000000 k 26/125 H 6042179507/3906250000
+outward millionths {'T0': 2414618, 'M/T': 829267, 'W/D': 778123, 'goal minimum': 779686, 'ratio': 997996}
+sector constants {'e': mpq(943665159,2000000000), 'defect': mpq(88618123,5000000000), 'Tmin': mpq(226281973,16000000), 'T0 crude': mpq(583388623,312500000), 'f0': mpq(9,50), 'limit': mpq(63,100)}
+BEGIN axis 2473/500 49461/10000 337419531/400000000 8435829383/10000000000 1/80 37/200 29/100 mean precheck seconds 0.16
+region (mpq(0,1), mpq(340374996589427561,61157290000000000), mpq(0,1), mpq(943665159,2000000000), mpq(0,1), mpq(1,1), mpq(1099886521716229283,6250000000000000000), mpq(13115477353,25600000000))
+progress 500 217 24 volume 0.0041764 seconds 8.39 Counter({'precision': 408, 'spread': 47, 'k': 32, 'act': 15, 'eps': 6, 'P': 5, 'small': 2})
+progress 1000 363 24 volume 0.0047379 seconds 16.78 Counter({'precision': 891, 'spread': 53, 'k': 38, 'act': 16, 'eps': 6, 'P': 5, 'small': 2})
+progress 1500 402 24 volume 0.0055542 seconds 27.33 Counter({'precision': 1354, 'spread': 70, 'k': 48, 'act': 21, 'eps': 7, 'P': 5, 'small': 4})
+progress 2000 561 24 volume 0.0059502 seconds 35.09 Counter({'precision': 1841, 'spread': 77, 'k': 54, 'act': 25, 'eps': 7, 'P': 5, 'small': 4})
+progress 2500 721 25 volume 0.0061311 seconds 41.95 Counter({'precision': 2325, 'spread': 86, 'k': 59, 'act': 26, 'eps': 8, 'P': 5, 'small': 5})
+progress 3000 988 25 volume 0.0066085 seconds 48.41 Counter({'precision': 2796, 'spread': 102, 'k': 69, 'act': 28, 'eps': 9, 'P': 5, 'small': 5})
+progress 3500 1126 25 volume 0.006928 seconds 55.86 Counter({'precision': 3277, 'spread': 108, 'k': 77, 'act': 32, 'eps': 9, 'small': 7, 'P': 5})
+progress 4000 1242 25 volume 0.0071262 seconds 63.36 Counter({'precision': 3758, 'spread': 115, 'k': 88, 'act': 33, 'eps': 10, 'small': 7, 'P': 5})
+progress 4500 1523 25 volume 0.0120144 seconds 70.29 Counter({'precision': 4177, 'spread': 157, 'k': 113, 'act': 40, 'eps': 11, 'small': 9, 'P': 5})
+progress 5000 1636 25 volume 0.020813 seconds 80.09 Counter({'precision': 4582, 'spread': 181, 'k': 133, 'act': 79, 'eps': 17, 'small': 12, 'P': 5})
+progress 5500 1799 25 volume 0.0325623 seconds 90.05 Counter({'precision': 4966, 'spread': 205, 'k': 181, 'act': 112, 'eps': 21, 'small': 19, 'P': 6})
+progress 6000 1964 25 volume 0.0472488 seconds 101.32 Counter({'precision': 5296, 'k': 254, 'spread': 228, 'act': 178, 'small': 24, 'eps': 24, 'P': 8})
+progress 6500 2212 25 volume 0.2713013 seconds 109.99 Counter({'precision': 5651, 'k': 299, 'spread': 267, 'act': 215, 'small': 30, 'eps': 26, 'P': 19})
+progress 7000 2440 25 volume 0.5044403 seconds 118.52 Counter({'precision': 6061, 'k': 328, 'spread': 312, 'act': 231, 'small': 31, 'eps': 26, 'P': 19, 'energy': 3})
+progress 7500 2458 25 volume 0.505703 seconds 131.52 Counter({'precision': 6546, 'k': 331, 'spread': 320, 'act': 233, 'small': 31, 'eps': 26, 'P': 19, 'energy': 3})
+progress 8000 2622 25 volume 0.5117369 seconds 142.69 Counter({'precision': 7021, 'k': 346, 'spread': 333, 'act': 233, 'small': 31, 'eps': 26, 'P': 19, 'energy': 5})
+progress 8500 2700 25 volume 0.5173645 seconds 155.27 Counter({'precision': 7492, 'k': 351, 'spread': 348, 'act': 233, 'small': 31, 'eps': 26, 'P': 19, 'energy': 9})
+progress 9000 2862 25 volume 0.521574 seconds 165.58 Counter({'precision': 7980, 'spread': 355, 'k': 351, 'act': 233, 'small': 31, 'eps': 26, 'P': 19, 'energy': 15})
+progress 9500 2987 27 volume 0.5223192 seconds 172.9 Counter({'precision': 8480, 'spread': 355, 'k': 351, 'act': 233, 'small': 31, 'eps': 26, 'P': 19, 'energy': 15})
+progress 10000 3148 27 volume 0.5281219 seconds 181.49 Counter({'precision': 8964, 'spread': 362, 'k': 351, 'act': 233, 'small': 31, 'eps': 26, 'energy': 22, 'P': 19})
+progress 10500 3284 27 volume 0.5303535 seconds 189.83 Counter({'precision': 9463, 'spread': 362, 'k': 351, 'act': 233, 'small': 31, 'eps': 26, 'energy': 24, 'P': 19})
+progress 11000 3295 27 volume 0.5344696 seconds 205.44 Counter({'precision': 9931, 'spread': 365, 'k': 364, 'act': 246, 'small': 32, 'eps': 26, 'energy': 26, 'P': 19})
+progress 11500 3308 27 volume 0.551178 seconds 217.61 Counter({'precision': 10393, 'k': 381, 'spread': 373, 'act': 252, 'small': 32, 'energy': 32, 'eps': 26, 'P': 19})
+progress 12000 3521 27 volume 0.7614136 seconds 226.2 Counter({'precision': 10845, 'spread': 405, 'k': 391, 'act': 252, 'energy': 33, 'small': 32, 'eps': 27, 'P': 19, 'anchor': 2})
+progress 12500 3697 27 volume 0.7717762 seconds 234.66 Counter({'precision': 11339, 'spread': 408, 'k': 391, 'act': 252, 'energy': 40, 'small': 32, 'eps': 27, 'P': 19, 'anchor': 2})
+progress 13000 3871 27 volume 0.7779083 seconds 241.4 Counter({'precision': 11835, 'spread': 408, 'k': 391, 'act': 252, 'energy': 42, 'small': 32, 'eps': 27, 'P': 19, 'anchor': 2})
+progress 13500 3965 27 volume 0.7839355 seconds 248.85 Counter({'precision': 12326, 'spread': 413, 'k': 393, 'act': 252, 'energy': 42, 'small': 32, 'eps': 27, 'P': 19, 'anchor': 2})
+PASS joint axis verification leaves 13830 excluded 3996 depth 27 volume 337602797783786574496150139587716598218403029/382233062500000000000000000000000000000000000
+outward millionths {'M': 10989633, 'act': 0, 'eps': 445157, 'anchor': 694329, 'small': 587770, 'W': 2300157, 'Lam': 1736764, 'R': 448501, 'X': 369558, 'energy': 728554, 'kdy': 688475, 'dz': 2150779, 'ratio': 1000000, 'ik': 250000, 'iS': 294495}
+END axis 2473/500 49461/10000 337419531/400000000 8435829383/10000000000 1/80 37/200 29/100 mean passed True seconds 254.26
+cache CacheInfo(hits=73787, misses=1946, maxsize=2048, currsize=1946) CacheInfo(hits=1068320, misses=13465, maxsize=8192, currsize=8192) CacheInfo(hits=1318512, misses=16785, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=73377, misses=2356, maxsize=12000, currsize=2356)
+envelope cache CacheInfo(hits=62376, misses=2080, maxsize=16384, currsize=2080)
+chi counts Counter()
+centred edge counts Counter({'calls': 174065, 'passed': 83688})
+signed checks Counter({'considered': 20176, 'residual': 4829, 'negative': 749})
+weight checks Counter({'calls': 181722, 'passed': 14466})
+one-sided cap checks Counter()
+two-sided mass counts Counter({'filtered': 64829})
+direction checks Counter({'choices': 455096, 'asymmetric': 178894, 'strict W': 38852})
+sign checks Counter({'calls': 78806, 'positive': 14739, 'passed': 2895})
+residual moment checks Counter({'considered': 104304})
+finite profile rows Counter({'rows': 19428, 'empty': 198})
+small-count clique checks Counter({'considered': 74755, 'signed': 101, 'plain': 49})
+initial profile counts Counter({'calls': 27659, 'infeasible': 60})
+regression penalty counts Counter({'calls': 56905, 'improved': 56894})
+joint integer geometry counts Counter({'initial gain': 27550, 'rows': 19230, 'upper gain': 19230, 'floor active': 18179})
+triangle counts Counter({'options': 455096, 'trials': 89633, 'requests': 56887, 'success': 56232})

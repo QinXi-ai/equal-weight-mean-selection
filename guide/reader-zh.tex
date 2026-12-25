@@ -1,0 +1,492 @@
+% XeLaTeX, three passes. Keep build output outside the proof archive.
+\documentclass[UTF8,scheme=plain,fontset=fandol,zihao=-4,a4paper]{ctexart}
+\usepackage[a4paper,left=25.5mm,right=25.5mm,top=26mm,bottom=25mm,
+ headheight=24pt,headsep=6mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,tikz,fancyhdr}
+\usepackage[unicode,bookmarksnumbered=true,colorlinks=true,
+ pdftitle={从九维选四点读懂均值选择},
+ pdfauthor={Xi Qin},pdfsubject={等权均值选择的最坏损失与等号情形 · 中文导读}]{hyperref}
+\usepackage{bookmark}
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf,Ligatures=NoCommon]
+\definecolor{ink}{HTML}{182A3A}
+\definecolor{teal}{HTML}{08665F}
+\definecolor{sea}{HTML}{B3D9D0}
+\definecolor{mute}{HTML}{445D70}
+\definecolor{faint}{HTML}{EAF3F6}
+\definecolor{rule}{HTML}{B4C9D1}
+\definecolor{copper}{HTML}{934422}
+\hypersetup{linkcolor=teal,urlcolor=teal}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\keytext}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\hair}{\par\noindent{\color{rule}\rule{\linewidth}{.5pt}}\par}
+\newcommand{\heading}[1]{\par\vspace{2.7mm}\noindent{\sffamily\bfseries\large\color{teal}#1}\par\nobreak\vspace{.4mm}}
+\newcommand{\start}[3]{\clearpage\phantomsection\pdfbookmark[1]{#2}{#1}\label{#1}%
+ \noindent{\sffamily\bfseries\small\color{teal}#3}\par\vspace{1.2mm}%
+ \noindent{\sffamily\bfseries\color{ink}\fontsize{21}{27}\selectfont #2\par}\vspace{3mm}}
+\newcommand{\footnoteentry}[1]{\par\vfill\noindent{\color{rule}\rule{\linewidth}{.5pt}}\par\nobreak%
+ \noindent{\small\color{mute}#1\par}}
+\newcommand{\nextpage}[2]{\noindent\hyperref[#1]{#2}\hfill\textcolor{teal}{\pageref*{#1}}\par}
+\newcommand{\cmd}[1]{\par\vspace{1.4mm}\noindent\begingroup\setlength{\fboxsep}{2mm}%
+ \colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\ttfamily\small\color{ink}\detokenize{#1}}}%
+ \endgroup\par\vspace{1.4mm}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height .45pt\hfill}}
+\fancyhead[L]{\small\sffamily\color{mute}\hyperref[open]{等权均值选择}\quad 中文导读}
+\fancyhead[R]{\small\sffamily\color{mute}COLT 2025\quad 问题一}
+\fancyfoot[L]{\footnotesize\sffamily\color{mute}Xi Qin\quad 版本 3.0}
+\fancyfoot[R]{\footnotesize\sffamily\color{mute}\thepage\enspace / \pageref*{end}}
+\fancypagestyle{title}{\fancyhf{}\renewcommand{\headrule}{}%
+\fancyfoot[L]{\footnotesize\sffamily\color{mute}Xi Qin\quad 武汉大学\quad 2026 年 12 月 25 日}
+\fancyfoot[R]{\footnotesize\sffamily\color{mute}\thepage\enspace / \pageref*{end}}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2pt plus .4pt}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.26}
+\linespread{1.26}
+\raggedbottom
+\begin{document}
+\color{ink}
+\thispagestyle{title}
+\pdfbookmark[1]{从九维选四点读懂均值选择}{title}\label{open}
+\noindent{\sffamily\bfseries\color{teal}COLT 2025\quad 回归中的数据选择\quad 问题一}\par
+\vspace{3mm}
+\noindent{\sffamily\bfseries\fontsize{25}{32}\selectfont 从九维选四点读懂均值选择\par}
+\vspace{4mm}
+\noindent 你看得到全部数据，学生却只能收到四个点。他把这四个点加起来除以四，预测所有样本。你可以挑同一个点好几次。最不利的数据，究竟能让他的平方损失多出多少？
+
+\heading{在九维，答案恰好是六分之一}
+如果随机独立地抽四次，平均要多付四分之一。仔细挑选，总能把增加的部分压到六分之一以内。下面两份数据恰好让你用尽这份余量。
+
+\begin{center}
+\begin{tikzpicture}[x=.0099\linewidth,y=1mm,font=\sffamily\small]
+ \node[anchor=west,inner sep=0] at (0,32) {第一份数据有十个等重顶点};
+ \node[anchor=east,inner sep=0,text=mute] at (100,32) {选四个不同的点};
+ \foreach \i in {0,...,9}{
+  \filldraw[fill=sea,draw=white,line width=.8pt] ({10*\i},19) rectangle ({10*\i+10},28);
+  \node at ({10*\i+5},23.5) {$1/10$};
+ }
+ \node[anchor=west,inner sep=0] at (0,10) {第二份数据里，一个点占三份};
+ \node[anchor=east,inner sep=0,text=mute] at (100,10) {这个点要选一到两次};
+ \fill[teal] (0,-3) rectangle (25,6);
+ \node[white] at (12.5,1.5) {锚点 $3/12$};
+ \foreach \i in {0,...,8}{
+  \filldraw[fill=sea,draw=white,line width=.8pt] ({25+75*\i/9},-3) rectangle ({25+75*(\i+1)/9},6);
+  \node at ({25+75*(\i+.5)/9},1.5) {$1/12$};
+ }
+\end{tikzpicture}
+\end{center}
+\noindent{\small\color{mute}条宽表示原数据中每个位置出现的频率。第一份数据的点两两等距。第二份中，锚点离其余各点更近。第 3 页会算出两份数据的最优损失。}
+
+\heading{少一维会发生什么}
+把九维换成八维，依旧选四个点，最坏损失比变为
+\[
+  \frac{623-3\sqrt{89}}{512}=1.16151964\ldots
+\]
+有趣的是，每份有限数据都能做得更好。这个数仍然是统一上界，因为可以造出一列数据，任意逼近它。理解这个区别，需要知道取等时每个点应占多少份。
+
+\vfill
+\hair
+\noindent{\sffamily\bfseries\color{mute}这份导读可以按问题跳读}\par\vspace{1mm}
+\noindent\begin{minipage}[t]{.47\linewidth}\small
+\nextpage{loss}{损失比怎样换成计数误差}
+\nextpage{pay}{亲手算出两次 $7/6$}
+\nextpage{root}{二次方程从哪里来}
+\nextpage{ub}{为什么能管住任意数据}
+\nextpage{eq}{等号为什么锁定形状}
+\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\small
+\nextpage{size}{八维为什么差一点}
+\nextpage{ties}{两个分支何时并列}
+\nextpage{law}{读懂一行计算证书}
+\nextpage{cover}{怎样核对一张无穷表}
+\nextpage{replay}{从哪条复算命令开始}
+\end{minipage}
+\start{loss}{先把预测的代价分成两笔}{01\quad 问题与记号\qquad 英文稿第 1、2 节}
+假设只给学生一个数，让他预测整班同学的身高。即使他知道全班平均身高，也不可能同时猜中每个人。他不可避免地要付出的代价，就是身高的方差。若他猜的数偏离了平均值，才会多付第二笔。
+
+\heading{平均值已经把第一笔降到了最低}
+每个不同的位置记为 $v_i$，出现频率为 $\pi_i$。记总体均值为 $\mu=\sum_i\pi_i v_i$，方差为 $V=\sum_i\pi_i\norm{v_i-\mu}^2$。把学生的预测记作 $a$。展开平方，交叉项由于居中而消失，于是
+\[
+ \underbrace{\sum_i\pi_i\norm{v_i-a}^2}_{\text{实际损失}}
+ =\underbrace{V}_{\text{知道均值也得付}}
+ +\underbrace{\norm{a-\mu}^2}_{\text{只拿到样本而多付}} .
+\]
+以下设 $V>0$。所有点都相同时，一次就能猜中。原问题关心的是实际损失除以 $V$。对每份数据先选最好的 $n$ 个点，再在所有数据上取上确界，就得到总损失比 $F(d,n)$。多付的比例记作 $C(d,n)=F(d,n)-1$。
+
+\heading{为什么要先数次数}
+如果能分配小数次，最自然的做法是把位置 $i$ 选 $x_i=n\pi_i$ 次，这样恰好还原原均值。实际只能给每个位置非负整数次数 $K_i$，还得保证总和为 $n$。设 $X$ 的各列就是这些位置。先算总和的误差，最后再除以 $n$，便有
+\[
+ a-\mu=\frac{X(K-x)}{n},\qquad
+ \frac{\norm{a-\mu}^2}{V}
+    =\frac{1}{n}\,\frac{\norm{X(K-x)}^2}{nV}.
+\]
+这就是正文里三个数之间的换算。最后一列都指同一个例子。
+
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+量 & 它回答的问题 & 九维选四点\\
+\midrule
+$F$ & 总损失是原来的多少倍 & $7/6$\\
+$C=F-1$ & 多付的部分占原来的多少 & $1/6$\\
+$b=nC$ & 改用次数计算后的最坏常数 & $2/3$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\heading{从两个位置开始}
+把点放在数轴的 $0$ 和 $1$，让 $1$ 占 $1/(2n)$。它的目标次数正好是 $1/2$。选零次或一次一样好。把误差 $1/(4n^2)$ 除以方差 $(2n-1)/(4n^2)$，便得到 $C$ 的下界 $1/(2n-1)$。高维构造沿用的就是这一步，让两个整数选择同样好。
+
+\footnoteentry{独立抽样的均值误差期望为 $V/n$。所以总能找到一种选法使总损失比至多为 $1+1/n$。知道了所有数据，通常还能选得更好。}
+
+\start{pay}{两份数据，怎么算出同一个答案}{02\quad 一个可以手算的例子\qquad 英文稿第 2.1、2.4 节}
+把十个位置中的一个平移到原点，称为锚点。其余九个称为尾点。固定尾点间的距离平方为 $2$，每个尾点到锚点的距离平方为 $1+\rho$。向量内积由距离决定，所以九个尾点的 Gram 矩阵为 $G=I+\rho\one\one^\top$。
+
+\heading{先决定有几个名额给尾点}
+每个尾点的目标次数都是 $t$。实际次数记作 $k_i$，合计 $q$，余下的 $4-q$ 次都给锚点。总和的平方误差等于
+\begin{align*}
+ E(k)&=(k-t\one)^\top G(k-t\one)\\
+ &=\underbrace{\sum_i k_i(k_i-1)}_{\text{重复尾点的代价}}
+   +\underbrace{9t^2+(1-2t)q+\rho(q-9t)^2}_{\text{只由尾点总数决定}} .
+\end{align*}
+第一项非负，选不同尾点就能让它消失。四个名额至多需要四个尾点，九个足够。第二项只剩五种可能，可以直接列完。
+
+\begin{center}
+\begin{tabular*}{.985\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+最小的 $E(k)$ & $q=0$ & $q=1$ & $q=2$ & $q=3$ & $q=4$\\
+\midrule
+等重，$t=2/5,\ \rho=1$ & $72/5$ & $42/5$ & $22/5$ &
+ \textcolor{teal}{$\mathbf{12/5}$} & \textcolor{teal}{$\mathbf{12/5}$}\\
+一重九轻，$t=1/3,\ \rho=1/3$ & $4$ & $8/3$ &
+ \textcolor{teal}{$\mathbf{2}$} & \textcolor{teal}{$\mathbf{2}$} & $8/3$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+第一行中，锚点与其他点的地位完全相同。第二行中，最好选两到三个不同的尾点，余下的名额给锚点。下图每格占一个名额，浅色格代表不同的尾点。
+\begin{center}
+\begin{tikzpicture}[x=.0098\linewidth,y=1mm,font=\sffamily\small]
+ \foreach \x/\q/\m in {0/2/2,53/3/1}{
+  \node[anchor=west,inner sep=0] at (\x,14) {$q=\q$，锚点选 $\m$ 次};
+  \foreach \j in {1,...,4}{
+   \pgfmathtruncatemacro{\k}{\j-\m}
+   \ifnum\j>\m
+    \filldraw[fill=sea,draw=white,line width=1pt] ({\x+11*\j-11},0) rectangle ({\x+11*\j},9);
+    \node at ({\x+11*\j-5.5},4.5) {$v_{\k}$};
+   \else
+    \filldraw[fill=teal,draw=white,line width=1pt] ({\x+11*\j-11},0) rectangle ({\x+11*\j},9);
+    \node[white] at ({\x+11*\j-5.5},4.5) {$0$};
+   \fi
+  }
+ }
+\end{tikzpicture}
+\end{center}
+
+\heading{还要把方差除回来}
+计数尺度的方差为 $4V=9t(1-t/4)+9\rho t(1-9t/4)$。两份数据分别给出 $18/5$ 和 $3$。除以 $4\cdot(4V)$ 才是多付的比例。于是
+\[
+ 1+\frac{12/5}{4\cdot18/5}=\frac76,
+ \qquad
+ 1+\frac{2}{4\cdot3}=\frac76 .
+\]
+\footnoteentry{到这一步，我们已经证明最坏损失比至少是 $7/6$。还须证明任意九维数据都能选到不超过这个值的四个点。第 5 页和第 9 页分别介绍两种证法。}
+
+\start{root}{为什么每个候选值只需求一个二次根}{03\quad 从例子推到一般公式\qquad 英文稿第 2.1 至 2.3 节}
+刚才两行都有两个相邻的最优整数。记较大的那个为 $p$。现在把尾点数换成 $d$，总名额换成 $n$。暂时只研究这种对称形状，问一重多轻的数据最难可以有多难。
+
+\heading{第一步，让相邻两层打平}
+让 $q=p-1$ 和 $q=p$ 的误差相等，两式相减给出
+\[
+  1-2t=\rho(2dt-2p+1).
+\]
+所以选定 $t$ 就知道 $\rho$。令 $L=2dt-2p+1$，在 $0<t<1/2$、$L>0$、$dt<n$ 的区间上工作。把共同的最小误差记为 $N$，把 $nV$ 记为 $V_c$。展开便有
+\[
+ N=dt^2+\rho\big[(dt)^2-p(p-1)\big],\qquad
+ V_c=dt(1-t/n)+\rho dt(1-dt/n).
+\]
+
+\heading{第二步，让上界刚好碰到最大值}
+想判断 $N/V_c$ 是否始终不超过 $B$，可以看 $L(N-BV_c)$ 的符号。代入 $\rho=(1-2t)/L$，分母消去。记 $D=d-2p+1$，$H=dB+p$，得到
+\[
+ \underbrace{d[(1+B/n)D-2B(d-1)]}_{\text{二次项系数}}t^2
+          +2(p-1)Ht-p(p-1).
+\]
+常数项和一次项已经确定。若把二次项配到恰好，整个式子就会变为
+\[
+                 -\frac{p-1}{p}(Ht-p)^2 .
+\]
+它总是不大于零，而且在 $t=p/H$ 处恰好等于零。只需比较二次项系数，就得到关于 $B$ 的方程
+\[
+       (2-1/n)B-1=\frac{(p-1)(dB-p)^2}{pd(d-2p+1)} .
+\]
+
+\heading{第三步，在有限个候选值中取最大}
+若 $n=1$，答案是 $2$。若 $n\ge2$，先取两点给出的 $b_1=n/(2n-1)$。对每个 $2\le p\le\min(n,\lfloor d/2\rfloor)$，取上式的较小根 $b_p$。英文稿验证它落在 $(b_1,(d+1-p)/d]$，且相切点满足上面的三个限制。最终答案为
+\[
+ \boxed{\displaystyle F(d,n)=1+\frac{\max_p b_p}{n}} .
+\]
+\footnoteentry{这里先猜出好例子，再直接验证误差分解。把一般数据的上界证明补上后，才能断定这些候选值已经穷尽答案。}
+\start{ub}{任意数据都逃不过这个上界吗}{04\quad 借助球面舍入的短证明\qquad 英文稿第 3 节}
+最容易踩的陷阱，是先假定最坏数据一定长得对称。下面从完全任意的数据开始。对称性要到讨论等号时才会出现。
+
+\heading{把位置减到最多 $d+1$ 个}
+固定原来的均值，允许改变每个位置的权重。在所有这样的分配中，找一个使方差最小的顶点解。固定均值后，方差只差一个常数就是二阶矩，因此这是线性规划。只要正权位置存在仿射依赖，就可以沿依赖方向作正反两次微调，不会是顶点。
+
+这样最多留下 $d+1$ 个仿射无关的位置。可选的位置变少，最佳误差不会下降。分母方差却可能变小。于是只须管住这样的单纯形。若方差降到零，原来的均值本来就能直接选到。正文还给出了最坏单纯形存在的紧致性论证。
+
+\heading{舍入哪个向量}
+把最坏单纯形的外接球平移、缩放成单位球，顶点组成矩阵 $Y$。目标次数为 $x$，记真正的最坏常数为 $B=nC(d,n)$。所有最佳选择中能找到一个概率分布，使它的平均次数 $m$ 满足
+\[
+                 Ym=(1+B/n)Yx .
+\]
+理由是，在最坏点同时扰动权重和形状，不能让所有最佳选法都变差。取这些选法的梯度的一个凸组合，使其为零，就得到这一个分布。
+
+\heading{把同一个均值代入两条界}
+对于任何平均次数为 $m$ 的合法随机选法，展开平方并代入刚才的关系可得
+\[
+ \E\norm{Y(K-m)}^2+\frac{B}{n+B}\norm{Ym}^2
+  =\E\norm{Y(K-x)}^2+\frac{B}{n}\norm{Yx}^2\ \ge Bn .
+\]
+记候选最大值为 $b_*=\max_p b_p$。Qian Sun 的球面相邻舍入定理保证，至少有一种平均次数为 $m$ 的选法满足
+\[
+ \E\norm{Y(K-m)}^2+\frac{b_*}{n+b_*}\norm{Ym}^2\le b_*n .
+\]
+若 $B>b_*$，两式左端的差严格小于右端的差 $n(B-b_*)$，因为 $\norm{Ym}\le n$。矛盾。所以 $B=b_*$。关键在于对最佳选法的均值 $m$ 做舍入，它可以偏离原数据给出的 $x$。
+
+\footnoteentry{外部结果见 Qian Sun 的\href{https://doi.org/10.5281/zenodo.25606761}{定理 1.2}。该文与 Mingyuan Gao 的\href{https://doi.org/10.5281/zenodo.25588802}{同期预印本}也给出全参数数值。第 9 页用九维例子说明如何用有理数证书直接验证上界，第 10 页解释覆盖范围。}
+
+\start{eq}{达到等号的数据，为什么只剩这些形状}{05\quad 从一个标量等号到整张矩阵\qquad 英文稿第 4 节}
+以下限于 $d\ge4$、$n\ge2$。先合并坐标相同的点，把平移、旋转、反射、统一缩放和换名视为同一个构型。给定维数和预算，最坏分布至多有两种。这里只讲证明里起决定作用的三步。
+
+\heading{一份分布必须同时满足两个要求}
+第 5 页用到的分布还满足
+\[
+ M=\E[(K-x)(K-x)^\top]=bQ(x),\qquad
+ Q(x)=\diag x-xx^\top/n,\quad b=nC(d,n).
+\]
+这是改变形状得到的条件。我们还希望每个计数只在它自身均值的上下两个整数之间取值。球面定理给出的分布有后一性质，却未直接给出上面的矩阵等式。
+
+如何合并它们？固定 $x,m$，把形状的 Gram 矩阵轻推 $\varepsilon$。如果所有相邻舍入的误差矩阵都偏离目标，严格分离会给出一个方向，使它们的代价至少增加常数乘 $\varepsilon$。配方与球面定理却把最小增加量压在常数乘 $\varepsilon^2$ 以内。对足够小的 $\varepsilon$，两者不能同时成立。
+
+\heading{先确定每个点占多少份}
+若两个位置的平均次数都至少为一，就可把一个名额从前者移向后者，也可反过来移。相邻舍入的最小方差不变，均值向量的模平方却至少在一个方向严格增大，这与球面定理冲突。于是除一个锚点外，各计数都只取零或一。
+
+用矩阵等式把这份分布移到辅助几何里。设尾点目标为 $t_i$，平均为 $\bar t$，两层中较大的总数为 $p$。正文第 4.3 节把最优性缺口写成两项，其形式是
+\[
+  \underbrace{A\bigl(\bar t-p/(db_p+p)\bigr)^2}_{\text{平均值偏离目标}}
+  +\underbrace{B'\sum_i\frac{(t_i-\bar t)^2}{1-2t_i}}_{\text{不同尾点之间的差异}} .
+\]
+其中 $A,B'>0$，$t_i<1/2$，而这两项的和至多为零。于是 $b_p=b$，且每个 $t_i$ 都等于 $p/(db+p)$。
+
+\heading{再确定距离，最后排除额外位置}
+尾点等重后可把分布对所有尾点置换取平均。两层上的每个子集都必须最优。只换一个尾点，比较前后的代价，便能确定全部内积。若原数据还另有位置，它必须落在同一球面上。把它选一次，配上不同尾点子集，所得不等式又迫使它与已有顶点重合。
+
+\footnoteentry{这页是证明路线。正系数所需的中点不等式、矩阵扰动和排除额外位置的证明见英文稿第 9 至 13 页。这部分也使用球面相邻舍入定理。}
+
+\start{size}{八维为什么总差一点}{06\quad 上确界与有限样本\qquad 英文稿第 4.6 节}
+坐标可以是任意实数。仅凭答案是无理数，还不能断言有限数据达不到它。关键在于频率。原样本数为 $N$ 时，每个频率只能是整数除以 $N$。
+
+\heading{九维时，分母决定哪些规模可以取等}
+第一种构型要求每点出现 $N/10$ 次，第二种要求每个尾点出现 $N/12$ 次。上一页的分类排除了其他可能，所以 $N$ 必须是 $10$ 或 $12$ 的倍数。
+
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rlll@{}}
+\toprule
+原样本数 & 十个等重顶点 & 一个锚点和九个轻点 & 能否达到 $7/6$\\
+\midrule
+$10$ & 每点一份 & 无法分配 & 能\\
+$12$ & 无法分配 & 三份和九个一份 & 能\\
+$60$ & 每点六份 & 十五份和九个五份 & 两种都能\\
+$61$ & 无法分配 & 无法分配 & 不能\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\heading{八维时，任何整数分母都不够}
+预算仍为四，唯一取胜的分支是 $p=3$。每个尾点和锚点必须分别占
+\[
+  \pi_i=\frac{53+\sqrt{89}}{680}=0.09181467\ldots,\qquad
+  \pi_0=\frac{32-\sqrt{89}}{85}.
+\]
+固定最坏构型的位置，每个尾点先取 $\lfloor N\pi_i\rfloor$ 份，其余给锚点。取 $\rho=(3\sqrt{89}-8)/67$，按第 3 页的方法比较五种尾点总数，便得到下表。
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+原样本数 $N$ & 每个尾点 & 锚点 & 最优损失比\\
+\midrule
+$100$ & $9$ & $28$ & $1.15980435$\\
+$1\,000$ & $91$ & $272$ & $1.16071950$\\
+$10\,000$ & $918$ & $2\,656$ & $1.16150480$\\
+$100\,000$ & $9\,181$ & $26\,552$ & $1.16151491$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+只有有限种选法。每种选法的损失比都随频率连续地变化，取最小值仍然连续。因此这列数据逼近 $1.16151964\ldots$，排除了任何更小的统一上界。
+
+\footnoteentry{表中只给出一种逼近方法，并未对每个给定的 $N$ 再求最坏数据。一般地，$d\ge4,\ n\ge2$ 时，取所有胜出分支的尾点频率约分后的分母，$N$ 被其中任意一个整除即可。}
+\start{ties}{两种不同的并列}{07\quad 分支与正单纯形\qquad 英文稿第 5 节和附录 A}
+第 3 页表格的每一行都有两个最优的 $q$。这是给定一份数据后，两种选法打平。两行的损失比也恰好相同，这是两份不同的数据都成了最坏例子。后一种并列要少见得多。
+
+\heading{先看一个会跳跃的例子}
+固定预算 $n=14$，让维数从 $1$ 增长到 $50$。每条横线给出一个分支取胜的维数。编号 $1$ 代表两点构造，其他编号是最优选法中较大的尾点总数。
+
+\begin{center}
+\begin{tikzpicture}[x=.0186\linewidth,y=2.55mm,font=\sffamily\small]
+ \fill[faint] (46.5,0) rectangle (50.5,16);
+ \draw[rule,line width=.6pt] (.5,0) -- (50.5,0);
+ \foreach \d in {1,4,11,17,23,29,35,40,45,47,50}{
+   \draw[rule,line width=.5pt] (\d,0) -- (\d,-.55);
+   \node[anchor=north,inner sep=.5pt] at (\d,-.77) {\d};
+ }
+ \node[anchor=west,text=mute,inner sep=0] at (.65,14) {胜出的分支 $p$};
+ \node[anchor=west,text=mute,inner sep=0] at (.65,-3.4) {维数 $d$};
+ \foreach \a/\b/\p in {1/3/1,4/10/2,11/16/3,17/22/4,23/28/5,29/34/6,35/40/7,40/44/8,45/46/9,47/50/14}{
+   \draw[teal,line width=1.8pt] ({\a-.42},\p) -- ({\b+.42},\p);
+   \node[anchor=south,inner sep=1.2pt,text=teal,font=\sffamily\small\bfseries] at ({(\a+\b)/2},\p) {\p};
+ }
+ \draw[copper,line width=.55pt] (40,0) -- (40,7);
+ \foreach \p in {7,8}{\fill[copper] (39.76,{\p-.29}) rectangle (40.24,{\p+.29});}
+ \node[anchor=east,inner sep=1pt,text=copper] at (39.3,13) {第 $40$ 维并列};
+ \draw[copper,line width=.5pt] (39.5,13) -| (40,8.8);
+\end{tikzpicture}
+\end{center}
+第 $40$ 维，$p=7,8$ 同时胜出，给出 $F=21/20$。两个构型的 $\rho$ 都是 $1/5$，连距离都相同。区别只在每个尾点占 $1/70$ 还是 $1/63$。到第 $47$ 维，胜者从 $9$ 直接跳到 $14$。中间的四个编号从未取胜。
+
+\heading{并列只在两个地方出现}
+在 $d\ge4,n\ge2$ 时，至多两个分支打平。正单纯形第一次取胜的维数记为 $T_n$。$T_1=1$，$T_2=3$。对 $n\ge3$，令
+\[
+ p_n=\left\lfloor\frac{n+1+\lfloor\sqrt n\rfloor}{2}\right\rfloor,\quad
+ Q_n=(n-1)p_n(n-p_n),\quad
+ T_n=n+p_n+\lfloor\sqrt{Q_n-1}\rfloor .
+\]
+在 $d=T_n$，$p_n$ 与 $n$ 并列当且仅当 $Q_n$ 是完全平方数。例如 $n=4$ 给出 $p_n=3$、$Q_n=9$、$T_n=9$。高于起点，正单纯形单独取胜。
+
+在起点以下，只有相邻的 $p,p+1$ 能并列。全部这类整数对可写成
+\[
+      p=2t^2-1,\qquad n=2p,\qquad d=2p+4t^3-3t .
+\]
+其中 $t$ 是不小于 $2$ 的整数。取 $t=2$，就回到图中的 $(40,14)$。
+
+\footnoteentry{找最大根时，英文稿同时检验两个整数符号，避免把局部回升误判为下一段增长。给定一对 $d,n$，只要做对数次整数运算。}
+
+\start{law}{读懂证明包里的第一行数字}{08\quad 九维四次选择的独立核验\qquad 英文稿附录 B}
+有没有办法绕开球面舍入定理，直接给出九维的上界？先按第 5 页把位置减到十个，少了可以补零。若对每个目标向量 $x$ 都能安排一种随机选法，使
+\[
+    \sum_i K_i=4,\qquad
+    \E[(K-x)(K-x)^\top]\preceq\tfrac23 Q(x),
+\]
+就能保证平均误差不超过目标。于是至少有一种具体选法也达标。这里的矩阵不等式表示右边减左边为半正定，它同时照顾所有可能的点间距离。
+
+\heading{先只核对一个角点}
+在 \texttt{verify/tail94\_laws.jsonl.gz} 中，解压后的第一行为
+\cmd{[1,[[3,1]]]}
+第一个 $1$ 是公分母。里面的 $[3,1]$ 表示从零编号的第 $3$ 列取权重 $1$。这行对应九个尾点的目标次数都等于 $3/8$。第 $3$ 列恰好表示从九个尾点中等概率地取三个不同的点，最后一个名额给锚点。
+
+若 $Y_i$ 表示尾点 $i$ 有没有入选，那么随便指定一个尾点，入选概率是 $3/9$。指定两个不同尾点，同时入选的概率是
+\[
+                   \frac39\cdot\frac28=\frac1{12}.
+\]
+把 $t_i=t_j=3/8$ 代入正文附录 B.1 里中央小盒的两个目标式，正好得到同样的数。这就是一行证书所保证的事。
+
+\heading{有限多行如何管住无穷多种频率}
+\begin{center}
+\begin{minipage}{.42\linewidth}
+\centering
+\begin{tikzpicture}[x=130mm,y=15mm,font=\footnotesize]
+ \draw[rule] (-.004,2.15) -- (-.004,-.02) -- (.424,-.02);
+ \fill[faint] (0,0)--({1/8},{1/8})--({31/122},{59/122})--
+   ({17/54},{5/6})--({5/14},{17/14})--({7/18},{31/18})--(.4,2)--cycle;
+ \draw[ink,line width=.55pt] (0,0)--({1/8},{1/8})--({31/122},{59/122})--
+   ({17/54},{5/6})--({5/14},{17/14})--({7/18},{31/18})--(.4,2)--cycle;
+ \draw[teal,line width=1.2pt] plot[domain=0:.4,samples=71] (\x,{\x/(1-2*\x)});
+ \foreach \a/\b in {0/0,.125/.125,{31/122}/{59/122},{17/54}/{5/6},{5/14}/{17/14},{7/18}/{31/18},.4/2}{
+   \fill[ink] ({\a-.005},{\b-.043}) rectangle ({\a+.005},{\b+.043});}
+ \node[anchor=north east,inner sep=1pt] at (-.004,0) {$0$};
+ \node[anchor=north,inner sep=1pt] at (.4,-.02) {$2/5$};
+ \node[anchor=east,inner sep=2pt] at (-.004,2) {$2$};
+ \node[anchor=west,text=teal,inner sep=0] at (.02,1.6) {$z=t/(1-2t)$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.54\linewidth}
+当每个尾点的目标不超过 $2/5$ 时，可以把 $(t,z)$ 看成平面上的一点。曲线在切线之上、两端连线之下，因而全落在图中的多边形里。每个曲线点都能写成顶点的凸组合。所需的一阶、二阶矩对每一对 $(t_i,z_i)$ 分别是仿射的，所以各位置独立混合即可。
+\end{minipage}
+\end{center}
+中央小盒和外侧区域合计 $11\,011$ 行。两个以上的位置超过 $2/5$ 时，还要按高位置的超额比例混合，另需 $19\,863$ 行。合计 $30\,874$ 行，就能处理十个非负目标总和为四的全部情形。
+
+\footnoteentry{这些行各自记录一份分组后的随机选法。程序检查权重、总次数、组内可行性和矩等式。多边形包围曲线以及混合为何成立，需要结合附录 B 的数学证明。}
+
+\start{cover}{一张无穷表，怎样知道没有漏格}{09\quad 计算机辅助证明的范围\qquad 英文稿第 6 节}
+固定预算，设反例第一次出现在第 $d$ 维。按正文第 3 节，最坏单纯形上有一份最佳选择分布，须满足一组矩条件。每块证明都能排除这些条件同时成立，或另造一种误差足够小的选法，从而排除反例。
+
+\heading{先处理伸向无穷的部分}
+\begin{center}
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+参数区域 & 处理方式\\
+\midrule
+$n\le11$，任意维数 & 小预算证明和八个固定预算的整列证书\\
+$n\ge12$，$d\le31$ & 前七维的专门论证和二十四个整行证书\\
+$n\ge12$，$d\ge729$ & 改用 $r=d^{1/3}$ 和 $z=r^2/n$，分区间证明\\
+$n\ge12$，$32\le d\le728$ & 先用充分条件，再合并预算区间\\
+\bottomrule
+\end{tabular*}
+\end{center}
+固定维数看预算的倒数，无穷远就到了零附近。固定预算时，把维数增量 $s$ 的多项式写成 $\sum_j\binom{s}{j}\Delta^j P(0)$，就能用有限组系数管住所有非负整数 $s$。
+
+\heading{再数中间留下的整数对}
+在中间这 $697$ 个维数中，按正文的水位充分条件和 $104$ 张原始预算表合并，每个维数都已覆盖到预算无穷远。剩下 $1\,635$ 个整数对。下表按顺序只记每一步新增的格子。
+
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+所用论证 & 本步新增 & 尚未覆盖\\
+\midrule
+五个有界范围的区间证明 & $228$ & $1\,407$\\
+固定总数的取样与几何不等式 & $1\,343$ & $64$\\
+基础证书中的单格 & $8$ & $56$\\
+只抽部分候选标签再恢复矩 & $56$ & $\mathbf{0}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\heading{索引能回答什么}
+一个程序合并整数集合和无穷尾段，另一个重建 $77\,881$ 个不重叠矩形，双向扫描端点。例如 $(40,14)$ 在索引第 $806$ 行，对应第 $8$ 批证书第 $2$ 行。验证它还得检查这行指定的 $3\,285$ 份计数分布及其数学约化。
+
+\footnoteentry{共同中心和偏移层分母有两处重要校勘。随包的 \texttt{NOTES\_ZH.md} 和 \texttt{PROOF\_GUIDE.md} 都列出了替换证明。合表采用第 21 版，投影证书只用第 1 至 21 批。}
+
+\start{replay}{从哪条命令开始}{10\quad 复核顺序与结论边界\qquad 证明包根目录}
+只想看答案，可以直接双击打开 \texttt{lookup.html}。输入维数、选择预算和原样本数，页面会列出所有取胜分支、频率、取等条件和证书位置。计算完全在本地进行。
+
+\heading{先核对下载的文件}
+从 \href{https://github.com/QinXi-ai/equal-weight-mean-selection/releases/tag/v3.0}{GitHub 的 v3.0 发布页}下载轻量证明包，解压并进入含 \texttt{README.md} 的目录。以下命令使用 Python 3.11 或更高版本的标准库。请保留断言。
+\cmd{python -B reproduce.py integrity --reader}
+这一步按清单逐一核对文件。通过后就可以查表，或从头复算下面两个例子。
+
+\heading{第一步，比较两种精确求根方法}
+\cmd{python -B answer.py 8 4 9 4 40 14 --cross-check --locate}
+每两个正整数是一组，先维数，后预算。命令行可能把 $3\sqrt{89}$ 写成 $\sqrt{801}$，两者完全相同。小数只用于阅读。并列与否由整数符号决定。
+
+\heading{第二步，复核九维四次选择}
+\cmd{python -B reproduce.py example}
+这条命令只需标准库。它依次检查第 9 页的两组权重和单个标签的矩。成功时，末行会显示 \texttt{30874 grouped laws} 和 \texttt{F=7/6}。
+
+\heading{第三步，沿着索引复核第八批}
+\cmd{python -B reproduce.py full --only projection --batches 8}
+这条命令核对第八批的 $102$ 个权重文件，涉及 $(40,14)$ 和 $(61,17)$。若要查看全部证明的记录与覆盖检查，可以再运行
+\cmd{python -B reproduce.py quick}
+
+\heading{怎样核对全参数结论}
+英文稿第 3.4 节引用 Sun 的球面舍入定理证明一般上界，第 4 节刻画取等情形。两节都不依赖大规模权重文件。第 6 节另述计算方法，公开包保留了全表的核验记录和部分权重，无法从头重算全部批次。
+
+\footnoteentry{本导读配套英文预印本 \textit{Equal-weight mean selection in every dimension}。定理、证明、文献与人工智能辅助说明以英文稿为准。本包未对球面舍入定理或论文进行形式化验证。}
+\label{end}
+\end{document}

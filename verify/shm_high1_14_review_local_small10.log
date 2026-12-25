@@ -1,0 +1,6 @@
+PASS 8 <= r <= 9, cut >= 3/20 boxes 1084 excluded 174 depth 22 volume 875903/4800000
+per 1e6: lower T0 2633375 upper M/T 905892 upper W/D if V'<1/4 674415 goal 3913/5800 k 43/200
+PASS 9 <= r <= 10, cut >= 13/100 boxes 1390 excluded 99 depth 23 volume 104027/750000
+per 1e6: lower T0 2407838 upper M/T 935378 upper W/D if V'<1/4 721265 goal 2279/3150 k 43/200
+PASS 10 <= r <= 15, cut >= 3/25 boxes 693 excluded 88 depth 19 volume 793807/2000000
+per 1e6: lower T0 3036504 upper M/T 944950 upper W/D if V'<1/4 751530 goal 301/400 k 43/200

@@ -1,0 +1,2 @@
+cell 133 31 0 oblique 26 {'nodes': 3001, 'water': 61, 'depth': 24, 'capacity': 8, 'direct': 26, 'layers': 288, 'y-layers': 2646, 'refine': 883, 'corner': 235, 'y-corner': 373}
+PASS 1 cells in 1 dimensions {'nodes': 3001, 'water': 61, 'capacity': 8, 'direct': 26, 'layers': 288, 'y-layers': 2646, 'refine': 883, 'corner': 235, 'y-corner': 373, 'depth': 24}

@@ -1,0 +1,4 @@
+cell 100 25 0 trace 26 {'second-high': 1, 'nodes': 1991, 'water': 72, 'depth': 20, 'capacity': 8, 'pivot': 134, 'layers': 244, 'direct': 19, 'y-pivot': 635, 'refine': 322, 'y-layers': 247, 'corner': 197, 'y-corner': 86, 'y-rotate': 2}
+cell 105 26 0 trace 26 {'second-high': 1, 'nodes': 4631, 'water': 76, 'depth': 24, 'capacity': 8, 'layers': 242, 'direct': 15, 'pivot': 135, 'y-pivot': 3575, 'refine': 1511, 'y-layers': 1174, 'corner': 329, 'y-corner': 1053, 'y-rotate': 2}
+cell 116 28 0 trace 26 {'second-high': 1, 'nodes': 2755, 'water': 81, 'depth': 23, 'capacity': 8, 'direct': 27, 'layers': 223, 'pivot': 91, 'y-layers': 603, 'y-pivot': 1521, 'refine': 713, 'corner': 235, 'y-corner': 320}
+PASS 3 cells in 3 dimensions {'second-high': 3, 'nodes': 9377, 'water': 229, 'capacity': 24, 'pivot': 360, 'layers': 709, 'direct': 61, 'y-pivot': 5731, 'refine': 2546, 'y-layers': 2024, 'corner': 761, 'y-corner': 1459, 'y-rotate': 4, 'depth': 24}

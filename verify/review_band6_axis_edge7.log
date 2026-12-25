@@ -1,0 +1,29 @@
+centred edge and finite k
+half-grid radius and chi partition 4
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+PASS preliminary 6-7 restricted {'eta': mpq(412524257,2000000000), 'E': mpq(12723312751,10000000000), 'theta': mpq(2110638307,10000000000), 'split': mpq(4519020551,5000000000), 'J': mpq(1249735761,5000000000), 'emax': mpq(16472554443,10000000000)}
+PASS profile 25/4 13/2 7793/10000 1007/1250 7/1000 leaves 4244 excluded 196 depth 14 volume 263/812500
+outward millionths {'T': 575000, 'C': 195786, 'U': 542007, 'H': 359834, 'b': 801598, 'kap': 583079, 'g': 237063, 'pair': 72483, 'tau': 299195, 'sig': 237063, 'defect': 418702, 'e': 850680, 'peak': 7768197, 'V': 5054234, 'beta': 16684, 'eta': 185712, 'ell': 106521, 'Tup': 1019593, 'G': 140459, 'Gmin': 57464, 'S': 577221, 'floorG': -38484, 'tcap': 221897, 'x': 779300, 'z': 805600, 'etaR': 1248560, 'scale': 6000000}
+BEGIN axis 25/4 13/2 7793/10000 1007/1250 7/1000 37/200 29/100 polymean precheck seconds 7.34
+profile extents {'1/4': (0.686148, 0.906128), '1/2': (0.644468, 0.950125), '3/4': (0.609734, 0.991805), '1': (0.577316, 1.019592), '5/4': (0.575, 1.019592)}
+progress 500 163 18 Counter({'precision': 325, 'spread': 91, 'k': 29, 'anchor': 24, 'act': 18, 'eps': 15, 'small': 6})
+progress 1000 209 18 Counter({'precision': 734, 'spread': 141, 'k': 41, 'anchor': 40, 'act': 27, 'eps': 17, 'small': 7})
+progress 1500 272 18 Counter({'precision': 963, 'spread': 173, 'small': 130, 'k': 91, 'anchor': 60, 'act': 56, 'eps': 33})
+progress 2000 377 19 Counter({'precision': 1324, 'spread': 215, 'small': 168, 'k': 106, 'anchor': 93, 'act': 60, 'eps': 35, 'energy': 10})
+progress 2500 444 19 Counter({'precision': 1817, 'spread': 215, 'small': 168, 'k': 106, 'anchor': 96, 'act': 60, 'eps': 35, 'energy': 11})
+progress 3000 512 19 Counter({'precision': 2308, 'spread': 216, 'small': 168, 'k': 106, 'anchor': 98, 'act': 60, 'eps': 35, 'energy': 17})
+progress 3500 585 19 Counter({'precision': 2804, 'spread': 216, 'small': 168, 'k': 106, 'anchor': 98, 'act': 60, 'eps': 35, 'energy': 21})
+progress 4000 607 19 Counter({'precision': 3300, 'spread': 216, 'small': 168, 'k': 106, 'anchor': 98, 'act': 60, 'eps': 35, 'energy': 24})
+progress 4500 672 19 Counter({'precision': 3801, 'spread': 216, 'small': 168, 'k': 106, 'anchor': 98, 'act': 60, 'eps': 35, 'energy': 24})
+progress 5000 672 19 Counter({'precision': 4285, 'spread': 219, 'small': 169, 'k': 106, 'anchor': 106, 'act': 60, 'eps': 35, 'energy': 24})
+progress 5500 789 19 Counter({'precision': 4754, 'spread': 224, 'small': 169, 'anchor': 111, 'k': 106, 'act': 60, 'energy': 46, 'eps': 35})
+progress 6000 860 19 Counter({'precision': 5254, 'spread': 224, 'small': 169, 'anchor': 111, 'k': 106, 'act': 60, 'energy': 46, 'eps': 35})
+progress 6500 913 19 Counter({'precision': 5741, 'spread': 228, 'small': 169, 'anchor': 111, 'k': 106, 'act': 60, 'energy': 51, 'eps': 35})
+PASS axis verification leaves 6522 excluded 913 depth 19 volume 88010776760206404046827/31250000000000000000000
+outward millionths {'M': 13747336, 'act': 0, 'eps': 539124, 'anchor': 999390, 'small': 785210, 'W': 3404885, 'Lam': 1685879, 'R': 462618, 'X': 308015, 'energy': 786839, 'kdy': 412923, 'dz': 2115968, 'ratio': 999998, 'ik': 200000, 'iS': 230566}
+END axis 25/4 13/2 7793/10000 1007/1250 7/1000 37/200 29/100 polymean passed True seconds 5610.58
+cache CacheInfo(hits=212825, misses=5699, maxsize=2048, currsize=2048) CacheInfo(hits=20987194, misses=2399299, maxsize=8192, currsize=8192) CacheInfo(hits=44059403, misses=1896546, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=213386, misses=5138, maxsize=12000, currsize=5138)
+envelope cache CacheInfo(hits=280009, misses=3467, maxsize=16384, currsize=3467)
+chi counts Counter({('leaf', 2): 14594, ('leaf', 3): 11285, ('rescued', 'precision'): 5173, ('leaf', 1): 3525, ('leaf', 4): 3398, ('failed', 2): 2774, ('failed', 3): 2036, ('failed', 1): 898, ('rescued', 'anchor'): 410, ('rescued', 'spread'): 157, ('rescued', 'small'): 116, ('rescued', 'eps'): 55, ('rescued', 'k'): 40, ('rescued', 'act'): 15, ('rescued', 'energy'): 2})
+centred edge counts Counter({'calls': 297785, 'passed': 97613})

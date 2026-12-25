@@ -1,0 +1,18 @@
+PASS r >= 8 dimension 512 boxes 621 excluded 348 depth 20 volume 797/4000
+bounds per 1e6 {'T': 430000, 'C': 170435, 'U': 430079, 'H': 290734, 'b': 798384, 'kap': 593655, 'g': 201616, 'pair': 46848, 'tau': 257574, 'sig': 187024, 'defect': 668118, 'e': 905301, 'Vmax': 10660204, 'G': 176809, 'S': 870670, 'bet': 12454, 'dx': 148494}
+PASS r >= 9 dimension 729 boxes 839 excluded 497 depth 21 volume 193/1125
+bounds per 1e6 {'T': 460000, 'C': 220168, 'U': 530097, 'H': 350591, 'b': 819450, 'kap': 637709, 'g': 180550, 'pair': 33927, 'tau': 232537, 'sig': 152014, 'defect': 590495, 'e': 866196, 'Vmax': 10699926, 'G': 150843, 'S': 842808, 'bet': 9531, 'dx': 108661}
+PASS r >= 10 dimension 1000 boxes 1332 excluded 899 depth 22 volume 751/5000
+bounds per 1e6 {'T': 490000, 'C': 250093, 'U': 600124, 'H': 400004, 'b': 835062, 'kap': 669656, 'g': 164938, 'pair': 27959, 'tau': 211881, 'sig': 128239, 'defect': 529609, 'e': 840783, 'Vmax': 10674262, 'G': 131985, 'S': 830042, 'bet': 7510, 'dx': 82241}
+PASS r >= 12 dimension 1728 boxes 1393 excluded 889 depth 21 volume 91/750
+bounds per 1e6 {'T': 510000, 'C': 280024, 'U': 700113, 'H': 450132, 'b': 859429, 'kap': 718701, 'g': 140571, 'pair': 19972, 'tau': 181575, 'sig': 99679, 'defect': 485119, 'e': 816755, 'Vmax': 10641873, 'G': 108954, 'S': 795096, 'bet': 5056, 'dx': 47885}
+PASS r >= 15 dimension 3375 boxes 1375 excluded 1072 depth 21 volume 353/3750
+bounds per 1e6 {'T': 530000, 'C': 310017, 'U': 780649, 'H': 500048, 'b': 884979, 'kap': 769762, 'g': 115021, 'pair': 13469, 'tau': 149457, 'sig': 73723, 'defect': 444936, 'e': 799322, 'Vmax': 10617859, 'G': 86730, 'S': 771623, 'bet': 3138, 'dx': 31674}
+PASS r >= 18 dimension 5832 boxes 1289 excluded 1084 depth 21 volume 173/2250
+bounds per 1e6 {'T': 540000, 'C': 320016, 'U': 830457, 'H': 525093, 'b': 902201, 'kap': 804269, 'g': 97799, 'pair': 9699, 'tau': 129836, 'sig': 59635, 'defect': 425871, 'e': 791004, 'Vmax': 10605576, 'G': 72454, 'S': 756705, 'bet': 2136, 'dx': 22242}
+PASS r >= 20 dimension 8000 boxes 1610 excluded 1395 depth 21 volume 137/2000
+bounds per 1e6 {'T': 550000, 'C': 330862, 'U': 852102, 'H': 540027, 'b': 911357, 'kap': 822608, 'g': 88643, 'pair': 7965, 'tau': 114948, 'sig': 51988, 'defect': 409762, 'e': 785776, 'Vmax': 10600451, 'G': 64877, 'S': 714819, 'bet': 1713, 'dx': 19058}
+PASS r >= 25 dimension 15625 boxes 1617 excluded 1440 depth 20 volume 673/12500
+bounds per 1e6 {'T': 560000, 'C': 341350, 'U': 890697, 'H': 560263, 'b': 928177, 'kap': 856288, 'g': 71823, 'pair': 5287, 'tau': 94936, 'sig': 39850, 'defect': 393170, 'e': 777764, 'Vmax': 10592816, 'G': 51820, 'S': 703794, 'bet': 1077, 'dx': 12466}
+PASS r >= 30 dimension 27000 boxes 1979 excluded 1864 depth 20 volume 111/2500
+bounds per 1e6 {'T': 570000, 'C': 350791, 'U': 914977, 'H': 571034, 'b': 939269, 'kap': 878445, 'g': 60731, 'pair': 3794, 'tau': 79999, 'sig': 32977, 'defect': 379896, 'e': 775170, 'Vmax': 10588841, 'G': 43217, 'S': 697756, 'bet': 740, 'dx': 8673}

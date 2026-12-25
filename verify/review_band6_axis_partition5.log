@@ -1,0 +1,16 @@
+half-grid radius and chi partition 4
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+PASS preliminary 6-7 restricted {'eta': mpq(412524257,2000000000), 'E': mpq(12723312751,10000000000), 'theta': mpq(2110638307,10000000000), 'split': mpq(4519020551,5000000000), 'J': mpq(1249735761,5000000000), 'emax': mpq(16472554443,10000000000)}
+PASS profile 27/4 7 3851/5000 3949/5000 1/200 leaves 15257 excluded 531 depth 16 volume 7/33750
+outward millionths {'T': 593750, 'C': 225485, 'U': 591981, 'H': 394188, 'b': 813114, 'kap': 609216, 'g': 202643, 'pair': 54995, 'tau': 280364, 'sig': 202643, 'defect': 387514, 'e': 835773, 'peak': 7834701, 'V': 5291295, 'beta': 14184, 'eta': 176787, 'ell': 100540, 'Tup': 990067, 'G': 127752, 'Gmin': 59596, 'S': 550237, 'floorG': -16242, 'tcap': 198281, 'x': 770200, 'z': 789800, 'etaR': 1269217, 'scale': 6000000}
+BEGIN axis 27/4 7 3851/5000 3949/5000 1/200 37/200 29/100 polymean precheck seconds 42.49
+profile extents {'1/4': (0.696957, 0.888923), '1/2': (0.657739, 0.930206), '3/4': (0.624712, 0.965296), '1': (0.597878, 0.990066), '5/4': (0.59375, 0.990066)}
+progress 500 81 15 Counter({'precision': 383, 'spread': 38, 'anchor': 26, 'small': 25, 'energy': 14, 'eps': 8, 'act': 6, 'k': 5})
+progress 1000 130 15 Counter({'precision': 861, 'spread': 43, 'energy': 28, 'anchor': 27, 'small': 25, 'eps': 8, 'act': 6, 'k': 5})
+PASS axis verification leaves 1131 excluded 134 depth 15 volume 5475350740485144038779/2025000000000000000000
+outward millionths {'M': 14370557, 'act': 0, 'eps': 528896, 'anchor': 887940, 'small': 693624, 'W': 3370345, 'Lam': 1592135, 'R': 433584, 'X': 286023, 'energy': 764974, 'kdy': 322606, 'dz': 1830459, 'ratio': 999914, 'ik': 166667, 'iS': 190390}
+END axis 27/4 7 3851/5000 3949/5000 1/200 37/200 29/100 polymean passed True seconds 344.33
+cache CacheInfo(hits=14513, misses=911, maxsize=2048, currsize=911) CacheInfo(hits=1494465, misses=160680, maxsize=8192, currsize=8192) CacheInfo(hits=2570351, misses=104089, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=14522, misses=902, maxsize=12000, currsize=902)
+envelope cache CacheInfo(hits=13006, misses=616, maxsize=16384, currsize=616)
+chi counts Counter({('leaf', 1): 1243, ('rescued', 'precision'): 746, ('leaf', 2): 740, ('failed', 1): 414, ('failed', 2): 131, ('rescued', 'small'): 11, ('rescued', 'spread'): 10, ('rescued', 'k'): 1})

@@ -1,0 +1,71 @@
+PASS proj19_d69_high70_d4730402e85a2dbd {'slots': 1} laws 1 atoms 2 s 0.03
+PASS proj19_d69_high69_cb2b1e85556f63ab {'slots': 1} laws 1 atoms 4 s 0.04
+PASS proj19_d69_high68_ad7a08232d979902 {'slots': 1} laws 1 atoms 6 s 0.12
+PASS proj19_d69_high67_89748debdac3efb1 {'slots': 1} laws 1 atoms 6 s 0.04
+PASS proj19_d69_high66_92c1a5ae14cccbe4 {'slots': 1} laws 1 atoms 6 s 0.09
+PASS proj19_d69_high65_f8ad740f69e5f0c0 {'slots': 1} laws 1 atoms 6 s 0.06
+PASS proj19_d69_high64_c205a0c52676661b {'slots': 7} laws 7 atoms 66 s 0.07
+PASS proj19_d69_high63_c67a34e68f32e735 {'slots': 8} laws 8 atoms 77 s 0.07
+PASS proj19_d69_high62_d3b452e9dfd71a38 {'slots': 9} laws 9 atoms 88 s 0.04
+PASS proj19_d69_high61_22310020b3c21cab {'slots': 10} laws 10 atoms 99 s 0.03
+PASS proj19_d69_high60_a602563ac6155f8f {'slots': 66} laws 66 atoms 863 s 0.11
+PASS proj19_d69_high59_85502abafa48af18 {'slots': 78} laws 78 atoms 1037 s 0.11
+PASS proj19_d69_high58_5796e6f7a7885414 {'slots': 91} laws 91 atoms 1227 s 0.12
+PASS proj19_d69_high57_3f10e1d9ac6c0f37 {'slots': 105} laws 105 atoms 1433 s 0.16
+PASS proj19_d69_high56_4583aa3efb34d752 {'slots': 120} laws 120 atoms 1655 s 0.14
+PASS proj19_d69_high55_45daa5d28c8c111e {'slots': 136} laws 136 atoms 1893 s 0.13
+PASS proj19_d69_high54_9408b88d3b3f3691 {'slots': 153} laws 153 atoms 2147 s 0.16
+PASS proj19_d69_high53_d0956a4dca95ee15 {'slots': 171} laws 171 atoms 2417 s 0.21
+PASS proj19_d69_high52_e3ea2c83b5e4a2a6 {'slots': 190} laws 190 atoms 2703 s 0.22
+PASS proj19_d69_high51_df2f7f33c8464d31 {'slots': 210} laws 210 atoms 3005 s 0.23
+PASS proj19_d69_high50_fcb4677e1778a732 {'slots': 210} laws 210 atoms 3005 s 0.22
+PASS proj19_d69_high49_4f8a033a87c6dd99 {'slots': 210} laws 210 atoms 3005 s 0.19
+PASS proj19_d69_high48_8672e333dbdd66c9 {'slots': 210} laws 210 atoms 3005 s 0.21
+PASS proj19_d69_high47_00579a47701019d9 {'slots': 209, 'degree2': 1} laws 211 atoms 3011 s 0.23
+PASS proj19_d69_high46_43dbfa079c92ad56 {'slots': 210} laws 210 atoms 3005 s 0.17
+PASS proj19_d69_high45_14836bffdd6c5c2f {'slots': 209, 'degree2': 1} laws 211 atoms 3011 s 0.23
+PASS proj19_d69_high44_b8492c3c17ba48bb {'slots': 210} laws 210 atoms 3005 s 0.22
+PASS proj19_d69_high43_eadeb53c2b7bc070 {'slots': 209, 'degree3': 1} laws 212 atoms 3020 s 0.18
+PASS proj19_d69_high42_859e0072aeb304a0 {'slots': 210} laws 210 atoms 3005 s 0.25
+PASS proj19_d69_high41_b35a2494e5abb3ac {'slots': 209, 'degree3': 1} laws 212 atoms 3020 s 0.18
+PASS proj19_d69_high40_f45e1ab020a007a3 {'slots': 210} laws 210 atoms 3005 s 0.2
+PASS proj19_d69_high39_9e79b2da99515522 {'slots': 209, 'degree3': 1} laws 212 atoms 3020 s 0.22
+PASS proj19_d69_high38_4a83e03f859de8ab {'slots': 210} laws 210 atoms 3005 s 0.29
+PASS proj19_d69_high37_75118c46901032e8 {'slots': 209, 'degree3': 1} laws 212 atoms 3020 s 0.2
+PASS proj19_d69_high36_10327810fcede838 {'slots': 210} laws 210 atoms 3005 s 0.22
+PASS proj19_d69_high35_8bc86f7df8687904 {'slots': 209, 'degree3': 1} laws 212 atoms 3019 s 0.19
+PASS proj19_d69_high34_ae4540fc6864ea81 {'slots': 210} laws 210 atoms 3005 s 0.26
+PASS proj19_d69_high33_9554dafea6fc521c {'slots': 209, 'degree4': 1} laws 214 atoms 3036 s 0.3
+PASS proj19_d69_high32_5ea64dac62b27274 {'slots': 210} laws 210 atoms 3005 s 0.22
+PASS proj19_d69_high31_4fb852591cd19fca {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.22
+PASS proj19_d69_high30_4ccd23d48eea6982 {'slots': 210} laws 210 atoms 3005 s 0.21
+PASS proj19_d69_high29_5c4e59379d27f580 {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.21
+PASS proj19_d69_high28_be9ae5884ecd2170 {'slots': 210} laws 210 atoms 3005 s 0.24
+PASS proj19_d69_high27_c3e0d551690976b3 {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.24
+PASS proj19_d69_high26_a315a2d724603cc1 {'slots': 210} laws 210 atoms 3005 s 0.19
+PASS proj19_d69_high25_bea14d98fb57277d {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.22
+PASS proj19_d69_high24_26825867b60116c3 {'slots': 210} laws 210 atoms 3005 s 0.2
+PASS proj19_d69_high23_4d595f2e32ea3299 {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.23
+PASS proj19_d69_high22_c25609e87825b3d4 {'slots': 210} laws 210 atoms 3005 s 0.2
+PASS proj19_d69_high21_48f4cdd0fe0eeafa {'slots': 209, 'degree4': 1} laws 214 atoms 3037 s 0.22
+PASS proj19_d69_high20_ae4f5d6443326a5e {'slots': 210} laws 210 atoms 3005 s 0.24
+PASS proj19_d69_high19_cd718d1cd7c6aa8c {'slots': 209, 'degree5': 1} laws 216 atoms 3059 s 0.25
+PASS proj19_d69_high18_5902c458ab30f841 {'slots': 210} laws 210 atoms 3005 s 0.24
+PASS proj19_d69_high17_bd89ec7feed76381 {'slots': 209, 'degree5': 1} laws 216 atoms 3059 s 0.23
+PASS proj19_d69_high16_dcf0363a84e4a5c4 {'slots': 210} laws 210 atoms 3005 s 0.28
+PASS proj19_d69_high15_1b061c46ca07036d {'slots': 209, 'degree5': 1} laws 216 atoms 3060 s 0.29
+PASS proj19_d69_high14_a8abeea90cd39a94 {'slots': 210} laws 210 atoms 3005 s 0.23
+PASS proj19_d69_high13_3542b5c08a1ec230 {'slots': 209, 'degree5': 1} laws 216 atoms 3060 s 0.31
+PASS proj19_d69_high12_0600020a60ef30db {'slots': 210} laws 210 atoms 3005 s 0.23
+PASS proj19_d69_high11_f83ef77f329d30b8 {'slots': 209, 'degree5': 1} laws 216 atoms 3060 s 0.21
+PASS proj19_d69_high10_fec7d2c982dedd01 {'slots': 1540} laws 1540 atoms 28199 s 1.89
+PASS proj19_d69_high9_7c0bd7941f18170f {'slots': 1539, 'degree6': 1} laws 1550 atoms 28290 s 1.58
+PASS proj19_d69_high8_05743f72b54365ca {'slots': 1540} laws 1540 atoms 28199 s 1.68
+PASS proj19_d69_high7_1fccb4636296a556 {'slots': 1540} laws 1540 atoms 28199 s 1.61
+PASS proj19_d69_high6_4b62bf5edc7ba60d {'slots': 1540} laws 1540 atoms 28199 s 1.52
+PASS proj19_d69_high5_8e8567e87bef403b {'slots': 1539, 'degree7': 1} laws 1552 atoms 28315 s 1.6
+PASS proj19_d69_high4_81a3a0a5391cb16b {'slots': 1535, 'degree7': 5} laws 1590 atoms 28885 s 1.61
+PASS proj19_d69_high3_af501dddf401dad0 {'slots': 1430, 'degree9': 35, 'degree8': 25, 'degree11': 18, 'degree10': 17, 'degree7': 7, 'degree12': 4, 'degree13': 4} laws 2842 atoms 50542 s 2.73
+PASS proj19_d69_high2_2d5a32a72a2a3ac7 {'slots': 1072, 'degree14': 83, 'degree13': 87, 'degree12': 54, 'degree16': 34, 'degree11': 81, 'degree15': 29, 'degree10': 33, 'degree9': 38, 'degree8': 23, 'degree7': 5, 'degree17': 1} laws 4279 atoms 70879 s 3.7
+PASS proj19_d69_regular_29c8f6a17bb11654 {'binary': 177100} laws 177100 atoms 3945788 s 139.3
+PASS cell 69 19 b 17/23 {'size': 82552708, 'profiles': 200720, 'laws': 204903, 'atoms': 4405017}

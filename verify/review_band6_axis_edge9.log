@@ -1,0 +1,28 @@
+centred edge and finite k
+half-grid radius and chi partition 4
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+PASS preliminary 6-7 restricted {'eta': mpq(412524257,2000000000), 'E': mpq(12723312751,10000000000), 'theta': mpq(2110638307,10000000000), 'split': mpq(4519020551,5000000000), 'J': mpq(1249735761,5000000000), 'emax': mpq(16472554443,10000000000)}
+PASS profile 49/8 25/4 7837/10000 8103/10000 1/200 leaves 16305 excluded 568 depth 16 volume 19/109375
+outward millionths {'T': 581250, 'C': 201104, 'U': 536629, 'H': 365168, 'b': 798699, 'kap': 576420, 'g': 238444, 'pair': 73846, 'tau': 301584, 'sig': 238444, 'defect': 411551, 'e': 850807, 'peak': 7722151, 'V': 4894916, 'beta': 17400, 'eta': 191634, 'ell': 110675, 'Tup': 1003179, 'G': 141281, 'Gmin': 60460, 'S': 575542, 'floorG': -35827, 'tcap': 223578, 'x': 783700, 'z': 810300, 'etaR': 1237449, 'scale': 6000000}
+BEGIN axis 49/8 25/4 7837/10000 8103/10000 1/200 37/200 29/100 polymean precheck seconds 30.27
+profile extents {'1/4': (0.693325, 0.893301), '1/2': (0.647176, 0.941647), '3/4': (0.612016, 0.9834), '1': (0.58125, 1.003178), '5/4': (0.58125, 1.003178)}
+progress 500 106 18 Counter({'precision': 321, 'spread': 86, 'k': 40, 'anchor': 25, 'act': 18, 'eps': 16, 'small': 2})
+progress 1000 126 19 Counter({'precision': 703, 'spread': 130, 'k': 72, 'anchor': 44, 'act': 30, 'eps': 21, 'small': 7})
+progress 1500 201 19 Counter({'precision': 928, 'spread': 161, 'small': 133, 'k': 116, 'anchor': 71, 'act': 62, 'eps': 33})
+progress 2000 281 19 Counter({'precision': 1304, 'spread': 206, 'small': 161, 'k': 126, 'anchor': 104, 'act': 62, 'eps': 35, 'energy': 11})
+progress 2500 397 19 Counter({'precision': 1797, 'spread': 206, 'small': 161, 'k': 126, 'anchor': 108, 'act': 62, 'eps': 35, 'energy': 13})
+progress 3000 450 19 Counter({'precision': 2287, 'spread': 207, 'small': 161, 'k': 126, 'anchor': 109, 'act': 62, 'eps': 35, 'energy': 21})
+progress 3500 596 19 Counter({'precision': 2785, 'spread': 207, 'small': 161, 'k': 126, 'anchor': 109, 'act': 62, 'eps': 35, 'energy': 22})
+progress 4000 665 19 Counter({'precision': 3284, 'spread': 207, 'small': 161, 'k': 126, 'anchor': 109, 'act': 62, 'eps': 35, 'energy': 24})
+progress 4500 744 19 Counter({'precision': 3780, 'spread': 207, 'small': 161, 'k': 126, 'anchor': 109, 'act': 62, 'eps': 35, 'energy': 24})
+progress 5000 778 19 Counter({'precision': 4239, 'spread': 216, 'small': 163, 'k': 126, 'anchor': 122, 'act': 62, 'energy': 41, 'eps': 35})
+progress 5500 868 19 Counter({'precision': 4737, 'spread': 216, 'small': 163, 'k': 126, 'anchor': 122, 'act': 62, 'energy': 43, 'eps': 35})
+progress 6000 896 19 Counter({'precision': 5236, 'spread': 216, 'small': 163, 'k': 126, 'anchor': 122, 'act': 62, 'energy': 43, 'eps': 35})
+PASS axis verification leaves 6238 excluded 896 depth 19 volume 165739576934561328621047/60025000000000000000000
+outward millionths {'M': 13645472, 'act': 0, 'eps': 534662, 'anchor': 983997, 'small': 779995, 'W': 3351248, 'Lam': 1700590, 'R': 452301, 'X': 310312, 'energy': 780876, 'kdy': 423119, 'dz': 2111171, 'ratio': 999996, 'ik': 200000, 'iS': 233168}
+END axis 49/8 25/4 7837/10000 8103/10000 1/200 37/200 29/100 polymean passed True seconds 6209.69
+cache CacheInfo(hits=209505, misses=5911, maxsize=2048, currsize=2048) CacheInfo(hits=20502476, misses=2379475, maxsize=8192, currsize=8192) CacheInfo(hits=41751360, misses=2196591, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=210115, misses=5301, maxsize=12000, currsize=5301)
+envelope cache CacheInfo(hits=285337, misses=2031, maxsize=16384, currsize=2031)
+chi counts Counter({('leaf', 2): 14925, ('leaf', 3): 12767, ('rescued', 'precision'): 4973, ('leaf', 1): 3094, ('failed', 2): 2460, ('failed', 3): 2038, ('leaf', 4): 1962, ('failed', 1): 920, ('rescued', 'anchor'): 503, ('rescued', 'spread'): 149, ('rescued', 'small'): 131, ('rescued', 'eps'): 55, ('rescued', 'k'): 39, ('rescued', 'act'): 10, ('rescued', 'energy'): 1})
+centred edge counts Counter({'calls': 295587, 'passed': 99082})

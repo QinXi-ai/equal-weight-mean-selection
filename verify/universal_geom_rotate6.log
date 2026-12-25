@@ -1,0 +1,6 @@
+cell 90 23 0 single 24 {'second-high': 1, 'nodes': 3319, 'water': 84, 'depth': 22, 'capacity': 8, 'direct': 13, 'layers': 345, 'y-layers': 2590, 'refine': 1141, 'y-rotate': 1017, 'rotate': 69}
+cell 95 24 0 single 24 {'second-high': 1, 'nodes': 6333, 'water': 85, 'depth': 22, 'capacity': 8, 'direct': 10, 'layers': 337, 'y-layers': 5553, 'refine': 2632, 'y-rotate': 3244, 'rotate': 95}
+cell 111 27 0 single 24 {'second-high': 1, 'nodes': 3667, 'water': 78, 'depth': 22, 'capacity': 8, 'direct': 16, 'layers': 302, 'y-layers': 2831, 'refine': 1300, 'y-rotate': 1310, 'rotate': 130}
+cell 122 29 0 single 24 {'nodes': 3247, 'water': 72, 'depth': 22, 'capacity': 8, 'direct': 20, 'layers': 272, 'y-layers': 2567, 'refine': 1112, 'rotate': 140, 'y-rotate': 1013}
+cell 139 32 0 single 24 {'nodes': 3193, 'water': 66, 'depth': 22, 'capacity': 8, 'direct': 26, 'layers': 253, 'y-layers': 2614, 'refine': 1111, 'rotate': 133, 'y-rotate': 1030, 'y-direct': 1}
+PASS 5 cells in 5 dimensions {'second-high': 3, 'nodes': 19759, 'water': 385, 'capacity': 40, 'direct': 85, 'layers': 1509, 'y-layers': 16155, 'refine': 7296, 'y-rotate': 7614, 'rotate': 567, 'depth': 22, 'y-direct': 1}

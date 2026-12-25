@@ -1,0 +1,48 @@
+PASS mass endpoints 4/5 cut 37/200 nominal 179/1000 margin 7897/8000000
+PASS mass endpoints 6 cut 37/200 nominal 4/25 margin 27407197/4000000000
+PASS mass endpoints 7 cut 37/200 nominal 17/100 margin 1147109/400000000
+PASS mass endpoints 8 cut 37/200 nominal 3/20 margin 3124709/400000000
+PASS mass endpoints 9a cut 7/40 nominal 13/100 margin 30957/3200000
+PASS mass endpoints 9b cut 17/100 nominal 13/100 margin 209607/25000000
+PASS mass endpoints 10 cut 161/1000 nominal 3/25 margin 410357093/50000000000
+PASS mass endpoints 12 cut 39/250 nominal 3/25 margin 2219031/312500000
+PASS mass endpoints 15 cut 7/50 nominal 3/25 margin 176119/50000000
+PASS mass endpoints 18 cut 17/125 nominal 3/25 margin 256/78125
+PASS mass endpoints 20 cut 13/100 nominal 3/25 margin 321/160000
+PASS mass endpoints 25 cut 13/100 nominal 3/25 margin 161/80000
+PASS mass endpoints 30+ cut 3/25 nominal 3/25 margin 0
+BEGIN no prefix 6 python -B -u review_band6_small.py 6 7 .764 .819 .016 .16
+PASS preliminary 6-7 restricted {'eta': Fraction(412524257,2000000000),'E': Fraction(12723312751,10000000000),'theta': Fraction(2110638307,10000000000),'split': Fraction(4519020551,5000000000),'J': Fraction(1249735761,5000000000),'emax': Fraction(16472554443,10000000000)}
+PASS profile 6 7 191/250 819/1000 2/125 leaves 4624 excluded 457 depth 15 volume 11/4200
+outward millionths {'T': 537500,'C': 168187,'U': 505678,'H': 325485,'b': 793737,'kap': 565871,'g': 258573,'pair': 84547,'tau': 309560,'sig': 258573,'defect': 478413,'e': 867355,'peak': 7854122,'V': 5364771,'beta': 18325,'eta': 173243,'ell': 98808,'Tup': 1063648,'G': 155700,'Gmin': 50421,'S': 612975,'floorG': -66715,'tcap': 238948,'x': 764000,'z': 819000,'etaR': 1272332,'scale': 6000000}
+PASS small 6 7 191/250 819/1000 4/25 37/200 29/100 e 2511812941/5000000000 leaves 167 excluded 24 depth 20 volume 1287/64000 goal 129/200 H 2
+outward millionths {'T0': 2090129,'M/T': 891983,'W/D': 644387}
+PASS no prefix 6 stable lines 5
+BEGIN no prefix 7 python -B -u review_band7_small.py
+PASS preliminary 7-8 {'onset': Fraction(997433909,1000000000),'eta': Fraction(2198887249,10000000000),'E': Fraction(15774554383,10000000000),'theta': Fraction(2236450489,10000000000),'split': Fraction(9708145869,10000000000),'J': Fraction(1249851971,5000000000)}
+PASS profile 7 8 0 823/1000 2/25 leaves 1769 excluded 768 depth 23 volume 823/28000
+outward millionths {'T': 400000,'C': 217860,'U': 487432,'H': 370503,'b': 778894,'kap': 556739,'g': 221106,'pair': 49729,'tau': 272835,'sig': 190030,'defect': 751039,'e': 905317,'peak': 8133643,'V': 7084770,'beta': 14071,'eta': 149415,'ell': 74023,'Tup': 1130641,'G': 201348,'Gmin': 44882,'S': 633567,'floorG': -40826,'tcap': 193042,'x': 0,'z': 823000,'etaR': 1577456,'scale': 7000000}
+PASS 7 <= r <= 8,cut >= 17/100 boxes 2154 excluded 363 depth 22 volume 2469/10000
+per 1e6: lower T0 2515544 upper M/T 880888 upper W/D if V'<1/4 693829 goal 8987/12950 k 43/200
+PASS small-variance hypothesis for actual cut 7/40 rate 29/100
+PASS no prefix 7 stable lines 6
+BEGIN no prefix 8 python -B -u review_local_small10.py 8
+PASS 8 <= r <= 9,cut >= 3/20 boxes 1084 excluded 174 depth 22 volume 875903/4800000
+per 1e6: lower T0 2633375 upper M/T 905892 upper W/D if V'<1/4 674415 goal 3913/5800 k 43/200
+PASS no prefix 8 stable lines 2
+BEGIN no prefix 9 python -B -u review_local_small10.py 9
+PASS 9 <= r <= 10,cut >= 13/100 boxes 1390 excluded 99 depth 23 volume 104027/750000
+per 1e6: lower T0 2407838 upper M/T 935378 upper W/D if V'<1/4 721265 goal 2279/3150 k 43/200
+PASS no prefix 9 stable lines 2
+BEGIN no prefix 10 python -B -u review_local_small10.py 10
+PASS 10 <= r <= 15,cut >= 3/25 boxes 693 excluded 88 depth 19 volume 793807/2000000
+per 1e6: lower T0 3036504 upper M/T 944950 upper W/D if V'<1/4 751530 goal 301/400 k 43/200
+PASS no prefix 10 stable lines 2
+BEGIN no prefix 15 python -B -u review_local_small.py
+PASS small variance preliminary W/B 7770415621/10000000000 4674264259/5000000000 8730950559/10000000000
+PASS W/D_V 1 B <= 90740741/5000000000 E/(U D_V) <= 1187861413/2000000000 W/D_V <= 3725239811/5000000000
+PASS W/D_V 2 B <= 85419117/10000000000 E/(U D_V) <= 5052983323/10000000000 W/D_V <= 3106679931/5000000000
+PASS W/D_V 3 B <= 57512141/10000000000 E/(U D_V) <= 235495183/500000000 W/D_V <= 5765218181/10000000000
+PASS E max(.215,phi(P_X)) <= V' for r>=15,f0 in [.18,.21]
+PASS no prefix 15 stable lines 5
+PASS no prefix upper 6 ['6', '7', '8', '9', '10', '15']

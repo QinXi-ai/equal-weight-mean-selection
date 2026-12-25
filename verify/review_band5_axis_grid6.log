@@ -1,0 +1,52 @@
+integer-sector Bernstein restriction
+integer pairs 19 [(191, 41), (192, 41), (193, 41), (193, 42), (194, 41), (194, 42), (195, 41), (195, 42), (196, 41), (196, 42), (197, 42), (198, 42), (199, 42), (200, 42), (200, 43), (201, 42), (201, 43), (202, 42), (202, 43)]
+mean-zero residual reciprocal bound
+sign restricted amplitude and positive edge energy
+separate regression directions
+two-sided exceptional mass and signed regression
+one-sided weighted cap
+centered edge norm and signed extremes
+one high label, integer lower limit
+outcome dependent amplitude
+joint subdivision with signed shift 8 R5
+centred edge and finite k
+half-grid radius and chi partition 0
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+PASS preliminary 5-6 restricted {'eta': mpq(2360155147,10000000000), 'E': mpq(6133515617,5000000000), 'theta': mpq(1221915977,5000000000), 'split': mpq(1141913511,1000000000), 'sig': mpq(4616588393,10000000000), 'J': mpq(2498686397,10000000000), 'emax': mpq(8531539009,5000000000)}
+PASS profile 23/4 47/8 7951/10000 823/1000 1/125 leaves 2298 excluded 190 depth 13 volume 279/1351250
+outward millionths {'T': 562500, 'C': 177732, 'U': 488697, 'H': 331332, 'b': 789075, 'kap': 556206, 'g': 267265, 'pair': 90770, 'tau': 315429, 'sig': 267265, 'defect': 443816, 'e': 865029, 'peak': 7638797, 'V': 4653876, 'beta': 19852, 'eta': 199751, 'ell': 118236, 'Tup': 1020817, 'G': 153285, 'Gmin': 57102, 'S': 606208, 'floorG': -60699, 'tcap': 244462, 'x': 795100, 'z': 823000, 'etaR': 1217487, 'scale': 5000000}
+sector constants {'e': mpq(2420476123,5000000000), 'defect': mpq(67117657,5000000000), 'Tmin': mpq(4761,256), 'T0 crude': mpq(6787451113,1250000000), 'f0': mpq(9,50), 'limit': mpq(63,100)}
+BEGIN axis 23/4 47/8 7951/10000 823/1000 1/125 37/200 29/100 polymean precheck seconds 28.41
+profile extents {'1/4': (0.68424, 0.90385), '1/2': (0.636499, 0.956365), '3/4': (0.598306, 1.006494), '1': (0.5625, 1.020816), '5/4': (0.5625, 1.020816)}
+region (mpq(0,1), mpq(1964415672157,330625000000), mpq(0,1), mpq(2420476123,5000000000), mpq(0,1), mpq(1,1), mpq(399670807587,2500000000000), mpq(88441,160000))
+progress 500 44 20 volume 0.0044479 seconds 327.83 Counter({'precision': 412, 'spread': 46, 'k': 26, 'act': 16, 'eps': 6, 'small': 5, 'energy': 1})
+progress 1000 180 20 volume 0.0161133 seconds 595.59 Counter({'precision': 798, 'spread': 106, 'k': 59, 'act': 24, 'eps': 11, 'small': 9, 'energy': 2})
+progress 1500 346 20 volume 0.0364532 seconds 804.16 Counter({'precision': 1078, 'spread': 173, 'k': 134, 'act': 53, 'small': 43, 'eps': 27, 'energy': 2})
+progress 2000 618 21 volume 0.0574188 seconds 983.41 Counter({'precision': 1336, 'k': 229, 'spread': 219, 'act': 109, 'small': 82, 'eps': 31, 'energy': 2})
+progress 2500 778 21 volume 0.3068237 seconds 2389.19 Counter({'precision': 1737, 'spread': 254, 'k': 252, 'act': 141, 'small': 84, 'eps': 36, 'energy': 3})
+progress 3000 867 21 volume 0.504528 seconds 2461.95 Counter({'precision': 2188, 'spread': 280, 'k': 266, 'act': 145, 'small': 84, 'eps': 38, 'energy': 10, 'anchor': 1})
+progress 3500 1045 21 volume 0.5110931 seconds 2519.77 Counter({'precision': 2671, 'spread': 289, 'k': 266, 'act': 145, 'small': 84, 'eps': 38, 'energy': 14, 'anchor': 1})
+progress 4000 1163 21 volume 0.5178757 seconds 2600.94 Counter({'precision': 3162, 'spread': 295, 'k': 266, 'act': 145, 'small': 84, 'eps': 38, 'energy': 19, 'anchor': 1})
+progress 4500 1348 21 volume 0.5226173 seconds 2689.45 Counter({'precision': 3658, 'spread': 295, 'k': 266, 'act': 145, 'small': 84, 'eps': 38, 'energy': 23, 'anchor': 1})
+progress 5000 1472 21 volume 0.52882 seconds 2736.75 Counter({'precision': 4153, 'spread': 295, 'k': 266, 'act': 145, 'small': 84, 'eps': 38, 'energy': 28, 'anchor': 1})
+progress 5500 1622 21 volume 0.539093 seconds 2789.72 Counter({'precision': 4640, 'spread': 300, 'k': 271, 'act': 146, 'small': 84, 'eps': 39, 'energy': 30, 'anchor': 1})
+progress 6000 1660 21 volume 0.5600586 seconds 2845.22 Counter({'precision': 5118, 'spread': 302, 'k': 273, 'act': 146, 'small': 85, 'energy': 40, 'eps': 39, 'anchor': 1})
+progress 6500 1784 21 volume 0.7641754 seconds 2918.89 Counter({'precision': 5584, 'spread': 319, 'k': 275, 'act': 146, 'small': 85, 'energy': 55, 'eps': 40, 'anchor': 5})
+progress 7000 1937 21 volume 0.7726326 seconds 2959.11 Counter({'precision': 6080, 'spread': 319, 'k': 275, 'act': 146, 'small': 85, 'energy': 58, 'eps': 40, 'anchor': 5})
+progress 7500 2070 21 volume 0.7896423 seconds 2998.58 Counter({'precision': 6577, 'spread': 320, 'k': 275, 'act': 146, 'small': 85, 'energy': 60, 'eps': 40, 'anchor': 5})
+PASS joint axis verification leaves 7833 excluded 2130 depth 21 volume 4670279640463238870329918832306443/4132812500000000000000000000000000
+outward millionths {'M': 12972057, 'act': 0, 'eps': 436500, 'anchor': 635478, 'small': 517389, 'W': 2660837, 'Lam': 1724006, 'R': 444914, 'X': 353677, 'energy': 781310, 'kdy': 593592, 'dz': 2140652, 'ratio': 999999, 'ik': 200000, 'iS': 234911}
+END axis 23/4 47/8 7951/10000 823/1000 1/125 37/200 29/100 polymean passed True seconds 3049.84
+cache CacheInfo(hits=42280, misses=2653, maxsize=2048, currsize=2048) CacheInfo(hits=2183234, misses=290575, maxsize=8192, currsize=8192) CacheInfo(hits=4346523, misses=430440, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=42324, misses=2609, maxsize=12000, currsize=2609)
+envelope cache CacheInfo(hits=104174, misses=2585, maxsize=16384, currsize=2585)
+chi counts Counter()
+centred edge counts Counter({'calls': 78793, 'passed': 32182})
+signed checks Counter({'considered': 10852, 'residual': 2673, 'negative': 10})
+weight checks Counter({'calls': 103520, 'passed': 5678})
+one-sided cap checks Counter({'law': 226360})
+two-sided mass counts Counter({'filtered': 54005})
+direction checks Counter({'choices': 226360, 'asymmetric': 70669, 'strict W': 10319})
+sign checks Counter({'calls': 41247, 'positive': 15662, 'passed': 314})
+residual moment checks Counter({'considered': 81822})
+finite profile rows Counter({'rows': 26322, 'empty': 339})

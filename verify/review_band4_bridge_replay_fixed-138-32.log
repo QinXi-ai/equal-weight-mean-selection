@@ -1,0 +1,18 @@
+PASS R5 full preliminary, profile and small 12904 174 992942
+PASS R5 grid 6 profile 2298 axis 7833 historic 10 ratio 999999
+PASS R5 grid 9 profile 276 axis 1597 historic 3 ratio 999996
+PASS R5 grid 8 profile 1151 axis 9157 historic 9 ratio 999996
+PASS R5 grid 11 profile 1136 axis 12370 historic 4 ratio 999994
+PASS fixed 121 29 profile 62 small 34 axis 13830 ratios 997996 1000000
+PASS fixed 127 30 profile 61 small 30 axis 4976 ratios 997982 999991
+PASS fixed 132 31 profile 62 small 30 axis 7793 ratios 987432 1000000
+PASS fixed 138 32 profile 62 small 29 axis 4224 ratios 985970 999991
+PASS fixed 144 33 profile 59 small 27 axis 2536 ratios 981092 999988
+PASS fixed 150 34 profile 58 small 25 axis 1842 ratios 986655 999978
+PASS fixed 156 35 profile 58 small 25 axis 1476 ratios 967175 999986
+PASS v18 R5 7 remaining 0 unique v18 additions 8 [(121, 29), (127, 30), (132, 31), (138, 32), (144, 33), (150, 34), (155, 35), (156, 35)]
+R4 residual from these sources only [(64, 18), (65, 18), (65, 19), (66, 19), (67, 19), (68, 19), (69, 19), (71, 20), (72, 20), (73, 20), (74, 20), (77, 21), (78, 21), (79, 21), (83, 22), (84, 22), (89, 23), (94, 24), (110, 27)]
+PASS preflight review_band4_bridge1.json files 76 jobs 12
+BEGIN replay fixed-138-32 python -B -u review_band4_axis.py 138 32 1/80 8 64 65000 37/200 29/100
+PASS replay fixed-138-32 stable lines 47
+PASS full requested replay 1 ['fixed-138-32']

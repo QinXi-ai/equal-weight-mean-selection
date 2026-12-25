@@ -1,0 +1,14 @@
+tilt method many parameters 7 7.125 .765 .776 .004 .185 .29 54 6500
+PASS preliminary 7-8 {'onset': mpq(997433909,1000000000), 'eta': mpq(2198887249,10000000000), 'E': mpq(15774554383,10000000000), 'theta': mpq(2236450489,10000000000), 'split': mpq(9708145869,10000000000), 'J': mpq(1249851971,5000000000)}
+PASS profile 7 57/8 153/200 97/125 1/250 leaves 7736 excluded 308 depth 15 volume 11/199500
+outward millionths {'T': 606250, 'C': 235640, 'U': 613537, 'H': 410623, 'b': 818298, 'kap': 620928, 'g': 190677, 'pair': 49330, 'tau': 272288, 'sig': 190677, 'defect': 369154, 'e': 829509, 'peak': 7850559, 'V': 5347612, 'beta': 13025, 'eta': 175227, 'ell': 99118, 'Tup': 978248, 'G': 121579, 'Gmin': 60879, 'S': 542730, 'floorG': -9536, 'tcap': 188791, 'x': 765000, 'z': 776000, 'etaR': 1275469, 'scale': 7000000}
+BEGIN axis 7 57/8 153/200 97/125 1/250 37/200 29/100 polyfast precheck seconds 12.38
+profile extents {'1/4': (0.714749, 0.856186), '1/2': (0.670187, 0.900748), '3/4': (0.63725, 0.933685), '1': (0.610125, 0.962747), '5/4': (0.60625, 0.978247)}
+progress 500 59 21 Counter({'precision': 385, 'spread': 94, 'act': 9, 'small': 9, 'k': 5, 'eps': 2, 'anchor': 2})
+progress 1000 125 21 Counter({'precision': 870, 'spread': 102, 'act': 9, 'small': 9, 'energy': 7, 'k': 5, 'anchor': 5, 'eps': 2})
+progress 1500 145 21 Counter({'precision': 1365, 'spread': 102, 'act': 9, 'small': 9, 'energy': 7, 'k': 5, 'anchor': 5, 'eps': 2})
+progress 2000 176 21 Counter({'precision': 1842, 'spread': 108, 'energy': 23, 'act': 9, 'small': 9, 'anchor': 6, 'k': 5, 'eps': 2})
+PASS axis verification leaves 2036 excluded 176 depth 21 volume 233204943720751422233/87500000000000000000
+outward millionths {'M': 14065512, 'act': 0, 'eps': 519542, 'anchor': 787803, 'small': 560285, 'W': 3508512, 'Lam': 1399682, 'R': 434025, 'X': 272633, 'energy': 753858, 'kdy': 260661, 'dz': 1739127, 'ratio': 999915, 'ik': 142858, 'iS': 162944}
+END axis 7 57/8 153/200 97/125 1/250 37/200 29/100 polyfast passed True seconds 207.38
+cache CacheInfo(hits=11570, misses=541, maxsize=2048, currsize=541) CacheInfo(hits=1238169, misses=64219, maxsize=8192, currsize=8192) CacheInfo(hits=1856371, misses=28464, maxsize=16384, currsize=16384)

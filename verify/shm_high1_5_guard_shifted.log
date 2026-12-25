@@ -1,0 +1,12 @@
+PASS onset, water, small variance, peeling and rounding constants dimension 216000 V < 268/25 U > 189/200 H > 26
+PASS shifted rounding rational boxes 768 covered 0 96/125
+W_ratio <= 1102553 / 1000000 box 767
+activation <= 666228 / 1000000 box 767
+eps <= 332170 / 1000000 box 767
+max_state <= 634101 / 1000000 box 601
+Lam <= 1066831 / 1000000 box 767
+R <= 237583 / 1000000 box 767
+energy <= 947827 / 1000000 box 70
+kdy <= 12795 / 1000000 box 767
+dz <= 707812 / 1000000 box 306
+normalized <= 886273 / 1000000 box 306

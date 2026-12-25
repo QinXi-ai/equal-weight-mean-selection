@@ -1,0 +1,18 @@
+half-grid radius and chi partition 4
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+PASS preliminary 6-7 restricted {'eta': mpq(412524257,2000000000), 'E': mpq(12723312751,10000000000), 'theta': mpq(2110638307,10000000000), 'split': mpq(4519020551,5000000000), 'J': mpq(1249735761,5000000000), 'emax': mpq(16472554443,10000000000)}
+PASS profile 13/2 27/4 7777/10000 7999/10000 1/200 leaves 29915 excluded 1493 depth 17 volume 37/146250
+outward millionths {'T': 593750, 'C': 219770, 'U': 573680, 'H': 388958, 'b': 807761, 'kap': 597049, 'g': 213451, 'pair': 60663, 'tau': 287656, 'sig': 213451, 'defect': 389990, 'e': 840051, 'peak': 7796630, 'V': 5143604, 'beta': 15402, 'eta': 181265, 'ell': 103957, 'Tup': 988117, 'G': 131699, 'Gmin': 61170, 'S': 557443, 'floorG': -20432, 'tcap': 206090, 'x': 777700, 'z': 799900, 'etaR': 1257760, 'scale': 6000000}
+BEGIN axis 13/2 27/4 7777/10000 7999/10000 1/200 37/200 29/100 polymean precheck seconds 70.69
+profile extents {'1/4': (0.692342, 0.899795), '1/2': (0.651262, 0.942928), '3/4': (0.618398, 0.9799), '1': (0.59375, 0.988116), '5/4': (0.59375, 0.988116)}
+progress 500 76 17 Counter({'precision': 331, 'spread': 55, 'anchor': 35, 'small': 34, 'eps': 31, 'act': 11, 'k': 5, 'energy': 3})
+progress 1000 159 17 Counter({'precision': 798, 'spread': 68, 'anchor': 48, 'small': 34, 'eps': 31, 'energy': 14, 'act': 11, 'k': 5})
+progress 1500 236 17 Counter({'precision': 1291, 'spread': 70, 'anchor': 48, 'small': 34, 'eps': 31, 'energy': 14, 'act': 11, 'k': 5})
+progress 2000 313 17 Counter({'precision': 1769, 'spread': 74, 'anchor': 50, 'small': 34, 'eps': 31, 'energy': 28, 'act': 11, 'k': 5})
+PASS axis verification leaves 2184 excluded 313 depth 17 volume 45838865955074016352893/16900000000000000000000
+outward millionths {'M': 14601876, 'act': 0, 'eps': 525332, 'anchor': 945769, 'small': 743169, 'W': 3578570, 'Lam': 1575514, 'R': 446472, 'X': 291117, 'energy': 759806, 'kdy': 325841, 'dz': 1845500, 'ratio': 999988, 'ik': 200000, 'iS': 227135}
+END axis 13/2 27/4 7777/10000 7999/10000 1/200 37/200 29/100 polymean passed True seconds 853.34
+cache CacheInfo(hits=45409, misses=1768, maxsize=2048, currsize=1768) CacheInfo(hits=4739268, misses=375624, maxsize=8192, currsize=8192) CacheInfo(hits=8584168, misses=219956, maxsize=16384, currsize=16384)
+exchange cache CacheInfo(hits=45374, misses=1803, maxsize=12000, currsize=1803)
+envelope cache CacheInfo(hits=42709, misses=1219, maxsize=16384, currsize=1219)
+chi counts Counter({('leaf', 2): 4164, ('rescued', 'precision'): 1697, ('leaf', 1): 1506, ('leaf', 3): 1046, ('failed', 2): 842, ('failed', 1): 639, ('rescued', 'spread'): 25, ('rescued', 'small'): 25, ('rescued', 'anchor'): 17, ('rescued', 'eps'): 2})

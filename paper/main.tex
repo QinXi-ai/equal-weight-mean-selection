@@ -1,0 +1,43 @@
+% Compile using pdfLaTeX, with shell escape disabled. Run three times.
+\documentclass[12pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[a4paper,left=27.5mm,right=27.5mm,top=27.5mm,bottom=26mm,
+  headheight=24pt,headsep=7mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage[scaled=.91]{helvet}
+\usepackage[scaled=.93]{inconsolata}
+\usepackage{microtype,booktabs,array,enumitem,ragged2e}
+\usepackage{xcolor,tikz,titlesec,fancyhdr}
+\usepackage[pdfencoding=auto,psdextra,unicode,
+  pdftitle={Equal-weight mean selection in every dimension},
+  pdfauthor={Xi Qin},
+  pdfsubject={Sharp loss, branch ties and equality cases for COLT 2025 Question 1},
+  pdfkeywords={data selection, mean estimation, minimax loss, dependent rounding},
+  bookmarksnumbered=true,colorlinks=true]{hyperref}
+\usepackage{bookmark}
+\input{layout}
+\begin{document}
+\input{opening}
+\clearpage
+\input{value}
+\clearpage
+\input{equality}
+\clearpage
+\input{ties}
+\clearpage
+\input{certificates}
+\input{closing}
+\clearpage
+\appendix
+\input{arithmetic}
+\clearpage
+\input{example}
+\input{references}
+\label{lastpage}
+\end{document}

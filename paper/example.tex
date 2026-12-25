@@ -1,0 +1,147 @@
+\section{A complete certificate for the opening example}
+\label{app:worked}
+
+Here is a small proof from the archive that can be read independently of
+the high-dimensional argument. It certifies a law for \emph{every} target
+$x\ge0$ of length ten and sum four such that
+\begin{equation}\label{eq:94}
+ \sum_i K_i=4,\qquad M\preceq\tfrac23 Q(x).
+\end{equation}
+This proves the upper bound in the opening example by
+Section~\ref{sec:moments}. A zero target forces zero count by the
+diagonal, so we may pad short supports with zeros.
+
+\subsection{At most one target exceeds two fifths}
+
+Keep a largest target for the anchor. For the other nine write
+$t_i=x_i$, $u=2/5$, $z_i=f(t_i)=t_i/(1-2t_i)$. Seek binary tail
+counts $Y_i$ with total at most four and
+\begin{equation}\label{eq:94tail}
+ \E Y_i=(7t_i+z_i)/12,\qquad
+ \E Y_iY_j=(t_i z_j+t_j z_i)/12\quad(i\ne j).
+\end{equation}
+Substitution, using $2t_i z_i+t_i-z_i=0$, gives equality
+in~\eqref{eq:94} on the tail block. Assign the remaining count to the
+anchor. Zero row sums give the entire matrix.
+
+For ordered knots $G$ in $[0,u]$, form a polygon with the two extreme
+graph points and the intersections of consecutive tangents. For knots
+$a<c$ the intersection is
+\[
+ \left(\frac{a+c-4ac}{2(1-a-c)},\,\frac{a+c}{2(1-a-c)}\right).
+\]
+Set $L=7/24$, $R=3/8$, $G=(0,1/5,L,1/3,R,u)$.
+The polygon for $G$ has seven vertices. The two endpoints lie on
+the graph. The five other vertices lie below it.
+
+\begin{center}
+\begin{minipage}{.448\linewidth}
+\centering
+\begin{tikzpicture}[x=130mm,y=15mm,font=\sffamily\footnotesize]
+ \draw[rulegray] (-.004,2.15) -- (-.004,-.02) -- (.424,-.02);
+ \fill[paperblue] (0,0)--({1/8},{1/8})--({31/122},{59/122})--
+   ({17/54},{5/6})--({5/14},{17/14})--({7/18},{31/18})--(.4,2)--cycle;
+ \draw[ink,line width=.55pt] (0,0)--({1/8},{1/8})--({31/122},{59/122})--
+   ({17/54},{5/6})--({5/14},{17/14})--({7/18},{31/18})--(.4,2)--cycle;
+ \draw[sea,line width=1.15pt] plot[domain=0:.4,samples=71] (\x,{\x/(1-2*\x)});
+ \foreach \a/\b in {0/0,.125/.125,{31/122}/{59/122},{17/54}/{5/6},{5/14}/{17/14},{7/18}/{31/18},.4/2}{
+   \fill[ink] ({\a-.005},{\b-.043}) rectangle ({\a+.005},{\b+.043});
+ }
+ \node[anchor=north east,inner sep=1pt] at (-.004,0) {$0$};
+ \node[anchor=north,inner sep=1pt] at (.4,-.02) {$2/5$};
+ \node[anchor=east,inner sep=2pt] at (-.004,2) {$2$};
+ \node[anchor=west,text=sea,inner sep=0] at (.02,1.6) {$f(t)=t/(1-2t)$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.515\linewidth}
+Convexity puts the graph below the end chord and above every tangent.
+Hence it lies inside the polygon. Each graph point $(t_i,z_i)$ is a
+mixture of its vertices. We can mix independently for each label
+because~\eqref{eq:94tail} is affine in each pair separately.
+\end{minipage}
+\end{center}
+\noindent
+If a coordinate is in $[0,L]$ or $[R,u]$, mark it and use knots
+$(0,1/5,L)$ or $(R,u)$ for it. Use $G$ for the other eight.
+Up to permutation the resulting list contains $11\,001$ profiles.
+
+If all coordinates lie in $[L,R]$, instead prescribe
+\[
+ \E Y_i=4t_i/3-1/6,\qquad
+ \E Y_iY_j=(t_i+t_j)/3-1/6\quad(i\ne j).
+\]
+The ten corner types of this box suffice by affinity. For $h_i=t_i-1/3$
+the slack in the tail block is exactly $\tfrac32hh^\top\succeq0$.
+On extending to the anchor the full slack is a congruence of that block.
+The first checker verifies all $11\,011$ laws in these two lists.
+
+\newpage
+\subsection{Two or more targets exceed two fifths}
+
+Let $H\ge2$ targets be high, meaning $x_h>u$. Call the rest low.
+Define a probability vector $w$ supported on the high labels by
+$w_h=(x_h-u)/X$, where
+\[
+ X=4-Hu-\sum_{\rm low}t_i,\qquad
+ Z=20-2H-\sum_{\rm low}z_i .
+\]
+Keep $w$ fixed as the low coordinates move to polygon vertices.
+Set $x_h=u+Xw_h$, $z_h=2+Zw_h$ throughout. Thus
+$\sum x_i=4$ and $\sum z_i=20$ even at virtual vertices.
+Prescribe the mean $\mu=\E K$ and second moment $U=\E KK^\top$
+as follows, with $e_i$ the coordinate vectors,
+\begin{align}
+ \mu&=(7x+z)/12,\qquad d_i=t_i z_i+(t_i-z_i)/2,\notag\\
+ U&=\tfrac23\diag x+\tfrac1{12}(xz^\top+zx^\top)
+    -\tfrac16\sum_{\rm low} d_i(e_i-w)(e_i-w)^\top . \label{eq:94lift}
+\end{align}
+On the true graph every $d_i$ is zero, and
+$U-\mu x^\top-x\mu^\top+xx^\top=\tfrac23Q(x)$.
+Everywhere, $U\ones=4\mu$ and $U_{ii}=\mu_i$ for low labels.
+The correction in~\eqref{eq:94lift} cancels the product $t_i z_i$
+for each low coordinate, since its two coefficient vectors in $x,z$
+are both $e_i-w$. This makes the independent polygon mixtures valid
+even off the graph.
+
+At fixed polygon vertices the expressions have degree at most two
+in $w$. Apply~\eqref{eq:bernstein} with auxiliary degree $m=7$.
+A zero index $r_h$ moves that label to the low endpoint $(u,2)$,
+leaving $X,Z$ unchanged and adding no correction. If only one positive
+index remains, at least one low coordinate is $(u,2)$. The outer
+profiles above apply and row sums restore the full moments.
+
+For $j\ge2$ positive indices, enumerate unordered partitions of seven
+into $j$ positive parts and the multisets of $10-j$ low vertices.
+The exact numbers of coefficient laws are
+\begin{center}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+$j$ & 2 & 3 & 4 & 5 & 6 & 7 & Total\\
+Laws & $9\,009$ & $6\,864$ & $2\,772$ & $924$ & $210$ & $84$ & $19\,863$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+For instance, $j=2$ gives three partitions of seven. Each allows
+$\binom{14}{6}=3\,003$ multisets of eight low vertices, accounting
+for the first entry.
+
+The second checker verifies these laws, including within-group
+feasibility as described in Section~\ref{sec:cert}. The third rebuilds
+the moment targets at the individual-label level. The two lists have
+$11\,011+19\,863=30\,874$ laws altogether. This exhausts every target
+and proves~\eqref{eq:94}.
+
+\paragraph{Reproduce this appendix.}
+From the archive root run \texttt{python -B reproduce.py example}.
+It executes \pathcode{verify_tail94.py}, \pathcode{verify_lift94.py}
+and \pathcode{audit94.py}. The two weight files are
+\pathcode{tail94_laws.jsonl.gz} and \pathcode{lift94_laws.jsonl.gz}.
+No optimization software or other weight files are needed for this case.
+
+\paragraph{Reading one certificate by hand.}
+The first line of the first file is \texttt{[1,[[3,1]]]}.
+This is the inner corner with all nine $t_i=3/8$. The denominator is
+one. Column three, counting from zero, has weight one and selects
+three of the nine tails uniformly. Thus $\E Y_i=3/9=1/3$ and
+$\E Y_iY_j=3\cdot2/(9\cdot8)=1/12$ for $i\ne j$, as required.

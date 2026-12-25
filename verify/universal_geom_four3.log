@@ -1,0 +1,16 @@
+cell 106 26 0 {'second-high': 1, 'nodes': 4049, 'water': 195, 'depth': 20, 'capacity': 13, 'direct': 29, 'layers': 689, 'y-layers': 3580, 'refine': 1099, 'y-direct': 32, 'y-water': 75}
+cell 117 28 0 {'nodes': 2739, 'water': 156, 'depth': 20, 'capacity': 9, 'direct': 45, 'layers': 590, 'y-layers': 1670, 'y-direct': 42, 'refine': 570, 'y-water': 58}
+cell 128 30 0 {'nodes': 3191, 'water': 152, 'depth': 21, 'capacity': 9, 'direct': 47, 'layers': 612, 'y-layers': 2508, 'y-direct': 45, 'refine': 776, 'y-water': 52}
+cell 157 35 0 {'nodes': 3383, 'water': 126, 'depth': 22, 'direct': 41, 'layers': 631, 'y-layers': 2830, 'y-direct': 263, 'refine': 893, 'y-water': 49, 'capacity': 1}
+cell 163 36 0 {'nodes': 3353, 'water': 121, 'depth': 22, 'direct': 37, 'layers': 645, 'y-layers': 2722, 'y-water': 49, 'refine': 873, 'y-direct': 299, 'capacity': 1}
+cell 194 41 0 {'nodes': 2739, 'water': 114, 'depth': 22, 'direct': 35, 'layers': 612, 'y-layers': 1617, 'y-water': 41, 'refine': 608, 'y-direct': 443, 'capacity': 1}
+cell 201 42 0 {'nodes': 1033, 'water': 98, 'depth': 20, 'layers': 344, 'direct': 10, 'y-layers': 121, 'y-water': 31, 'refine': 64, 'y-direct': 42, 'capacity': 1}
+cell 202 42 0 {'nodes': 449, 'water': 93, 'depth': 16, 'direct': 8, 'layers': 101, 'y-layers': 34, 'y-water': 21, 'refine': 22, 'y-direct': 9, 'capacity': 1}
+cell 203 42 0 {'nodes': 255, 'water': 77, 'depth': 14, 'layers': 37, 'direct': 8, 'y-layers': 9, 'y-water': 6, 'refine': 5, 'capacity': 1}
+cell 207 43 0 {'nodes': 1895, 'water': 105, 'depth': 20, 'direct': 26, 'layers': 521, 'y-layers': 544, 'y-water': 31, 'refine': 295, 'y-direct': 342, 'capacity': 1}
+cell 208 43 0 {'nodes': 597, 'water': 94, 'depth': 17, 'layers': 161, 'direct': 14, 'y-layers': 59, 'y-water': 26, 'refine': 29, 'y-direct': 7, 'capacity': 1}
+cell 209 43 0 {'nodes': 321, 'water': 86, 'depth': 15, 'layers': 48, 'direct': 13, 'y-layers': 22, 'y-water': 15, 'refine': 13, 'y-direct': 3, 'capacity': 1}
+cell 214 44 0 {'nodes': 963, 'water': 96, 'depth': 17, 'y-layers': 126, 'y-water': 70, 'refine': 92, 'direct': 26, 'y-direct': 38, 'layers': 267, 'capacity': 1}
+cell 215 44 0 {'nodes': 447, 'water': 98, 'depth': 15, 'y-layers': 70, 'y-water': 52, 'refine': 57, 'direct': 18, 'layers': 50, 'y-direct': 8, 'capacity': 1}
+cell 216 44 0 {'nodes': 243, 'water': 78, 'depth': 14, 'y-layers': 31, 'y-water': 35, 'refine': 32, 'direct': 11, 'y-direct': 1, 'capacity': 1}
+PASS 15 cells in 15 dimensions {'second-high': 1, 'nodes': 25657, 'water': 1689, 'capacity': 43, 'direct': 368, 'layers': 5308, 'y-layers': 15943, 'refine': 5428, 'y-direct': 1574, 'y-water': 611, 'depth': 22}

@@ -1,0 +1,147 @@
+\section{When can two branches win?}\label{sec:ties}
+
+There are two different equalities to keep apart. Each population in
+\eqref{eq:shape} always has two optimal \emph{selection sizes} on its
+tails. This section asks when two different \emph{populations} give the
+same worst loss. The answer takes a simpler form on multiplying $C$
+by $dn$.
+
+\begin{theorem}[All ties and the regular simplex]\label{thm:ties}
+The first dimension where the equally weighted regular $d$-simplex is
+worst is $T_1=1$, $T_2=3$, and for $n\ge3$ it is
+\begin{equation}\label{eq:onset}
+ p_n=\left\lfloor\frac{n+1+\lfloor\sqrt n\rfloor}{2}\right\rfloor,
+ \qquad Q_n=(n-1)p_n(n-p_n),\qquad
+ T_n=n+p_n+\lfloor\sqrt{Q_n-1}\rfloor .
+\end{equation}
+For $d\ge4$ and $n\ge2$ there are at most two winning branches.
+All ties are of the following two kinds.
+\begin{enumerate}
+ \item At $d=T_n$ with $n\ge3$, branches $p_n,n$ tie exactly when
+       $Q_n$ is a square. Above $T_n$ only the regular branch wins.
+ \item Below $T_n$ the complete list, for integers $t\ge2$, is
+ \begin{equation}\label{eq:family}
+ p=2t^2-1,\quad n=2p,\quad d=2p+4t^3-3t,\quad
+ C(d,n)=t/d,\quad \text{winners }p,p+1 .
+ \end{equation}
+\end{enumerate}
+All winners can be found with $O(\log(2+\min\{d,n\}))$ integer
+arithmetic operations on $O(\log(2+dn))$-bit integers.
+\end{theorem}
+
+At a tie in~\eqref{eq:family} the two edge Gram matrices agree up to
+scale. Indeed both have $\rho=1/(2t+1)$ in~\eqref{eq:shape}.
+The populations have different masses. At $(40,14)$ one has $40$
+tails of mass $1/70$ and an anchor of mass $30/70$. The other has $40$
+tails of mass $1/63$ and an anchor of mass $23/63$. Their common shape
+has $\rho=1/5$. At $(9,4)$ the two values of $\rho$ are $1/3$ and $1$,
+so the shapes differ as well.
+
+\subsection{Where the regular simplex takes over}
+
+Take $d\ge4$, $n\ge3$. Put $X_j=db_j$ and $P=\min(n,\lfloor d/2\rfloor)$.
+For $2\le j\le P$, $X_j$ is the smaller root of $P_j(X)=0$, where
+\begin{equation}\label{eq:poly}
+ P_j(X)=n(j-1)X^2-j[2n(d-j)-(d-2j+1)]X
+                     +nj(d-j)(d-j+1).
+\end{equation}
+It is linear at $j=1$, still with root $X_1$.
+By Lemma~\ref{lem:branch},
+$d/2<X_j\le d-j+1<U_j$ for $j\ge2$, where $U_j$ is the larger root.
+The $U_j$ decrease strictly with $j$. To see this, substitute
+$U_j=(d-j+1)/(1-q_j)$, where $q_j$ is the positive solution of
+\[
+ q_j^2=\frac{d-2j+1}{d-j}\left(\frac1j-\frac1n+\frac{q_j}{n}\right).
+\]
+The right side at a fixed positive argument decreases strictly with
+$j$ and is less than one at argument one. Thus $0<q_j<1$ decreases.
+
+When $d\ge2n$, the regular branch is $X_n=d+1-n$, and
+\[
+ P_j(X_n)=(j-n)\bigl[(d+1-n-j)^2-(n-1)j(n-j)\bigr].
+\]
+We have $X_n<U_j$ for $2\le j<n$. The regular branch wins precisely
+when $d\ge n-1+\max_{2\le j<n}\{j+\sqrt{(n-1)j(n-j)}\}$.
+This is also the cutoff obtained in Sun~\cite[Corollary~27.1]{sunearly}
+by a two-candidate comparison for the envelope.
+
+\newpage
+Here is a single integer choice. Set $v=2j+1-n$. The expression being
+maximized increases from $j$ to $j+1$ when $v\le0$. For $v>0$,
+cancel $j$ on the two sides and square. Since
+$j(n-j)-(j+1)(n-j-1)=v$, the condition for an increase becomes
+\[
+ (n-1)v-1<2\sqrt{(n-1)(j+1)(n-j-1)} .
+\]
+Squaring again gives $v^2<n-1/(n-1)$, or $v<\sqrt n$ for these
+integers. This gives the unique maximizer $p_n$.
+Taking the ceiling yields~\eqref{eq:onset}, and equality with another
+branch requires a square $Q_n$. The candidate $j=n-1$ shows
+$T_n\ge3(n-1)\ge2n$.
+
+For completeness, on a regular simplex let $m=d+1$ and $r=n\bmod m$.
+Balancing the counts minimizes their sum of squares, giving
+$C_{\rm reg}=r(m-r)/[(m-1)n^2]$. If $n\ge m$, then
+$nC_{\rm reg}\le m/[4(m-1)]\le1/2$. For $n<m$ the scaled value is
+$(d+1-n)/d$. Below $2n-1$ this loses to the scalar branch.
+At $2n-1$ it ties the scalar branch, which loses to branch two when
+$n\ge3$. These observations also give $T_1,T_2$ directly.
+
+\subsection{Why the other ties must be adjacent}\label{sec:cubic}
+
+Below $T_n$, fix the winning value $X=\max_j X_j$. A useful change of
+view is to hold $X$ fixed in~\eqref{eq:poly} and let $j$ vary.
+The polynomial is now \emph{cubic} in the branch index.
+
+Suppose $i<j<n$ both win and $j\ge i+2$. Then $i\ge2$, so $j\ge4$.
+The comparison bound in Lemma~\ref{lem:room} below gives
+$d\ge3j$ and $X\le d-j<U_{j+1}$. Hence $P_k(X)\le0$ for every
+$1\le k\le j+1$. But the leading coefficient and constant term give
+\begin{equation}\label{eq:cubic}
+ P_k(X)=n(k-i)(k-j)(k-w),\qquad w=\frac{X^2}{ij}.
+\end{equation}
+The sign at $k=i+1$ forces $w\le i+1$. The sign at $k=j+1$ then
+gives a contradiction. This rules out all separated internal ties and
+also rules out three winners.
+
+The arithmetic of the adjacent case, and the exact search algorithm,
+are proved in Appendix~\ref{app:arithmetic}. The converse in
+\eqref{eq:family} is particularly short. For the displayed parameters,
+$d\ge2n$ and a direct substitution gives
+\[
+ P_k(2tp)=2p(k-p)(k-p-1)(k-2p).
+\]
+This is nonpositive for every legal integer $k$. At $k=n$,
+$2tp-X_n=t-1>0$, so $2tp=U_n$. All other upper roots are strictly
+larger. Only $p$ and $p+1$ attain $2tp$ as their smaller root. Thus
+they both win, strictly ahead of the regular simplex.
+
+\paragraph{Reading the winners at budget fourteen.}
+Here $p_n=9$, $Q_n=585$ and $T_n=47$. Each horizontal segment
+below marks the dimensions where its index wins. The two small squares
+at dimension $40$ mark the first tie in~\eqref{eq:family}. At $47$ the
+winner jumps from $9$ to $14$. Indices $10$ through $13$ never win.
+
+\begin{center}
+\begin{tikzpicture}[x=.0186\linewidth,y=1.8mm,font=\sffamily\footnotesize]
+ \fill[paperblue] (46.5,0) rectangle (50.5,16);
+ \draw[rulegray,line width=.6pt] (.5,0) -- (50.5,0);
+ \foreach \d in {1,4,11,17,23,29,35,40,45,47,50}{
+   \draw[rulegray,line width=.5pt] (\d,0) -- (\d,-.7);
+   \node[anchor=north,inner sep=.5pt,text=ink] at (\d,-.95) {\d};
+ }
+ \node[anchor=east,text=soft,inner sep=0] at (-.45,-2.1) {$d$};
+ \node[anchor=west,text=soft,inner sep=0] at (.65,14) {Winning index $p$};
+ \foreach \a/\b/\p in {1/3/1,4/10/2,11/16/3,17/22/4,23/28/5,29/34/6,35/40/7,40/44/8,45/46/9,47/50/14}{
+   \draw[sea,line width=1.7pt] ({\a-.42},\p) -- ({\b+.42},\p);
+   \node[anchor=south,inner sep=1.4pt,text=sea,font=\sffamily\footnotesize\bfseries]
+      at ({(\a+\b)/2},\p) {\p};
+ }
+ \draw[copper,line width=.45pt] (40,0) -- (40,7);
+ \foreach \p in {7,8}{
+   \fill[copper] (39.76,{\p-.38}) rectangle (40.24,{\p+.38});
+ }
+ \node[anchor=east,inner sep=1pt,text=copper] at (39.4,14) {Tie at $d=40$};
+ \draw[copper,line width=.5pt] (39.55,14) -| (40,8.9);
+\end{tikzpicture}
+\end{center}

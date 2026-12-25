@@ -1,0 +1,109 @@
+finite_bridge_complete_48.csv 1612 1334 8684aed0f9cdf71578047b39507321a856a7e90bb53e31a62335777cfbc862fa
+universal_geom_cells1.csv 258 258 d3a1f7239c6e95c2951766c0c4b023d0d2c39f9b91b65767e7e823f7170d5b1a
+universal_geom_cells2.csv 145 145 d8dd6dc342a4d2d77287a19094f615aa359b4a588005a146ae157e6571143296
+universal_geom_center_cells1.csv 91 91 39808d3533dbfec51be683c147e9749081cb39048c19f146be29874106ebd81a
+universal_geom_frontier1.csv 555 555 082cbd6abe1d711032c06ecc7a7437a8c572bbab336868516d0edc15a30228e0
+universal_geom_minimum1.csv 1115 534 f658a1e6d6ae8c30206ca7be417a610d094ed6f60d3438b0e6f073d574333cd3
+universal_geom_four1.csv 34 34 2c58929f42810c5514079cf05532a3899d4f1f4c890ff7f1f01e61978db83627
+universal_geom_four2.csv 14 14 acc25c40a1ca9dbfc57923fc053f948aabb18fc38a69117309b604253a1faae5
+universal_geom_four3.csv 15 15 052e2f766353a13947905f8f6db7454c3a853671372a8d0aedae637949d97dbf
+universal_geom_rotate1.csv 1 1 3c65564fbef3a38b8fa44027bb7a37674eef383a35840331dacb3a231998623e
+universal_geom_rotate2.csv 4 4 670f25bd08d756c1edd7a38699af1c9b46ec44996c4adeb9fcd7b03844639ca9
+universal_geom_rotate3.csv 2 2 d0d8fda690e3512f5844367dbf587d72fc6ac41bff6f5dc811ec247e650ea126
+universal_geom_rotate4.csv 3 3 739cc063e988f17724442ebc7ac1c021e38dcc6a24a906d5868e9f8789741632
+universal_geom_rotate5.csv 2 2 4e8604e7def6ccfeac62ce20818c4a1eab0b20f451b648e9f23aa161ea04c2e0
+universal_geom_rotate6.csv 5 5 2b53df23ea00783fc4c8aadbd384ad39a9e11e8bea31a73e98a148bf950cfa5b
+universal_geom_rotate7.csv 1 1 9be658bd4688ebc1a2358f25d52c07bd7d758283225ef64963d0ce478d1b4541
+universal_geom_rotate8.csv 1 1 6d19adf85e49ed7dcdab90a216ba027d2020eadf4d2ac0b9107617a839836761
+universal_geom_rotate9.csv 1 1 f25e821f0dd22789a0ce7b9d1edaefc217a201c060f8455bed5ff327627571cf
+universal_geom_rotate10.csv 1 1 ebe6829ad283bc515219b56443202638bac40dd4fbf243705208835c1072456f
+universal_geom_rotate11.csv 2 2 6feebee18ed63008ca5046562ad03862f214d567ff64b4376d09244490943521
+universal_geom_rotate12.csv 1 1 d3dcccf0ded25f17ffc24127a390aa5b7142b53f392ec4d273f7b7070897ce7d
+universal_geom_rotate15.csv 3 3 1cafa1212d9f622e4f241e7e74789ca33e080a345b743f75e0963be9ddfaec63
+universal_geom_rotate17.csv 1 1 2974f7ebec940d3c35ea733e59618fbeed1fcc43205b87b7f42661a3367d4b1e
+universal_geom_rotate18.csv 1 1 b8864e2be58a7bae3fe8f43099a572728e5d334c066cd19854bddf1d63057a16
+universal_geom_rotate19.csv 1 1 137ee906c0d609feaf83ba9c58748353d0e5f22972ef23e54d3c4cf8804fc436
+universal_geom_rotate22.csv 1 1 a7a4910bb4d78c4d4123556d7ccbbc6c6ab1d6b18f3fdc435a0bab1576a73f02
+universal_geom_rotate23.csv 1 1 d8087566162df6259c11aa28020747ccd02acffe893fa02845fa94ac9e14399e
+universal_geom_rotate24.csv 1 1 1c6ee28962192f1b6dd407f84e3d01204076db8b01160725c0a420eb3353456d
+axis8_cover1.csv 217 217 fc3bdc299cc4b9031b0e6101d430722f2cceef0c7ae26ad6ff39ea4c29f81d2d
+review_band7_cover5.csv 169 169 80b5b81b4031bdc65981ed07abc7c5bea8c2a41304e9ab504e16941a59fa52a1
+review_band6_cover5.csv 120 120 896e91d71e8ebbe52d8aef270b83eba6305d6a74a0bb62e2badd868a0c9c9cc9
+review_band4_cover2.csv 7 7 62dc27ef3bf9b847feb6fa17dbf3196fdded1804c968f3c685976864594b9469
+review_band5_joint4.csv 25 25 f8782621a41ba9be1e852715fcbe1ae6b44f4007b42659e33e25823de3bf5aa4
+PASS bridge tail from ceil(7d^(2/3)/5) 513 999 487 rows
+PASS plans and digests verified_frontier1.json ['cell-32-12', 'cell-32-13', 'cell-33-12', 'cell-36-12', 'cell-37-12', 'cell-38-12', 'cell-39-12', 'cell-40-12', 'cell-41-12'] files 49 bytes 3117695115
+Source changes since replay ['audit_affine_shift.py', 'cover_union.py', 'finite_bridge_branch.py', 'finite_bridge_branch_audit.py', 'finite_bridge_regression.py', 'finite_bridge_regression_audit.py', 'review_axis_latent.py', 'review_band5.py', 'review_band6_anchor.py', 'review_band6_cover.py', 'review_band6_exchange.py', 'review_band6_slope.py', 'review_band7.py', 'review_band7_filter.py', 'universal_geom_four.py', 'universal_geom_four_audit.py', 'universal_geom_pair.py']
+cells verified_frontier1.json 04f7339559a2c50b6464fcd5bb120063cf351b3cd9f8bc188b687cbe723e19d9
+PASS plans and digests verified_frontier2.json ['cell-35-12'] files 6 bytes 918481360
+Source changes since replay ['audit_affine_shift.py', 'audit_projected.py', 'finite_bridge_branch_audit.py', 'finite_bridge_pad_cov.py', 'finite_bridge_pad_scan.py', 'projected_build.py', 'projected_laws.py', 'projected_plan.py', 'review_axis_latent.py', 'review_band5_axis.py', 'review_band5_grid.py', 'review_band5_signed.py', 'review_band5_signed_checks.py', 'review_band5_small.py', 'review_band5_weight.py', 'review_band6_anchor.py', 'review_band6_cover.py', 'review_band6_exchange.py', 'review_band6_slope.py', 'review_band7.py', 'review_band7_filter.py', 'universal_geom_four.py', 'universal_geom_pair.py', 'universal_geom_rotate.py']
+cells verified_frontier2.json 17bedc138d185c035fb77c7007141b06c62dfa04c585fc8d90a86c35efcf0c15
+PASS unique files in cell receipts 55
+PASS candidate inventory projected_cert1 [(42, 13), (43, 13), (44, 13)] {'profiles': 40620, 'size': 13136707, 'laws': 42773, 'atoms': 733954, 'files': 132}
+projected projected_cert1 571959e98eb0367fcc4e11e09acb3ecb925910fb0cab4d3cb24953fa3fac4400
+PASS candidate inventory projected_cert2 [(36, 13), (37, 13)] {'profiles': 88090, 'size': 47706761, 'laws': 88743, 'atoms': 1642621, 'files': 116}
+projected projected_cert2 a1026a196ff183b800afe08cc004558512d740b574ecd4f0807a3f039b51af39
+PASS candidate inventory projected_cert3 [(34, 12), (38, 13), (39, 13), (40, 13)] {'profiles': 347518, 'size': 200017604, 'laws': 351025, 'atoms': 6925727, 'files': 268}
+projected projected_cert3 daf88481d49f7be44bf4c4a67557ef76141ab12dffaa54e09dfba5d1d35342eb
+PASS candidate inventory projected_cert4 [(41, 13), (47, 14), (48, 14), (52, 15), (53, 15)] {'profiles': 116297, 'size': 53371518, 'laws': 119159, 'atoms': 2206592, 'files': 277}
+projected projected_cert4 3c103c6ff8420134029e3f16de24194a2c343aae94228ba9f0d5af97e168de94
+PASS candidate inventory projected_cert5 [(39, 14), (51, 15)] {'profiles': 61449, 'size': 27095889, 'laws': 62892, 'atoms': 1076029, 'files': 120}
+projected projected_cert5 ef05dbbfb4d708b01568a16de3580f796f06dd27af8cebbd92ee5fda6535ab4b
+PASS candidate inventory projected_cert6 [(41, 14), (42, 14), (44, 15), (56, 16)] {'profiles': 354025, 'size': 192544168, 'laws': 356637, 'atoms': 6993883, 'files': 293}
+projected projected_cert6 c0ae57f3061767ab0934e271ba440240463fd7c116c1ce4c9e1c26e7029ebc1d
+PASS candidate inventory projected_cert7 [(43, 14), (47, 15), (57, 16), (60, 17)] {'profiles': 353926, 'size': 207883562, 'laws': 358192, 'atoms': 7146643, 'files': 286}
+projected projected_cert7 81f04f1c6518c14beb6bd9e83ab2297247f83fe6dbbee3750813f66e5fd21745
+PASS candidate inventory projected_cert8 [(40, 14), (61, 17)] {'profiles': 15572, 'size': 4430988, 'laws': 16755, 'atoms': 238591, 'files': 102}
+projected projected_cert8 38bcfdeab4dd83575a2d21890e1e2c8eb19328cb7619768a5f1ece45bf4e2259
+PASS candidate inventory projected_cert9 [(46, 14), (66, 18)] {'profiles': 190246, 'size': 102930171, 'laws': 193015, 'atoms': 3702514, 'files': 163}
+projected projected_cert9 931603ba6c9d8f852330a6da6f43fdb0dc062f6467f6dc47e2360a48357a283a
+PASS candidate inventory projected_cert10 [(44, 14), (45, 15), (48, 15), (70, 19)] {'profiles': 847409, 'size': 547074744, 'laws': 851890, 'atoms': 18135997, 'files': 352}
+projected projected_cert10 2c863cdf35eed5f1446e775c8c1c0985d2081929375647a84a9a8f5b910db94b
+PASS candidate inventory projected_cert11 [(46, 15), (49, 15), (62, 17)] {'profiles': 645708, 'size': 487055765, 'laws': 648658, 'atoms': 14545067, 'files': 233}
+projected projected_cert11 522dc37ad25b4d94a9b211952790b9aeb203e5bdf27a314b6b7c111c88629860
+PASS candidate inventory projected_cert12 [(45, 14), (50, 16), (51, 16)] {'profiles': 1057188, 'size': 804201986, 'laws': 1061642, 'atoms': 24102105, 'files': 258}
+projected projected_cert12 11d74e67ed82615f0d1bc44f267a7c64938b071ce3abf8e0c749fe1bd703f81f
+PASS candidate inventory projected_cert13 [(50, 15)] {'profiles': 399624, 'size': 320564806, 'laws': 401943, 'atoms': 9277141, 'files': 94}
+projected projected_cert13 8fe9cdabbd126233b0fa083f6cb56dcc9b439bd431abfa8319d8690208a9300b
+PASS candidate inventory projected_cert14 [(49, 16), (65, 18)] {'profiles': 233490, 'size': 123323218, 'laws': 235458, 'atoms': 4892087, 'files': 146}
+projected projected_cert14 f8a09218e0e2a55d93a64044aa3747fce54d71ba75402383dbaa2763bbb31189
+PASS candidate inventory projected_cert15 [(52, 16), (53, 16), (54, 16), (55, 17), (57, 17)] {'profiles': 2265106, 'size': 1714905888, 'laws': 2276029, 'atoms': 52641803, 'files': 485}
+projected projected_cert15 0c72e3992d951c14a85ef6d1dd8ec45eb541718f548b1fa29fb9714dd36aea98
+PASS candidate inventory projected_cert16 [(58, 17), (59, 17), (59, 18)] {'profiles': 2413968, 'size': 1995431552, 'laws': 2428121, 'atoms': 57959933, 'files': 311}
+projected projected_cert16 26e7ceb768780f871f8e3d63106c5b0fc0e54eb2ae4edce46f261873921c2656
+PASS candidate inventory projected_cert17 [(60, 18), (65, 19), (66, 19)] {'profiles': 2268702, 'size': 2236771713, 'laws': 2275645, 'atoms': 54733620, 'files': 319}
+projected projected_cert17 e1098e1db138e633cd0e6174f0846c19df320b655656e35f1fc57766c5867393
+PASS candidate inventory projected_cert18 [(54, 17), (55, 16), (56, 17)] {'profiles': 2224795, 'size': 1654892488, 'laws': 2231171, 'atoms': 54634648, 'files': 291}
+projected projected_cert18 5a7494c3f0652f16ed23ea4105ebbe614b3b53990310ce8da842f9692451f0c8
+PASS candidate inventory projected_cert19 [(69, 19)] {'profiles': 200720, 'size': 82552708, 'laws': 204903, 'atoms': 4405017, 'files': 70}
+projected projected_cert19 0e58ac37147c30ea3931ab0898d3268bd34851cdbd8eb1abb600644c345162da
+PASS candidate inventory projected_cert20 [(74, 20)] {'profiles': 35462, 'size': 18843229, 'laws': 38553, 'atoms': 632478, 'files': 75}
+projected projected_cert20 ab6f66bdb508885b7767da81a2d27f7ac227d81769484b653a1e1def4051df49
+PASS candidate inventory projected_cert21 [(64, 18)] {'profiles': 1267069, 'size': 1105685871, 'laws': 1271476, 'atoms': 31719411, 'files': 120}
+projected projected_cert21 3830c7599c839999a55fbe521b751356d9f16e56514fee4a59ce9dc94dee6c8e
+assumptions: all d <= 31 all n <= 11 all d >= 729
+no gaps
+row 32 []
+row 33 []
+row 34 []
+row 35 []
+row 36 []
+row 37 []
+row 38 []
+row 39 []
+row 40 []
+row 45 []
+row 50 []
+row 60 []
+row 64 []
+row 75 []
+row 100 []
+row 125 []
+row 150 []
+row 200 []
+row 300 []
+row 400 []
+row 480 []
+row 512 []
+row 513 []
+onset proof gaps [] all n >= 4

@@ -1,0 +1,3 @@
+cell 49 14 0 tight 23 {'second-high': 1, 'nodes': 1273, 'water': 76, 'depth': 21, 'capacity': 14, 'direct': 13, 'y-water': 1476, 'refine': 532, 'layers': 2, 'y-layers': 21, 'y-direct': 383}
+cell 145 33 0 rotate 28 {'nodes': 5537, 'water': 127, 'depth': 23, 'direct': 46, 'layers': 671, 'y-layers': 3951, 'y-direct': 201, 'refine': 1731, 'y-water': 53, 'rotate': 193, 'y-rotate': 1031, 'capacity': 1}
+PASS 2 cells in 2 dimensions {'second-high': 1, 'nodes': 6810, 'water': 203, 'capacity': 15, 'direct': 59, 'y-water': 1529, 'refine': 2263, 'layers': 673, 'y-layers': 3972, 'y-direct': 584, 'depth': 23, 'rotate': 193, 'y-rotate': 1031}

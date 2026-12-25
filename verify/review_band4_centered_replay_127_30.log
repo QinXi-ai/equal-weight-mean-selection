@@ -1,0 +1,3 @@
+BEGIN centered fixed-127-30 nominal .179 review_band4_axis.py 127 30 1/80 8 64 65000 37/200 29/100
+PASS centered fixed-127-30 stable lines 47
+PASS centered fixed 1 [(127, 30)]

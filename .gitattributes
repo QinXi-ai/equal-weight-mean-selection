@@ -1,0 +1,5 @@
+# Preserve the exact bytes recorded in SHA256SUMS on every platform.
+* -text
+*.pdf binary
+*.gz binary
+*.zip binary

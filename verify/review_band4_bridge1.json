@@ -1,0 +1,299 @@
+{
+  "extra": [],
+  "jobs": {
+    "R5-small": [
+      "review_band5_small1.log",
+      [
+        "review_band5_small.py",
+        "5",
+        "6",
+        ".787",
+        ".856",
+        ".025",
+        ".16"
+      ]
+    ],
+    "R5-grid6": [
+      "review_band5_axis_grid6.log",
+      [
+        "review_band5_integer.py",
+        "5",
+        "8",
+        "23/4",
+        "47/8",
+        "7951/10000",
+        "823/1000",
+        "1/125",
+        "37/200",
+        "29/100",
+        "64",
+        "50000",
+        "mean"
+      ]
+    ],
+    "R5-grid9": [
+      "review_band5_axis_grid9.log",
+      [
+        "review_band5_plan.py",
+        "5",
+        "8",
+        "589/100",
+        "597/100",
+        "1611/2000",
+        "4043/5000",
+        "1/100",
+        "37/200",
+        "29/100",
+        "64",
+        "40000",
+        "mean"
+      ]
+    ],
+    "R5-grid8": [
+      "review_band5_axis_grid8.log",
+      [
+        "review_band5_plan.py",
+        "5",
+        "8",
+        "11/2",
+        "23/4",
+        "4073/5000",
+        "8229/10000",
+        "1/100",
+        "37/200",
+        "29/100",
+        "64",
+        "46000",
+        "mean"
+      ]
+    ],
+    "R5-grid11": [
+      "review_band5_axis_grid11.log",
+      [
+        "review_band5_plan.py",
+        "5",
+        "8",
+        "531/100",
+        "273/50",
+        "2061/2500",
+        "519/625",
+        "1/100",
+        "37/200",
+        "29/100",
+        "64",
+        "52000",
+        "mean"
+      ]
+    ],
+    "fixed-121-29": [
+      "review_band4_remote_121_29_1.log",
+      [
+        "review_band4_axis.py",
+        "121",
+        "29",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-127-30": [
+      "review_band4_remote_127_30_1.log",
+      [
+        "review_band4_axis.py",
+        "127",
+        "30",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-132-31": [
+      "review_band4_remote_132_31_1.log",
+      [
+        "review_band4_axis.py",
+        "132",
+        "31",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-138-32": [
+      "review_band4_remote_138_32_1.log",
+      [
+        "review_band4_axis.py",
+        "138",
+        "32",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-144-33": [
+      "review_band4_remote_144_33_1.log",
+      [
+        "review_band4_axis.py",
+        "144",
+        "33",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-150-34": [
+      "review_band4_remote_150_34_1.log",
+      [
+        "review_band4_axis.py",
+        "150",
+        "34",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ],
+    "fixed-156-35": [
+      "review_band4_remote_156_35_1.log",
+      [
+        "review_band4_axis.py",
+        "156",
+        "35",
+        "1/80",
+        "8",
+        "64",
+        "65000",
+        "37/200",
+        "29/100"
+      ]
+    ]
+  },
+  "additions": [
+    [
+      121,
+      29
+    ],
+    [
+      127,
+      30
+    ],
+    [
+      132,
+      31
+    ],
+    [
+      138,
+      32
+    ],
+    [
+      144,
+      33
+    ],
+    [
+      150,
+      34
+    ],
+    [
+      155,
+      35
+    ],
+    [
+      156,
+      35
+    ]
+  ],
+  "files": {
+    "anchor_rational.py": "f0542a91a0bd34d0a03b3122c175f30cbf5eeef4f44c66749246d77c45a993bd",
+    "finite_bridge_complete_25.csv": "23b2e6a58465651c1b69d399573a94822e1dd7a723c86af4f50c113b9f6dc5be",
+    "guard_axis_shift.py": "908d3977352f322656574622a7a23ed7cd09f9824350d071aff997d444901753",
+    "guard_contrast.py": "97ee11e82ed125d1a1f77f85b6923fa0e65d05d2b13aa923d253de62953a361a",
+    "guard_spread_water.py": "13a613bb3e1123a3bd7f987f04325ce2f8a0a220dd5f102c1737fd022ea0a359",
+    "guard_two_contrasts.py": "3579d35ee17dbaf989f47038601c3fa5e3a9c49713e25c893fc7a302965ef929",
+    "remaining_v18.csv": "5e03d8200cf862a452cbe5ea6d1ad05b94a2c617cff5954625a876fd8270fd00",
+    "remaining_v4.csv": "8f94559ec7997d2d99b42baecf6c0dc1953f0737940a45e638a26428eb34a9c4",
+    "review_axis_latent.py": "6b7efe502e69a8e87a151583a3b6127713cdf8f4ac926fc3671aa8600d507055",
+    "review_band4_axis.py": "e4e9720da8754d5ee6ec9a40e5867bceb71155ed668fe651c72f536ef6d723a3",
+    "review_band4_bridge.py": "9087afb0df0aee177f117a4008a32d3f3d9c2926de45846a4418030b9e963cf5",
+    "review_band4_cover.py": "aaefa34df30bff9808a71d4ec9519f8cc5199ea83f6a1bd7a6b34dc72d760b8b",
+    "review_band4_cover2.csv": "62dc27ef3bf9b847feb6fa17dbf3196fdded1804c968f3c685976864594b9469",
+    "review_band4_mate.py": "3828b051411363d340ab306c6c75bd0b45042f83da54c5339a98ad7ac209a026",
+    "review_band4_remote_121_29_1.log": "95dbce44e920691d0edf8674ec71657f7ff30647eb6bc11237124eb18a3553ff",
+    "review_band4_remote_127_30_1.log": "b5b7cffde5f4d876239649e47d835a648aee44086a60c92f320e3597e29794ee",
+    "review_band4_remote_132_31_1.log": "112a63ea729eb0ce2b75dcc223ae0ef0b6f1954ae8db4f53d916ab70f108e6cc",
+    "review_band4_remote_138_32_1.log": "2221a4234a5265cda8f7c85b54f71f3bdebc1f59a7eda89c0a17fc9a486a69e4",
+    "review_band4_remote_144_33_1.log": "cb6d83447b9ff84164b775500aa05d891c6cb0abc7cbb8013664aa1dafbc8507",
+    "review_band4_remote_150_34_1.log": "3f4d196eef5325369af3de2e4c6cae76e48f22e1eb6c4d9ca1cd3ac721657b05",
+    "review_band4_remote_156_35_1.log": "c6f9b4ad7d5c5b179f5b683642f2b5e3779ef8756be804421b25834fedd82bd7",
+    "review_band4_replay.py": "19530f5ffe5d169f8221fa0511af59f236cdeb9b5b138ae1d0c421715270aee9",
+    "review_band4_water.py": "429ab4361cce78a5771306323685ed05eedb5fddf3021bbdf7c25e44d1354a18",
+    "review_band5.py": "2e50f8791f7ca457ee62d8a6d7afa4facdc4d5fe521e42cbf75d0b0be36db7a1",
+    "review_band5_axis.py": "a0c2b22989ae938c61e1764fe388be6874ea36b1583b3a252fbe24bc1bb9a454",
+    "review_band5_axis_grid11.log": "866cd48bfd15e259ba9f8a2fe8298da094eaecef1ded31ad54101e46f9e90236",
+    "review_band5_axis_grid6.log": "70969e6960da6e52914303090f8c494586ed121c018a61d2f3d78e33df3301e4",
+    "review_band5_axis_grid8.log": "2aff0d6a15e82c1ef836180f9b9b7ee31850df03cf4d9f4688d473d9563e4186",
+    "review_band5_axis_grid9.log": "d6a407822ac4342d0772e4bf4ea4e5618108532659ec2217bbbbee9263ed3a10",
+    "review_band5_cap.py": "f9c285f35f9c191a78ae84be50726953da865a8bd60a4e2b679c50b8d8487e4c",
+    "review_band5_clique.py": "4957b1179e487efe0a9e1d32ee4ba30ba0f5d767712cab162f152189fde41803",
+    "review_band5_cover.py": "48698af311a5e572c671434d665c9d446c96b74f40aa1d7b2122a94780f21f10",
+    "review_band5_direction.py": "f5342e1250399bb7d868769a8d20cefbdb622dfac7934a78749c792b9f7c8f01",
+    "review_band5_exact.py": "8c1356f3477f721c614990de2ec0b994224229765af99b079a856055c33872be",
+    "review_band5_grid.py": "4601a6fea99fd9d5f2855fe5f633b3b6930801b79af7382a6552e877ead36da2",
+    "review_band5_integer.py": "12af857beb98d93de9a95d6931891f973f609cad2027ecc75e88c9a8574fea81",
+    "review_band5_joint4.csv": "f8782621a41ba9be1e852715fcbe1ae6b44f4007b42659e33e25823de3bf5aa4",
+    "review_band5_jointgeom.py": "4f5642ebee3426e96b5fa015d81ed2b764fed5f147c4bc59b8951b86a5b92095",
+    "review_band5_moment.py": "b500522cb4430452709c3b1f1a51b2449c3cdcea3748b4d80891df664ec32d00",
+    "review_band5_penalty.py": "634c3c3a0f56034a10c78e68d9e247ec7d92bde274fce4f93c009b705fdc8baf",
+    "review_band5_plan.py": "a85e9e89f294bb7863be4b7869860a405f168b06558eee78c69d318a96805c75",
+    "review_band5_probe14.log": "79207c6d58cda22aac4304f2407882ae05a091c0c0a082ff9627c6d044ce63f3",
+    "review_band5_sign.py": "b22b8bbb4fb6ff29b0d4de5938d9f6d9b6524e7b3736e4c90381efeb400e3dfa",
+    "review_band5_signed.py": "df36895fcdc26aef36180a906c250954ee7a510a30715877fe453d2a11c010b9",
+    "review_band5_signed2.py": "785ace12a404eb455670582feb50285e4b3cc5f91b92866ec852a66b63209319",
+    "review_band5_single.py": "0ee372ff48685d387e59e58ba3f1a0288a7e8a6e6d507025682e56553e15872a",
+    "review_band5_small.py": "189e9c7c08821c4dc6361fa0a3397a21f5c3b1e2587fb826c49d31d831378689",
+    "review_band5_small1.log": "c02d34a710d83947fe0087cbd5332312612cc1553b8d47b325b97b20451199c2",
+    "review_band5_state.py": "1fa58034d40967b54cef1e6d6f0fba4aee93faa486bec4bf0b9f771f4db058fe",
+    "review_band5_weight.py": "652037138d76bc89aa5d0177f7d86e5ec2bbfc474a0995ac5cb91008aac3fdfe",
+    "review_band6.py": "15bbf4f63b713ae920c6b7b75cc00942314401f8ee4e79335edffaa90c3842b8",
+    "review_band6_anchor.py": "c1549718f496184187a974ea2dcd8b50f15c7172dd5a4ca03dd023b4ceb8841b",
+    "review_band6_axis.py": "9aa783bb894ec5190cb86a78f58d7e4e84503c72fb400b1e5c95f5b77c94c6e0",
+    "review_band6_bins.py": "827537b2c677efd7be53e46e8f5ec72e6fd8930c2fec6e3bec0219f440b9036d",
+    "review_band6_chi.py": "cbe6b4b9a6e5190a10e3f68841006fa625f8f3f7e5807466961844da5085eab6",
+    "review_band6_diag.py": "ab587cf1339034274a188652ba1ff6d71541ba7d271953ba7f74012415b96d87",
+    "review_band6_edge.py": "163090db859f39b057d5bba63a4e0eba7bcfd778b8ba40b77022453562783c95",
+    "review_band6_exchange.py": "00d648fbf7c6cbcf9a5c5ecf561e53b5b2ab4b68e44c54487970acf2641aae4f",
+    "review_band6_joint.py": "25ee8b6c3b5b29ff349a857164d589ea113c176b7bab6e0b9c7bed9b9ed7fe53",
+    "review_band6_partition.py": "9ae757b9475deaa81b866415ca1ea94983a76aeaad94af502804ed77bdd62bb3",
+    "review_band6_slope.py": "d4a43c8ccb2f55705473424dcd0d99e0d3a941e786f5890bcce97d82b180326b",
+    "review_band7.py": "ea2926f1cc8ad579e32e3d3dd7dce65a7c347e45456c0a509f2617b4df14badd",
+    "review_band7_axis.py": "fec96037a895010716e40372475ab69729c008de677ea4fcfbffb93b55028056",
+    "review_band7_cells.py": "156f846ac089c5e97828967c5aebbe18a8a84a005cfbc52edd7e15136d19da79",
+    "review_band7_filter.py": "52f25a8f2196bff90836a78b597f3d71a3689ead1cdfbde3bd7b3fded3e629e0",
+    "review_band7_geometry.py": "4322699dbcb6a98de972ad543a9ecb18f45cba9b08e66092a0de45deb0bac2a8",
+    "review_band7_mix.py": "66b9d73d12a578fd79821dc191f0a0f5e82591ef0df4363b843dac739c6b65a7",
+    "review_joint_cover.py": "abcd24d1734c90af33f509c7fed1a243ade850b199fbebbcbaf0c2fe532529cb",
+    "review_local_mass.py": "37d59336b4de6d72fa449dca67eaaa63869f2234453bd4359425bba9c8d56638",
+    "review_local_small10.py": "4434ee899ff2b993dfcad65a3941088df882040112fb326ce5601fc748a613f9",
+    "review_no_dummy.py": "929f1ae5b2bbd1fe081bf1cafb231e62c037a674191b3d1eb4de4b4253ed98df",
+    "review_no_dummy_checks.py": "f472a838aea81ab204f94548998bae0fe3fd7669e6d9aadff539d5551dc1c2d9",
+    "review_no_dummy_strong.py": "0e44b024a3922169fe04d285d9f16439232cfb0a9b94cb034c2f8a618538083a",
+    "review_peel.py": "7418aad2ed1edc84cc61f852c2178586c4b29bdede82676238c87997830d5fdf",
+    "review_sign_verify.py": "7b4babf68b514bd5c1a9a123978150a735de0ea36159909b3f5d5a5cdfc2afa6",
+    "review_signs_128_v1.jsonl": "ba07c6d015a7a3cf1885b77df274813c9f35adf2e41c6d86021b86a8aa30b49f"
+  }
+}

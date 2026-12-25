@@ -1,0 +1,98 @@
+% XeLaTeX preamble for the indexed reading edition of the mathematical notes.
+\documentclass[UTF8,scheme=plain,fontset=fandol,a4paper,11pt]{ctexart}
+\usepackage[a4paper,left=21.5mm,right=21.5mm,top=24mm,bottom=23mm,
+ headheight=25pt,headsep=5mm,footskip=11.5mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,graphicx,needspace,xcolor,fancyhdr}
+\usepackage[mathscr]{euscript}
+\usepackage[unicode,colorlinks=true,bookmarksopen=true,bookmarksopenlevel=0,
+ pdftitle={等权均值选择：中文数学附录},
+ pdfauthor={Xi Qin},pdfsubject={全表证明的解析约化、区间估计与证书核验}]{hyperref}
+\usepackage{bookmark}
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf,Ligatures=NoCommon]
+\definecolor{ink}{HTML}{182A3A}
+\definecolor{sea}{HTML}{08665F}
+\definecolor{fileblue}{HTML}{15527D}
+\definecolor{mute}{HTML}{475E70}
+\definecolor{faint}{HTML}{EAF3F5}
+\definecolor{divider}{HTML}{AFC3CF}
+\definecolor{rust}{HTML}{874425}
+\hypersetup{linkcolor=sea,urlcolor=fileblue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.2pt plus .7pt minus .6pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{3pt}
+\setlength{\jot}{2.5pt}
+\renewcommand{\arraystretch}{1.1}
+\linespread{1.055}
+\raggedbottom
+\widowpenalty=7500
+\clubpenalty=7500
+\predisplaypenalty=5000
+\newcommand{\basefont}{\fontsize{11.1}{17.5}\selectfont}
+\newcommand{\indexfont}{\fontsize{10.1}{15}\selectfont}
+\newcommand{\smallfont}{\fontsize{9.2}{13.4}\selectfont}
+\newcommand{\hairline}{\par\noindent{\color{divider}\rule{\linewidth}{.45pt}}\par}
+\newcommand{\navtitle}{中文数学附录}
+\newcommand{\navgroup}{home}
+\newcommand{\navnote}{home}
+\newcommand{\navprev}{home}
+\newcommand{\navnext}{home}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{divider}\leaders\hrule height .45pt\hfill}}
+\fancyhead[L]{\sffamily\smallfont\color{mute}\hyperlink{\navnote}{\navtitle}}
+\fancyhead[R]{\sffamily\smallfont\hyperlink{home}{总览}\quad
+  \hyperlink{\navgroup}{本编目录}\quad \hyperlink{files}{文件索引}}
+\fancyfoot[L]{\sffamily\smallfont\color{mute}等权均值选择\quad 中文数学附录\quad 3.0}
+\fancyfoot[C]{\sffamily\smallfont\hyperlink{\navprev}{上一篇}\qquad\hyperlink{\navnext}{下一篇}}
+\fancyfoot[R]{\sffamily\smallfont\color{mute}\thepage\enspace / \pageref*{lastpage}}
+\fancypagestyle{catalogue}{\fancyfoot[C]{}}
+\fancypagestyle{start}{\fancyhf{}\renewcommand{\headrule}{}%
+ \fancyfoot[L]{\sffamily\smallfont\color{mute}Xi Qin\quad 武汉大学\qquad 2026 年 12 月 25 日}
+ \fancyfoot[R]{\sffamily\smallfont\color{mute}\thepage\enspace / \pageref*{lastpage}}}
+\newcommand{\point}[1]{\phantomsection\hypertarget{#1}{}\label{#1}}
+\newcommand{\safejump}[2]{\hyperlink{#1}{#2}}
+\newcommand{\filejump}[2]{\hyperlink{#1}{\textcolor{fileblue}{#2}}}
+\newcommand{\titlefont}[1]{{\sffamily\bfseries\color{ink}\fontsize{19.5}{23.6}\selectfont #1\par}}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\color{sea}\smallfont #1\par}\nobreak}
+\newcommand{\sect}[1]{\par\Needspace{5\baselineskip}\addvspace{9pt}%
+ {\sffamily\bfseries\color{sea}\fontsize{13.5}{17.5}\selectfont #1\par}\nobreak\vspace{.7pt}}
+\newcommand{\minor}[1]{\par\Needspace{4\baselineskip}\addvspace{6pt}%
+ {\sffamily\bfseries\color{ink}\fontsize{11.8}{15.4}\selectfont #1\par}\nobreak\vspace{.3pt}}
+\newcommand{\caveat}[1]{\par\addvspace{4pt}\noindent
+ \begingroup\setlength{\fboxsep}{6pt}\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}%
+ {\sffamily\indexfont\raggedright\color{ink}#1}}\endgroup\par}
+\newcommand{\doccard}[3]{\par\addvspace{4pt}\noindent
+ \makebox[3.1em][l]{\textsf{\textbf{\textcolor{sea}{#1}}}}%
+ \hyperlink{#2}{#3}\nobreak\hfill\hyperlink{#2}{\pageref*{#2}}\par}
+\newcommand{\codefont}[1]{{\ttfamily\color{fileblue}#1}}
+\newcommand{\blockline}[1]{\par\noindent{\smallfont\ttfamily\color{fileblue}\raggedright #1\par}}
+\newsavebox{\measured}
+\newlength{\available}
+\newcommand{\eqpart}[3]{%
+ \begingroup
+ \sbox{\measured}{$\displaystyle #2$}%
+ \setlength{\available}{\linewidth}%
+ \if\relax\detokenize{#3}\relax\else\addtolength{\available}{-49pt}\fi
+ \ifdim\wd\measured>\available
+   \typeout{FIT EQUATION #1 : \the\wd\measured / \the\available}%
+ \fi
+ \par\nobreak\addvspace{3pt}\noindent
+ \makebox[\linewidth][c]{%
+  \ifdim\wd\measured>\available
+    \resizebox{\available}{!}{\usebox{\measured}}%
+  \else\usebox{\measured}\fi}%
+ \if\relax\detokenize{#3}\relax\else\llap{\textcolor{mute}{\smallfont(#3)}}\fi
+ \par\endgroup\addvspace{3pt}}
+\newcommand{\chart}[2]{\par\addvspace{4pt}\begingroup
+ \smallfont\renewcommand{\arraystretch}{1.14}%
+ \sbox{\measured}{#2}%
+ \ifdim\wd\measured>\linewidth
+   \typeout{FIT TABLE #1 : \the\wd\measured / \the\linewidth}%
+ \fi
+ \noindent\makebox[\linewidth][c]{%
+  \ifdim\wd\measured>\linewidth
+   \resizebox{\linewidth}{!}{\usebox{\measured}}%
+  \else\usebox{\measured}\fi}\par\endgroup\addvspace{4pt}}
+\begin{document}
+\basefont\color{ink}

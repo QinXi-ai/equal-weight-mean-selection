@@ -1,0 +1,14 @@
+tilt method many parameters 7.125 7.25 .7603 .7844 .0033 .185 .29 54 8000
+PASS preliminary 7-8 {'onset': mpq(997433909,1000000000), 'eta': mpq(2198887249,10000000000), 'E': mpq(15774554383,10000000000), 'theta': mpq(2236450489,10000000000), 'split': mpq(9708145869,10000000000), 'J': mpq(1249851971,5000000000)}
+PASS profile 57/8 29/4 7603/10000 1961/2500 33/10000 leaves 14354 excluded 594 depth 16 volume 241/2066250
+outward millionths {'T': 606250, 'C': 240552, 'U': 622511, 'H': 415972, 'b': 820638, 'kap': 626240, 'g': 184681, 'pair': 46606, 'tau': 268382, 'sig': 184681, 'defect': 368235, 'e': 827535, 'peak': 7868186, 'V': 5416707, 'beta': 12755, 'eta': 172262, 'ell': 97541, 'Tup': 975459, 'G': 119928, 'Gmin': 60443, 'S': 540004, 'floorG': -6873, 'tcap': 184611, 'x': 760300, 'z': 784400, 'etaR': 1281404, 'scale': 7000000}
+BEGIN axis 57/8 29/4 7603/10000 1961/2500 33/10000 37/200 29/100 polyfast precheck seconds 53.08
+profile extents {'1/4': (0.712013, 0.873541), '1/2': (0.671631, 0.915847), '3/4': (0.63894, 0.948537), '1': (0.612019, 0.975458), '5/4': (0.60625, 0.975458)}
+progress 500 22 25 Counter({'precision': 393, 'spread': 97, 'act': 7, 'eps': 4, 'small': 2})
+progress 1000 69 25 Counter({'precision': 865, 'spread': 113, 'energy': 10, 'act': 7, 'eps': 4, 'anchor': 4, 'small': 2, 'k': 1})
+progress 1500 80 25 Counter({'precision': 1366, 'spread': 113, 'energy': 10, 'act': 7, 'eps': 4, 'anchor': 4, 'small': 2, 'k': 1})
+progress 2000 105 25 Counter({'precision': 1843, 'spread': 119, 'energy': 25, 'act': 7, 'eps': 4, 'anchor': 4, 'small': 2, 'k': 1})
+PASS axis verification leaves 2197 excluded 109 depth 25 volume 28870790569253483230387/10830000000000000000000
+outward millionths {'M': 13988940, 'act': 0, 'eps': 498353, 'anchor': 798911, 'small': 525708, 'W': 3423131, 'Lam': 1441439, 'R': 440283, 'X': 269371, 'energy': 760549, 'kdy': 252156, 'dz': 1750119, 'ratio': 999995, 'ik': 125000, 'iS': 151774}
+END axis 57/8 29/4 7603/10000 1961/2500 33/10000 37/200 29/100 polyfast passed True seconds 369.67
+cache CacheInfo(hits=12458, misses=577, maxsize=2048, currsize=577) CacheInfo(hits=1335197, misses=70414, maxsize=8192, currsize=8192) CacheInfo(hits=2041975, misses=31886, maxsize=16384, currsize=16384)

@@ -1,0 +1,213 @@
+\section{Arithmetic of the branch maximum}\label{app:arithmetic}
+
+We complete Theorem~\ref{thm:ties}. In this appendix $n\ge3$ and
+$d\ge4$. Throughout we use the polynomials $P_j$ and scaled roots
+$X_j,U_j$ from Section~\ref{sec:ties}. Set $H_j(X)=P_j(X)/(nj)$.
+The first and second differences in the index are
+\begin{align}
+ A_j(X)&=H_{j+1}(X)-H_j(X)
+   =2[j-d+(1-1/n)X]+\frac{X^2}{j(j+1)}, \label{eq:diff}\\
+ A_{j+1}(X)-A_j(X)&=2-\frac{2X^2}{j(j+1)(j+2)}. \label{eq:diff2}
+\end{align}
+The second difference increases strictly in $j$ for fixed $X>0$.
+Each $A_j$ increases strictly in $X$.
+
+\subsection{A comparison bound}
+
+\begin{lemma}\label{lem:room}
+If $2\le p$ and $p+1\le P$ with $X_{p+1}\ge X_p$, then $d\ge3p$.
+If also $p\ge3$ and $p+1<n$, then $d\ge3p+3$.
+In particular a winner $j<n$ with $j\ge4$ satisfies $d\ge3j$.
+\end{lemma}
+\begin{proof}
+Write $h=d-p$, $D=d-2p-1\ge1$ and $X_{p+1}=h/(1+r)$.
+The smaller root has $r\ge0$ and satisfies
+\begin{equation}\label{eq:r}
+ \frac{h-1}{D}r^2+\frac{1+r}{n}=\frac1{p+1}.
+\end{equation}
+Since $X_{p+1}\le h<U_p$, the comparison says
+$A_p(X_{p+1})\ge0$. Substitute~\eqref{eq:r} into~\eqref{eq:diff} to get
+\begin{equation}\label{eq:room}
+ d-3p\ge2p(p+1)r(1-pr/D).
+\end{equation}
+Here $r^2\le D/[(p+1)(h-1)]$ and $h\ge p+2$, so $pr<D$.
+This proves the first assertion.
+
+Now $p\ge3$, $n\ge p+2$, $D\ge p-1$ and $h\ge2p$.
+The inequality $4p^2<(p-1)(p+1)(2p-1)$ yields $2pr<D$.
+Also $(h-1)/D=1+p/D\le2+1/(p-1)$. Substituting
+$r_0=1/[2(p+2)]$ in the left side of~\eqref{eq:r}, and using
+$1/[4(p-1)]\le1/(p+1)$, gives at most $1/(p+1)$. Thus $r\ge r_0$.
+Since $r(1-pr/D)$ is increasing up to $D/(2p)$,
+\[
+ p(p+1)r(1-pr/D)\ge
+ \frac{p(p+1)}{2(p+2)}
+ \left(1-\frac{p}{2(p+2)(p-1)}\right)
+ \ge\frac65\frac{17}{20}>1 .
+\]
+Integrality in~\eqref{eq:room} proves the strengthening.
+\end{proof}
+
+Whenever $j<n$ and $d\ge3j$ we have $j+1\le P$ and
+\begin{equation}\label{eq:roomroot}
+ P_j(d-j)=(d-j)[j-(n-j)(d-2j)]\le0,\qquad
+ X_j\le d-j<U_{j+1}.
+\end{equation}
+This supplies the root comparison used in Section~\ref{sec:cubic}.
+It also keeps the smallest winner away from the right boundary of
+the index set, where a comparison might encounter a larger root.
+
+\subsection{Binary search with no numerical tolerances}\label{sec:search}
+
+Sun~\cite[pp.~35--36]{sunearly} reduces the maximum to three candidate
+indices using a root of a quintic. The search below uses integer signs.
+
+Assume $d\ge12$ and $d<T_n$. Let $j_*$ be the smallest winner and
+$X_*=X_{j_*}$. By Lemma~\ref{lem:room} and~\eqref{eq:roomroot},
+$j_*\le\min(n-1,\lfloor d/3\rfloor)$ and $A_{j_*}(X_*)\le0$.
+For every $2\le j\le\min(n-1,\lfloor d/3\rfloor)$ we claim
+\begin{equation}\label{eq:bsearch}
+ j<j_*\quad\Longleftrightarrow\quad
+ A_j(X_j)>0\quad\text{and}\quad X_j^2>j(j+1)(j+2).
+\end{equation}
+
+\noindent
+These two signs test whether the desired index is to the right.
+They avoid assuming that the roots themselves form a unimodal sequence.
+
+\newpage
+\paragraph{Why both signs are needed.}
+If $j<j_*$ then $H_{j_*}(X_j)>0=H_j(X_j)$. The sum of the
+$A_k(X_j)$ from $j$ to $j_*-1$ is positive. If the first term were
+nonpositive, a later term would have to turn positive. By
+\eqref{eq:diff2} the sequence would continue increasing, contradicting
+$A_{j_*}(X_j)\le A_{j_*}(X_*)\le0$. For the same reason the first
+positive term at $j$ must have negative forward difference. These are
+exactly the two tests in~\eqref{eq:bsearch}.
+
+Conversely, those tests make all $A_k(X_j)$ for $k\le j$ positive by
+\eqref{eq:diff2}. They exclude $j=j_*$. If $j>j_*$, summing backwards
+gives $H_{j_*}(X_j)<H_j(X_j)=0$, impossible since $X_j\le X_*$.
+This proves the claim. Once $j_*$ is found, the next branch also wins
+exactly when $A_{j_*}(X_*)=0$, by~\eqref{eq:roomroot}.
+
+To implement each test write $P_j(X)=aX^2-bX+c$, $J=j(j+1)$.
+Replacing $aX_j^2$ by $bX_j-c$ gives
+\[
+ [b+2(n-1)(j-1)J]X_j>c+2a(d-j)J,\qquad
+ bX_j>c+aJ(j+2).
+\]
+For $m>0$ the sign of $mX_j-k$ follows by testing the sign of
+$mb-2ak$ before comparing its square with $m^2(b^2-4ac)$.
+In detail, a negative $mb-2ak$ gives a negative answer immediately.
+Otherwise both sides of the radical comparison are nonnegative, and
+the sign is the sign of $(mb-2ak)^2-m^2(b^2-4ac)$.
+
+\paragraph{The update rule.}
+Start at $l=2$, $r=\min(n-1,\lfloor d/3\rfloor)$.
+As long as $l<r$, set $j=\lfloor(l+r)/2\rfloor$. If both tests
+in~\eqref{eq:bsearch} are positive, replace $l$ by $j+1$.
+Otherwise replace $r$ by $j$. The interval always contains the
+smallest winner and shrinks by at least a factor of two up to rounding.
+At $l=r$ return $l$ and test for a tie with $l+1$.
+
+For $d<12$ below onset only $2,3$ can win. Choose $2$ at $d=4,5$.
+Otherwise $X_2\le d-2<U_3$ by~\eqref{eq:roomroot}, so the sign of
+$A_2(X_2)$ decides. Only when $d\ge2n$ need we compute~\eqref{eq:onset}.
+Even using bisection for the integer square roots, this costs
+$O(\log(2+\min\{d,n\}))$ operations. All intermediate integers have
+$O(\log(2+dn))$ bits, since their sizes are polynomial in $d,n$.
+
+\paragraph{An example of the search.}
+For $(40,14)$ start with the interval $[2,13]$.
+The first midpoint lands on a tie. We still check the left half,
+since the search asks for the \emph{smallest} winner.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+Interval & Midpoint $j$ & $A_j(X_j)$ & $X_j^2-j(j+1)(j+2)$ & Keep \\
+\midrule
+$[2,13]$ & 7 & $0$ & $+$ & $[2,7]$\\
+$[2,7]$ & 4 & $+$ & $+$ & $[5,7]$\\
+$[5,7]$ & 6 & $+$ & $+$ & $[7,7]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+Thus $j_*=7$. The zero in the first row certifies the second winner,
+$8$. In fact $X_7=X_8=28$. At $j=13$ the first sign would be
+positive again, but the second sign is negative. Testing only the first
+would send the search in the wrong direction.
+
+The implementation is the function \texttt{winners} in
+\pathcode{verify/finite_branch_review.py}. An independent check in
+\pathcode{verify/envelope_exact.py} compares the roots by another
+method. Run \texttt{python -B answer.py 40 14 -{}-cross-check} to
+evaluate both.
+
+\newpage
+\subsection{Solving the adjacent tie equations}
+
+Suppose $x$ and $x+1<n$ both win. Put $y=d-2x$. By
+Lemma~\ref{lem:room}, $y\ge x\ge2$. The common smaller root $X$ is
+rational. The larger roots are distinct, so eliminating the quadratic
+term leaves a nonzero linear equation with integer coefficients.
+
+\paragraph{Eliminating the budget.}
+Cancel $1/n$ between $P_x(X)/n=0$ and $P_{x+1}(X)/n=0$.
+Set $a=2x^2+y-1$ and $U=a+x+xy$. Direct expansion gives
+\begin{align*}
+ aX^2-2xUX+2x^2(x+1)(x+y)&=0,\\
+ U^2-2a(x+1)(x+y)&=(x^2-1)(y^2-1).
+\end{align*}
+Hence $s=\sqrt{(x^2-1)(y^2-1)}$ is a rational square root of an
+integer and thus an integer. Let $t=xy-s$. Write $x=\cosh u$,
+$y=\cosh v$ with $0<u\le v$. Then $t=\cosh(v-u)$, so $1\le t\le y$.
+The smaller algebraic choice for $X$ would be
+$x[1+(x+t)/a]<d/2$, since $2x(x+t)\le4xy\le2x^2y<ay$.
+Thus $X=x(U+s)/a$.
+
+Define $b=2xt-y=\cosh(2u-v)$, a positive integer local to this
+calculation. The role of the hyperbolic functions is to express the
+integer $xy-s$ as a difference of arguments. From $A_x(X)=0$,
+$1/n=1-(x+y)/X+X/[2x(x+1)]$. Substitution gives
+\begin{equation}\label{eq:budget}
+ 1-\frac xn=\frac{t(t+1)}{x+b+1+t},\qquad
+ n-x=\frac{x\,t(t+1)}{x+b+1-t^2}.
+\end{equation}
+One check of the cancellation is to put $M=U+xy-t$ and expand
+\begin{align*}
+ &(x+b+1+t)\,[2(x+1)(x+y)a-(a+x)M]-2(x+1)a\,t(t+1)\\
+ &\qquad=(x-y+1)(t^2-2txy+x^2+y^2-1)=0 .
+\end{align*}
+
+\paragraph{An integer gap leaves one possibility.}
+If $t=1$ then $x=y$ and~\eqref{eq:budget} gives $n=x+1$, excluded
+here. Let $t\ge2$. If $x\le t$, then $u\le v-u$ and $b\le t$.
+For $x=t$ we have $b=1$, while for $x<t$ we have $x\le t-1$.
+Both make $x+b+1-t^2\le0$, impossible in~\eqref{eq:budget}.
+Thus $x>t$. The addition formula for $\cosh$ gives
+\[
+ b\ge2,\qquad x=tb+\sqrt{(t^2-1)(b^2-1)},\qquad c=2tb-x\ge1 .
+\]
+Here $c=\cosh(\operatorname{arcosh}t-\operatorname{arcosh}b)$
+is integral, and $c\ge2$ if $b\ne t$.
+
+If $b<t$, then $t=bc+\sqrt{(b^2-1)(c^2-1)}>2b$.
+Since $x<2tb$, it follows that
+$x+b+1-t^2<(2t+1)(t-1)/2+1-t^2\le0$, a contradiction.
+
+If $b>t$, then $b=tc+\sqrt{(t^2-1)(c^2-1)}$. Since
+$\sqrt{3(t^2-1)}\ge t+1$,
+\[
+ x=(2t^2-1)c+2t\sqrt{(t^2-1)(c^2-1)}
+      \ge6t^2+2t-2\ge(2t+1)^2+1 .
+\]
+Now $X\le d-x=x+y<(2t+1)x$, so the third root in~\eqref{eq:cubic}
+is $X^2/[x(x+1)]<x-1$. Evaluating at $k=x-1$ gives
+$P_{x-1}(X)>0$. But $X\le d-x<U_{x-1}$, contradicting maximality.
+
+We are left with $b=t$. It follows that $x=2t^2-1$ and
+$y=2xt-t=4t^3-3t$. Equation~\eqref{eq:budget} yields $n=2x$.
+The factorization in Section~\ref{sec:cubic} proves the converse and
+finishes Theorem~\ref{thm:ties}.\hfill$\square$

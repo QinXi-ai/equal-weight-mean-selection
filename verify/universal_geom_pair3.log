@@ -1,0 +1,4 @@
+parameters D 7/5 183/20 5 7/4 3/20 12 4
+PASS leaves 32339 empty 1219 depth 23 bound < 49949991/50000000
+parameters E 4/3 19/2 5 17/10 1/16 12 4
+PASS leaves 42798 empty 1558 depth 24 bound < 49949969/50000000

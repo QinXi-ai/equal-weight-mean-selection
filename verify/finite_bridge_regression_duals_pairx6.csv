@@ -1,0 +1,4 @@
+d,n,strategy,a,c,z,u,integer_multipliers
+67,20,joint/finite_bridge_tight,,,,,
+70,20,joint/finite_bridge_offset+closed,,,,,
+75,21,joint/finite_bridge_offset+closed,,,,,

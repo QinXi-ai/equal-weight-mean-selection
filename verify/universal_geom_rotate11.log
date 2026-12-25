@@ -1,0 +1,3 @@
+cell 187 40 0 lattice 25 {'nodes': 2163, 'water': 63, 'depth': 23, 'layers': 186, 'direct': 34, 'y-layers': 388, 'refine': 542, 'pivot': 74, 'corner': 183, 'y-pivot': 1149, 'y-direct': 18, 'y-corner': 159}
+cell 193 41 0 lattice 25 {'nodes': 6895, 'water': 66, 'depth': 23, 'direct': 34, 'layers': 206, 'y-layers': 2999, 'refine': 2745, 'pivot': 72, 'corner': 325, 'y-pivot': 6516, 'y-direct': 62, 'y-corner': 1119, 'y-marked': 177, 'y-rotate': 1}
+PASS 2 cells in 2 dimensions {'nodes': 9058, 'water': 129, 'layers': 392, 'direct': 68, 'y-layers': 3387, 'refine': 3287, 'pivot': 146, 'corner': 508, 'y-pivot': 7665, 'y-direct': 80, 'y-corner': 1278, 'depth': 23, 'y-marked': 177, 'y-rotate': 1}

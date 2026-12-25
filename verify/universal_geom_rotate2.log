@@ -1,0 +1,5 @@
+cell 151 34 0 rotate 28 {'nodes': 3577, 'water': 133, 'depth': 23, 'direct': 46, 'layers': 640, 'y-layers': 1689, 'y-direct': 136, 'refine': 729, 'y-water': 38, 'rotate': 240, 'y-rotate': 322, 'capacity': 1}
+cell 175 38 0 rotate 28 {'nodes': 5161, 'water': 120, 'depth': 26, 'layers': 681, 'direct': 33, 'y-layers': 2959, 'y-direct': 372, 'y-water': 51, 'refine': 1348, 'y-rotate': 673, 'rotate': 398, 'capacity': 1}
+cell 200 42 0 rotate 28 {'nodes': 8343, 'water': 113, 'depth': 26, 'direct': 25, 'layers': 800, 'y-layers': 6685, 'y-water': 47, 'refine': 2679, 'y-direct': 638, 'rotate': 554, 'y-rotate': 1380, 'capacity': 1}
+cell 213 44 0 rotate 28 {'nodes': 5541, 'water': 113, 'depth': 26, 'y-water': 73, 'refine': 1351, 'direct': 32, 'y-layers': 2883, 'y-direct': 603, 'layers': 726, 'rotate': 548, 'y-rotate': 530, 'capacity': 1}
+PASS 4 cells in 4 dimensions {'nodes': 22622, 'water': 479, 'direct': 136, 'layers': 2847, 'y-layers': 14216, 'y-direct': 1749, 'refine': 6107, 'y-water': 209, 'rotate': 1740, 'y-rotate': 2905, 'capacity': 4, 'depth': 26}

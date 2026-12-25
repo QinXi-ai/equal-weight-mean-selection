@@ -1,0 +1,179 @@
+\section{How the rational certificates work}\label{sec:cert}
+
+Section~\ref{sec:sun} proves the value for all $d,n$. Here we describe a
+separate computation based on integer counts. The reader package
+includes the complete example $(9,4)$ in Appendix~\ref{app:worked} and
+projection batch~8. It records the other checks but omits most weight
+files, so it cannot reproduce the entire computation.
+
+\subsection{The obligation at each pair}
+
+Fix $n$ and suppose $d$ is the smallest dimension with
+$B=nC(d,n)>b_*$. Section~\ref{sec:reduce} supplies an extremal simplex.
+It has $d+1$ positive labels by the lower-dimensional bound and
+Lemma~\ref{lem:branch}. By Lemma~\ref{lem:stat} there is a single
+nearest law satisfying~\eqref{eq:stat} and~\eqref{eq:exchange}.
+Writing $m_i=\E K_i$ and $e_i=m_i-Bx_i$, necessary conditions include
+\begin{equation}\label{eq:necessary}
+ \begin{gathered}
+ e_i\ge0,\qquad 4B x_i x_j\le x_i+x_j\quad(i\ne j),\\
+ \E K_i(K_i-1)=(2B-1-B/n)x_i^2-(1-2x_i)e_i .
+ \end{gathered}
+\end{equation}
+For the pair inequality use~\eqref{eq:exchange} with
+$\alpha=1/x_i$, $\gamma=1/x_j$, then square by Cauchy--Schwarz
+using $M=BQ(x)$. The last identity is its diagonal.
+
+Each part of the computation either excludes such a counterexample or
+constructs a comparison law with $M'\preceq b_* Q(x)$. Taking the
+trace in the extremal geometry then contradicts $B>b_*$. The
+comparison law may depend on $x$ and need not be stationary. This
+distinction lets us use simple counts in a certificate while allowing
+arbitrary repetitions in the hypothesized counterexample.
+
+\subsection{How a finite calculation covers real masses}
+
+A law is certified by nonnegative integer weights with a common positive
+denominator. At each input the verifier rebuilds the allowed counts and
+their required first and second moments. It checks the weights by integer
+or rational arithmetic. Three operations let a finite list of laws serve
+many targets.
+
+\paragraph{Mixing.}
+The raw moments $\E K,\E KK^\top$ are linear in a probability law.
+An affine formula on a polytope therefore needs laws only at its
+vertices. A formula affine in each of several variables separately uses
+independent vertex mixtures. For a quadratic in proportions $w_i\ge0$,
+$\sum w_i=1$, use the substitutions
+\begin{equation}\label{eq:bernstein}
+ w_i\longmapsto r_i/m,\qquad
+ w_iw_j\longmapsto \frac{r_i(r_j-\mathbf1_{i=j})}{m(m-1)}
+ \quad\text{for }\sum r_i=m\ge2 .
+\end{equation}
+Mixing these coefficients with $r\sim\operatorname{Multinomial}(m,w)$
+recovers the exact moments by the first two factorial moments.
+The auxiliary degree $m$ never changes the selection budget.
+
+\paragraph{Grouping identical labels.}
+Given a group total $J$, allocate it within the group and permute
+uniformly. Permute independently between groups conditional on the
+totals. This recovers individual means and cross-group products from
+group moments. For a group of size $l$, write $J=la+c$ with
+$0\le c<l$. The sum of the diagonal factorial terms $K_i(K_i-1)$
+is minimized by balancing and maximized by concentrating. The extremes
+are $la(a-1)+2ac$ and $J(J-1)$. A mixture realizes any required
+expectation between their expectations. Subtracting that expectation
+from $\E[J(J-1)]$ then gives the sum over distinct ordered pairs.
+Binary groups simply use a uniform subset of size $J$.
+
+\paragraph{Sampling candidate labels.}
+Some raw moment formulas are separately affine and involve at most two
+distinct optional labels in any monomial. Keep a uniform $r$-subset of
+$L$ optional labels. Drop terms with an omitted label. Multiply terms
+with one or two optional labels by $L/r$ or $L(L-1)/[r(r-1)]$,
+respectively, when the corresponding term is present. Averaging reverses
+this change by the inclusion probabilities. The per-subset certificate
+must still realize the scaled moments with omitted counts zero.
+For $(42,13)$ a seven-type part of the calculation thus uses
+$\binom{19}{6}=27\,132$ candidate profiles in place of
+$\binom{48}{6}=12\,271\,512$. For $(40,14)$ the full certificate in
+batch 8 uses $3\,285$ laws and $46\,541$ positive atoms.
+
+\subsection{The unbounded ranges}
+
+For fixed dimensions the large-budget construction encloses rational
+curves in polygons, using reciprocal budget as a parameter. For fixed
+budgets, dimension tails use finite differences. After positive
+denominators are cleared, a polynomial in an integer increment $s\ge0$
+is $\sum_j\binom{s}{j}\Delta^j P(0)$. Certifying the coefficient
+systems provides nonnegative mixtures for every $s$.
+The row and column notes in the archive give the domains and
+normalizations for these operations.
+
+When both parameters grow, an important construction first chooses the
+bias. Set $b=b_*$, $\eta=1-b$, $\beta=b/n$, $u=1-\beta$,
+$\theta=\eta/u$. In the range $b>n/(2n-1)$ and
+$b\ge(d+1-n)/d$, we have $\theta<1/2$ and $(d+1)\theta\le n$.
+Choose a common level $\sigma$ so that
+\[
+ \tau=\frac{\eta+\sigma}{u+2\sigma},\qquad
+ g_i=\begin{cases}
+ (\eta-u x_i)/(1-2x_i),&x_i\le\tau,\\
+ -\sigma,&x_i>\tau ,
+ \end{cases}
+ \qquad \sum_i x_i g_i=0 .
+\]
+At $\sigma=0$ the sum is nonnegative. At $\sigma=\eta/(1-2\theta)$
+each label satisfies $x_i(g_i+\sigma)\le\theta\sigma$. Below $\tau$
+this reduces to $(x_i-\theta)^2\ge0$. Above $\tau$ the left side
+vanishes. Summing gives $\sum_i x_i g_i\le[(d+1)\theta-n]\sigma\le0$.
+The formulas agree at $\tau$, so continuity suffices.
+
+For the proposed means $m_i=x_i(1-g_i)$ the covariance needed for
+$M=bQ(x)$ is
+\[
+ b\diag x-\beta xx^\top-(x\odot g)(x\odot g)^\top ,
+\]
+where $\odot$ denotes entrywise multiplication. On the low side of
+the level, each diagonal is $m_i(1-m_i)$, appropriate for a binary
+count. Realizing all off-diagonals at a fixed integer total is the
+remaining task. For example, when one label absorbs the remainder,
+the other labels have total mean $T-H$ and variance
+$bT(1-T/n)-H^2$, where $T=\sum x_i$, $H=\sum x_i g_i$ on those
+labels. At mean $k+f$, $k$ integral and $0\le f<1$, an integer
+variable needs variance at least $f(1-f)$. Near equality it is
+essential to keep the actual fractional part. The interval arguments
+bound the available variance, condition on exceptional labels, and
+realize the remaining moments on integer layers.
+
+\subsection{Checking that the pieces cover all pairs}\label{sec:coverage}
+
+The main partition takes all $d$ for $n\le11$, then $d\le31$ and
+$d\ge729$ for $n\ge12$. The base columns handle $n=1,2,3$.
+The small-dimension argument handles $d\le7$. The baseline certificates
+cover eight more columns and twenty-four more rows, plus individual
+pairs used in the middle range.
+
+For $d\ge729$, write $r=d^{1/3}$ and $z=r^2/n$. For each interval
+of $r$ starting at the indicated left endpoint and ending at the next,
+the interval proof covers $0\le z\le z_0$. The last interval extends
+to infinity. The endpoint $z=0$ handles arbitrarily large budgets.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Lower endpoint of $r$ & 9&10&12&15&18&20&25&30\\
+$z_0$ & .772&.751&.728&.706&.692&.685&.673&.666\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+The decimals are exact rationals. For $z\ge z_0$ the archive checks
+the sufficient condition
+$d+1\ge n^{3/2}/2+3n/2+2\sqrt n+2$ at the largest budget
+$n=r^2/z_0$. The right side increases with $n$.
+
+In the remaining range $32\le d\le728$, $n\ge12$, first use the
+sufficient test $u=10(d-1)-15n\ge0$ and
+$nu^2\ge(5n^2+24n+200)^2$. Then add the budget intervals from
+104 original tables. They reach infinity in every row. Exactly
+$1\,635$ integer pairs remain. With overlaps removed in the following
+order, the rest of the count is
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Argument used & Newly covered & Remaining\\
+\midrule
+Five bounded ranges of $r$ & $228$ & $1\,407$\\
+Fixed totals and geometric inequalities & $1\,343$ & $64$\\
+Individual baseline certificates & $8$ & $56$\\
+Candidate-label sampling & $56$ & $0$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Two checks of this union use different representations. One uses bit
+sets with infinite tails. The other reconstructs $77\,881$ disjoint
+rectangles and sweeps their endpoints in both directions.
+This verifies the partition. Validity within each piece comes from
+the analytic inequalities and the arithmetic checks, including the
+corrected common centering in the interval proof.

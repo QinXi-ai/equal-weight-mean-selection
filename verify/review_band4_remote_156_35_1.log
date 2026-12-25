@@ -1,0 +1,52 @@
+ranked triangle vertices
+signed common regression penalty
+integer initial conditions and U/b regression
+small-count clique and signed coordinate cap
+integer-sector Bernstein restriction
+integer pairs 1 [(156, 35)]
+integer adjacent bounds 61/78 7820512921/10000000000 223443227/10000000000 2708791207/5000000000
+joint integer amplitude and variance 33251147492695665687/20000000000000000000 10115/6084
+mean-zero residual reciprocal bound
+sign restricted amplitude and positive edge energy
+separate regression directions
+two-sided exceptional mass and signed regression
+one-sided weighted cap
+centered edge norm and signed extremes
+one high label, integer lower limit
+outcome dependent amplitude
+joint subdivision with signed shift 8 R5
+centred edge and finite k
+half-grid radius and chi partition 0
+unit slope with joint moments (mpq(1,1), mpq(3,4), mpq(3,5), mpq(1,2), mpq(9,20), mpq(2,5), mpq(7,20), mpq(3,10))
+target 156 35 6729/1250 53833/10000 8279669211/10000000000 4139988413/5000000000 61/78 7820512921/10000000000 5866416667/5000000000
+PASS preliminary 156 35 theta 557324841/2500000000 sigma 786619511/2000000000 J 124956723/500000000
+PASS fixed water (156, 35) leaves 58 excluded 13 depth 8 length 2
+outward millionths {'T': 601562, 'C': 199972, 'U': 522608, 'H': 352972, 'b': 782051, 'kap': 541750, 'g': 260206, 'pair': 90052, 'tau': 319184, 'sig': 260206, 'defect': 391434, 'e': 860962, 'peak': 7509818, 'V': 4156717, 'beta': 22346, 'eta': 217944, 'ell': 130034, 'Tup': 954782, 'G': 150058, 'Gmin': 69148, 'S': 566735, 'floorG': -41249, 'tcap': 244491, 'x': 827967, 'z': 827998, 'etaR': 1173284, 'scale': 5000000}
+PASS small 6729/1250 53833/10000 8279669211/10000000000 4139988413/5000000000 4/25 37/200 29/100 e 4314041379/10000000000 leaves 25 excluded 8 depth 11 volume 77088319/49458142822400000 k 26/125 H 2968938514077/1562500000000
+outward millionths {'T0': 6973033, 'M/T': 600000, 'W/D': 764546, 'goal minimum': 776315, 'ratio': 967175}
+sector constants {'e': mpq(4314041379,10000000000), 'defect': mpq(33768891,2500000000), 'Tmin': mpq(3486516957,200000000), 'T0 crude': mpq(61651904657,10000000000), 'f0': mpq(9,50), 'limit': mpq(63,100)}
+BEGIN axis 6729/1250 53833/10000 8279669211/10000000000 4139988413/5000000000 1/80 37/200 29/100 mean precheck seconds 0.13
+region (mpq(0,1), mpq(287944552401841533,50310490000000000), mpq(0,1), mpq(4314041379,10000000000), mpq(0,1), mpq(1,1), mpq(5236069567150546787,25000000000000000000), mpq(642465470753,1280000000000))
+progress 500 203 16 volume 0.2705078 seconds 9.67 Counter({'precision': 365, 'k': 58, 'spread': 41, 'act': 24, 'eps': 17, 'small': 1})
+progress 1000 369 16 volume 0.5350342 seconds 18.9 Counter({'precision': 841, 'k': 63, 'spread': 51, 'act': 24, 'eps': 22, 'small': 3, 'energy': 2})
+PASS joint axis verification leaves 1476 excluded 488 depth 16 volume 9083105410254974904139510374656625583127513241/12577622500000000000000000000000000000000000000
+outward millionths {'M': 10432602, 'act': 0, 'eps': 362216, 'anchor': 596220, 'small': 454066, 'W': 2248176, 'Lam': 1625237, 'R': 402715, 'X': 347211, 'energy': 743525, 'kdy': 555173, 'dz': 2094198, 'ratio': 999986, 'ik': 200000, 'iS': 236744}
+END axis 6729/1250 53833/10000 8279669211/10000000000 4139988413/5000000000 1/80 37/200 29/100 mean passed True seconds 26.31
+cache CacheInfo(hits=7637, misses=412, maxsize=2048, currsize=412) CacheInfo(hits=143673, misses=2915, maxsize=8192, currsize=2915) CacheInfo(hits=192035, misses=3726, maxsize=16384, currsize=3726)
+exchange cache CacheInfo(hits=7592, misses=457, maxsize=12000, currsize=457)
+envelope cache CacheInfo(hits=6309, misses=501, maxsize=16384, currsize=501)
+chi counts Counter()
+centred edge counts Counter({'calls': 13998, 'passed': 5832})
+signed checks Counter({'considered': 1845, 'residual': 73, 'negative': 5})
+weight checks Counter({'calls': 17687, 'passed': 942})
+one-sided cap checks Counter()
+two-sided mass counts Counter({'filtered': 7201})
+direction checks Counter({'choices': 47568, 'asymmetric': 17361, 'strict W': 6869})
+sign checks Counter({'calls': 7321, 'positive': 2200, 'passed': 97})
+residual moment checks Counter({'considered': 13717})
+finite profile rows Counter({'rows': 4119, 'empty': 53})
+small-count clique checks Counter({'considered': 5045})
+initial profile counts Counter({'calls': 2951, 'infeasible': 4})
+regression penalty counts Counter({'calls': 5951, 'improved': 5935})
+joint integer geometry counts Counter({'rows': 4066, 'upper gain': 4066, 'floor active': 3575, 'initial gain': 2932})
+triangle counts Counter({'options': 47568, 'trials': 10171, 'requests': 5946, 'success': 5891})

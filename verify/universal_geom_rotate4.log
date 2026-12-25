@@ -1,0 +1,4 @@
+cell 67 18 0 single 24 {'second-high': 1, 'nodes': 739, 'water': 59, 'depth': 22, 'capacity': 7, 'direct': 5, 'layers': 98, 'y-layers': 188, 'y-water': 420, 'refine': 201, 'y-direct': 26}
+cell 71 19 0 single 24 {'second-high': 1, 'nodes': 2221, 'water': 70, 'depth': 22, 'capacity': 7, 'direct': 5, 'layers': 312, 'y-water': 1201, 'refine': 717, 'y-layers': 1122, 'y-direct': 461}
+cell 76 20 0 single 24 {'second-high': 1, 'nodes': 451, 'water': 55, 'depth': 14, 'capacity': 8, 'layers': 147, 'y-direct': 3, 'y-layers': 7, 'y-water': 24, 'refine': 12, 'direct': 4}
+PASS 3 cells in 3 dimensions {'second-high': 3, 'nodes': 3411, 'water': 184, 'capacity': 22, 'direct': 14, 'layers': 557, 'y-layers': 1317, 'y-water': 1645, 'refine': 930, 'y-direct': 490, 'depth': 22}

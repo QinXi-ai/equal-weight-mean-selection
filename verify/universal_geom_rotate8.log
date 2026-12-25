@@ -1,0 +1,2 @@
+cell 181 39 0 corners 24 {'nodes': 1953, 'water': 60, 'depth': 24, 'layers': 213, 'direct': 27, 'y-layers': 1578, 'refine': 567, 'corner': 80, 'y-direct': 5, 'y-corner': 307, 'rotate': 30, 'y-rotate': 55}
+PASS 1 cells in 1 dimensions {'nodes': 1953, 'water': 60, 'layers': 213, 'direct': 27, 'y-layers': 1578, 'refine': 567, 'corner': 80, 'y-direct': 5, 'y-corner': 307, 'rotate': 30, 'y-rotate': 55, 'depth': 24}

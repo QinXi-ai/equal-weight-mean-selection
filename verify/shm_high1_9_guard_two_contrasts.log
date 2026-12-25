@@ -1,0 +1,7 @@
+PASS 22/25 1/10 1 limit 50127/250000 boxes 1256 depth 14 area 7/10 upper < .999 0.9989934985501275
+PASS 43/50 1/4 20 limit 195951/1000000 boxes 578 depth 27 area 7/10 upper < .999 0.9988957370179357
+PASS 4/5 2/5 20 limit 4557/25000 boxes 417 depth 19 area 7/10 upper < .999 0.9989179504997399
+PASS 18/25 1/2 12 limit 41013/250000 boxes 362 depth 14 area 7/10 upper < .999 0.9988581990185451
+PASS 67/100 3/4 22 limit 305319/2000000 boxes 194 depth 13 area 7/10 upper < .999 0.998519171560029
+PASS 3/5 1 20 limit 13671/100000 boxes 171 depth 12 area 7/10 upper < .999 0.9989351957014454
+PASS two signed contrasts, boxes 2978

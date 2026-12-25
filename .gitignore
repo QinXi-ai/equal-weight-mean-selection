@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/main.pdf
+/guide/*.log
+/guide/*.aux
+/guide/*.out

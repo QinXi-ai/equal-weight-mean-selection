@@ -1,0 +1,2 @@
+PASS near zero and rational intervals 3160 worst left x 1/1000 ratio display 0.9973690134879132
+PASS for n>=10 and d+1>=n^(3/2)/2 + 3n/2 + 6sqrt(n) + 27

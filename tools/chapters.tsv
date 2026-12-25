@@ -1,0 +1,120 @@
+id	page	file	english
+A01	4	FULL_TABLE_ZH.md	The sharp ratio for every dimension and selection budget
+A02	12	REVIEW_KKT_ZH.md	Simplex reduction, monotonicity and joint stationarity
+A03	16	universal_base3_proof_ZH.md	Starting the proof at budgets two and three
+A04	21	LOW_ROWS_ZH.md	Large budgets in dimensions one through seven
+A05	25	universal_baseline_proof_ZH.md	Checking the reductions for dimensions 8–31 and budgets 4–11
+A06	27	C94_PROOF_ZH.md	Four selections in nine dimensions for arbitrary masses
+A07	30	THRESHOLD_LIFT_ZH.md	From continuous targets to finitely many laws on counts
+A08	35	ROWS_ZH.md	Reducing many high labels to one anchor
+A09	39	PROJECTED_ZH.md	Recovering all moments by sampling a few candidate labels
+A10	45	finite_projected_review_ZH.md	Independent checks of the projected certificates
+A11	48	WATER_ONSET_ZH.md	Water level identities and the regular simplex range
+A12	51	universal_high_water_ZH.md	An algebraic improvement to the water level threshold
+A13	54	FIXED_SIZE_ZH.md	Binary laws of fixed size with two rank-one terms
+A14	57	FINITE_BRIDGE_ZH.md	Recovering a missing position and bridging budget intervals
+A15	129	universal_geom_proof_guide_ZH.md	Hypotheses and replay for the 27 lists of geometric inequalities
+A16	134	UNIVERSAL_GEOMETRY_ZH.md	Sharp small-coefficient tests for a negative rank-one covariance term
+A17	210	REVIEW_CENTERED_ZH.md	A common center for small variance and bands four through seven
+A18	213	REVIEW_SHIFT_CENTER_ZH.md	Centering the remaining edge weights in bands four through seven
+A19	215	REVIEW_BAND4_ZH.md	Water level and axis checks for individual pairs in band four
+A20	221	REVIEW_BAND5_ZH.md	Padding costs and water level tests in band five
+A21	236	REVIEW_BAND6_ZH.md	Two exchange bounds for the remaining pairs in band six
+A22	245	REVIEW_BAND7_ZH.md	The water level, a unique high label and the last pairs in band seven
+A23	253	REVIEW_R7_ZH.md	Continuous coverage of band seven
+A24	256	REVIEW_R8_ZH.md	Continuous budget coverage of band eight
+A25	259	REVIEW_R9_ZH.md	Band nine without finite budget tables
+A26	261	universal_high_proof_ZH.md	Hypotheses and ranges in the high-dimensional proof
+A27	266	universal_high_center_ZH.md	Correcting the centering of shifted layer weights
+A28	268	universal_high_small_ZH.md	A uniform small-variance estimate in high dimensions
+A29	272	universal_high_small7_ZH.md	Ten small-variance comparisons for 52 regions in band seven
+A30	274	universal_high_small8_ZH.md	Small-variance bounds for all 72 regions in band eight
+B01	277	ENVELOPE_EXACT_ZH.md	Exact evaluation without enumerating the branches
+B02	280	finite_branch_review_ZH.md	Locating the maximizers and classifying all internal ties
+B03	289	finite_branch_review_onset_ZH.md	Arithmetic restrictions on ties at the regular simplex threshold
+B04	292	ADJACENT_COUNTS_ZH.md	What an extremum beyond adjacent counts would require
+B05	295	TWO_MASS_ALL_BUDGETS_ZH.md	Two distinct masses and the finite table
+B06	300	REVIEW_RIGIDITY_ZH.md	Exact deficit, local stability and rigidity near a winning branch
+B07	306	REVIEW_SUPPORT_ZH.md	A bound in terms of residual variance after projection
+C01	311	finite_branch_review_low_ZH.md	An analytic proof for the first five dimensions at all budgets
+C02	315	finite_branch_review_six_ZH.md	Dimension six at budgets of at least six
+C03	318	finite_branch_review_seven_ZH.md	Dimension seven at budgets of at least eight
+C04	322	finite_branch_review_small_ZH.md	Eight endpoints for the dimension tails at budgets 4–11
+C05	325	finite_branch_review_water_ZH.md	An earlier sufficient water level threshold
+C06	326	universal_high_water_sharp_ZH.md	A one-direction test for the regular simplex range
+C07	328	universal_simplify_ZH.md	A scalar water level test for 124 budgets
+C08	332	NESTED_ZH.md	Nested tangent polygons for one continuous moment problem
+C09	335	FROZEN_ZH.md	Covering the low range by fixing labels at different parameters
+C10	342	HINGE_ZH.md	Refining intervals near a change of branch
+C11	344	HIGH_SLOTS_ZH.md	Three coefficients for several high labels
+C12	347	SWITCH_ROWS_ZH.md	Two neighboring branches in dimension eighteen
+C13	349	RANK_SLICE_ZH.md	Proportional rank-one terms and a total-count test in dimension forty
+C14	351	TWO_SIZES_ZH.md	Mixing two candidate set sizes to cover a cube
+D01	357	AFFINE_SHIFT_ZH.md	Latent sampling and layer corrections from dimension one thousand
+D02	361	ANCHOR_SHIFT_ZH.md	Exchanges that compress low labels and limit the remaining variance
+D03	367	AXIS_SHIFT_ZH.md	All budgets from dimension 512
+D04	369	CLIQUE_LAYERS_ZH.md	Realizing all first and second moments across count layers
+D05	372	COUPLED_LAYERS_ZH.md	Coupling three layers and joining two neighboring ranges
+D06	375	FOUR_LAYERS_ZH.md	High groups and nearly uniform targets on conditional layers
+D07	383	JOINT_SHIFT_ZH.md	A proof from dimension 729 and a branch transition test
+D08	385	RANGE_COST_ZH.md	Removing labels at a common center and bounding variance loss
+D09	391	RESIDUAL_LAYERS_ZH.md	Joint estimates for removed mass and residual energy
+D10	398	REVIEW_ACTIVATION_ZH.md	Groups of five exceptional labels and antiperiodic signs
+D11	404	REVIEW_AFFINE_ZH.md	Checking affine layer corrections and exchanges of tail labels
+D12	409	REVIEW_AXIS_ZH.md	Checking the axis rotation and parameter substitutions in band eight
+D13	413	REVIEW_COUNT_SHARP_ZH.md	Exact integer ranges for pairwise independent counts with given marginals
+D14	416	REVIEW_JOINT_ZH.md	Checking the transition between one and two directions in band nine
+D15	418	REVIEW_LAYERS_ZH.md	Checking shifted rounding and residual energy
+D16	429	REVIEW_NO_DUMMY_ZH.md	A negative covariance mixture at a fixed conditional weighted mean
+D17	435	REVIEW_PLAIN_ZH.md	Counts and weighted sums for prescribed marginals
+D18	440	REVIEW_POSITIVE_ZH.md	Two conditional activation groups for a positive correction
+D19	444	REVIEW_WEIGHTED_SHARP_ZH.md	A two-sided weighted bound for pairwise independent sampling
+D20	449	SECTOR_COST_ZH.md	Fixed totals in ranges of the budget ratio
+D21	452	SHARED_LAYERS_ZH.md	Sharing corrections among exceptional states
+D22	461	SHIFTED_LAYERS_ZH.md	Shifted two-point rounding and a uniform dimension bound
+D23	470	SIGNED_SHIFT_ZH.md	Signs of exceptional labels constrain the center
+E01	477	ACTIVATION_ZH.md	Two lemmas on joint sampling in finite sets
+E02	479	ANCHOR_PRECISION_ZH.md	Splitting heavy labels into binary counts near the regular simplex threshold
+E03	482	BALANCED_CAP_ZH.md	Pairwise independence with two-sided count bounds and two linear sums
+E04	484	BLOCKS_ZH.md	Grouping labels near the regular simplex
+E05	488	CATEGORICAL_ZH.md	Negative correlations and second moments for multiple outcomes
+E06	490	CLIQUE_ZH.md	Decomposing a difference of products into subsets of fixed size
+E07	492	CLUSTER_ZH.md	The regular simplex range for arbitrary masses
+E08	496	CONTRAST_ZH.md	A single contrast direction at a fixed total
+E09	499	DIRECT_SPARSE_ZH.md	Direct layering for sparse labels
+E10	503	EFFECTIVE_DIMENSION_ZH.md	An explicit dimension bound for real masses at all budgets
+E11	510	ENERGY_CLIQUE_ZH.md	Weighted sums of squares for decompositions into subsets of fixed size
+E12	513	EVENTUAL_ONSET_ZH.md	Exact onset for arbitrary masses at sufficiently large budgets
+E13	518	EXCEPTIONAL_ZH.md	Sampling exceptions before layering the remaining edges
+E14	521	EXPLICIT_ONSET_ZH.md	An explicit regular simplex range for real masses
+E15	525	FINITE_REDUCTION_ZH.md	Finite reduction and an equivalent count cap for large budgets
+E16	529	HYPERGEOMETRIC_ZH.md	Hypergeometric second moments for real capacities
+E17	533	INTEGER_ALL_LOW_ZH.md	Integer directions when all labels are low
+E18	538	INTEGER_ALL_ZH.md	All integer directions for the threshold moments
+E19	542	INTEGER_PROJECTIONS_ZH.md	Quadratic tests in arbitrary integer directions
+E20	545	LARGE_DIMENSION_ZH.md	The formula in large dimensions uniformly over the budget
+E21	550	LINEAR_CLIQUE_ZH.md	Linearly corrected edge weights and sampling at fixed size
+E22	552	LINEAR_REMAINDER_ZH.md	A linear remainder at the regular simplex threshold
+E23	555	MOMENT_FLOW_ZH.md	Transferring second moments while preserving count support
+E24	557	PACKING_ZH.md	Temporary binary counts within a label
+E25	558	PAIR_CAP_ZH.md	A deterministic count cap under pairwise independence
+E26	560	PRECISION_ZH.md	Inverse covariance conditions for joint binary sampling
+E27	563	PROJECTIONS_ZH.md	Positive semidefiniteness and subset tests for the threshold moments
+E28	568	RANGE_GROUPS_ZH.md	Within-group ranges in decompositions at fixed size
+E29	570	RANK_ONE_ZH.md	Realizing one negative correlation with an explicit spectral margin
+E30	575	RANK_RESERVE_ZH.md	Reducing the rank-one margin to 13/22
+E31	578	RARE_SLICE_ZH.md	Exact second moments for sparse binary counts
+E32	584	SECOND_TERM_ZH.md	Two leading terms of the regular simplex threshold
+E33	589	SHARP_CAPACITY_ZH.md	The exact threshold for hypergeometric moments with real capacities
+E34	591	SIGNED_CORE_ZH.md	Extending the target range with negative auxiliary coefficients
+E35	596	SIGNED_SLICE_ZH.md	A minimum with negative coefficients at a fixed total
+E36	598	SLICE_PRECISION_ZH.md	An inverse covariance test at a fixed total
+E37	602	SMOOTH_TILT_ZH.md	Correcting second moments in small independent blocks
+E38	605	SORTED_CENTRE_ZH.md	Two sorted-sum conditions for adjacent layers
+E39	607	TOTAL_SLICE_ZH.md	Fixing the mean and second moment of the total count
+E40	610	TWO_CHOICES_ZH.md	The sharp leading term of the regular simplex threshold
+E41	616	TWO_CONTRASTS_ZH.md	One positive and one negative contrast at a fixed total
+E42	620	TWO_SCORES_ZH.md	Sparse binary counts with a spectral margin
+E43	623	TWO_SIDED_WEIGHTS_ZH.md	Two-sided weighted deviations for arbitrary binary marginals
+E44	626	VARIABLE_GROUPS_ZH.md	Choosing group lengths from the number of labels sampled
+E45	627	WEIGHTED_CAP_ZH.md	The sharp weighted cap for pairwise independent sampling

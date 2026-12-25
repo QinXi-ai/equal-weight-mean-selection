@@ -1,0 +1,342 @@
+{
+ "python": "3.12.14",
+ "groups": {
+  "row-20": [
+   "hypergeom",
+   "hyperedge",
+   "infinite4",
+   "n5_inf",
+   "n6_d20",
+   "n7_d20",
+   "n8_d20",
+   "nest9_d20_face",
+   "nest9_d20_outer",
+   "nest9_d20_level0",
+   "nest9_d20_multi",
+   "nest10_d20_face",
+   "nest10_d20_outer",
+   "nest10_d20_level0",
+   "nest10_d20_multi",
+   "nest11_d20_face",
+   "nest11_d20_outer",
+   "nest11_d20_level0",
+   "nest11_d20_multi",
+   "nest12_d20_face",
+   "nest12_d20_outer",
+   "nest12_d20_level0",
+   "nest12_d20_multi",
+   "nest13_d20_outer",
+   "nest13_d20_level0",
+   "slots13_d20",
+   "fill20_n14",
+   "fill20_n15",
+   "fill20_n16",
+   "fill20_n17",
+   "row20_n18_to_36",
+   "row20_n37_to_inf"
+  ]
+ },
+ "files": {
+  "hypergeom": {
+   "bytes": 5474,
+   "sha256": "4645146b08b025e3b6b6eb70082aeafbab2ac0f35bb2b581ffe2d6e4a48a64d5",
+   "file": "hypergeom_laws.jsonl.gz",
+   "laws": null
+  },
+  "hyperedge": {
+   "bytes": 2749,
+   "sha256": "f0105c4f6ad89f993143a372c3364821cb5026d40b7be70504c32269c6291518",
+   "file": "hyperedge_laws.jsonl.gz",
+   "laws": null
+  },
+  "infinite4": {
+   "bytes": 191694,
+   "sha256": "baf4178e5960ac91aa95203c652e03ae2dbf671b48a9b966a633a4a3362ee223",
+   "file": "infinite4_laws.jsonl.gz",
+   "laws": null
+  },
+  "n5_inf": {
+   "bytes": 1498591,
+   "sha256": "ad7bacc2457b65bd8548210e741df78f44d9283dc361479909883e4c32c80ba4",
+   "file": "laws/n5_inf.jsonl.gz",
+   "laws": 40554
+  },
+  "n6_d20": {
+   "bytes": 556126,
+   "sha256": "157b0b855fce843856e708fadf20302534e7f93e04fb06de159f302ccb6b6726",
+   "file": "laws/n6_d20.jsonl.gz",
+   "laws": 7724
+  },
+  "n7_d20": {
+   "bytes": 10227694,
+   "sha256": "2a0d91a9487b9d01ff0b631ac89a56a0c8b51147d2c1419582eb8ec42246c203",
+   "file": "laws/n7_d20.jsonl.gz",
+   "laws": 57418
+  },
+  "n8_d20": {
+   "bytes": 70218579,
+   "sha256": "abb4a33362046780249692c7822f3432ca7d609aa1d69c2b284d01f411258bd8",
+   "file": "laws/n8_d20.jsonl.gz",
+   "laws": 109102
+  },
+  "nest9_d20_face": {
+   "bytes": 477466,
+   "sha256": "e70e59baf8c7606be373e791b17552f94081a5d042293efa7b4b2804ab6294ba",
+   "file": "laws/nest9_d20_face.jsonl.gz",
+   "laws": 1540
+  },
+  "nest9_d20_outer": {
+   "bytes": 31514806,
+   "sha256": "0380e2bfd214c3ec5ed6c21d05759d7e97a3f4e627af059bf15f0bf76693bcc3",
+   "file": "laws/nest9_d20_outer.jsonl.gz",
+   "laws": 42504
+  },
+  "nest9_d20_level0": {
+   "bytes": 32674551,
+   "sha256": "48de361729bd01d7a67eb883a03c3cef88c7e7ad8f4f6ad536cf87ffe999b2c1",
+   "file": "laws/nest9_d20_level0.jsonl.gz",
+   "laws": 45815
+  },
+  "nest9_d20_multi": {
+   "bytes": 9608817,
+   "sha256": "6d0d5d30ae8769bde808d9ff5a828ff1037cdbdcbc825ce9c941196604b3c09a",
+   "file": "laws/nest9_d20_multi.jsonl.gz",
+   "laws": 20221
+  },
+  "nest10_d20_face": {
+   "bytes": 496670,
+   "sha256": "abab4dbac2e032cb33fbbe06e6dc44594d62b71d2ec1ceff6f2a085a1883008c",
+   "file": "laws/nest10_d20_face.jsonl.gz",
+   "laws": 1540
+  },
+  "nest10_d20_outer": {
+   "bytes": 4389571,
+   "sha256": "099d3557a56bc267d8273612084456319900ef10926486f7eb54795a513d0424",
+   "file": "laws/nest10_d20_outer.jsonl.gz",
+   "laws": 8855
+  },
+  "nest10_d20_level0": {
+   "bytes": 3612869,
+   "sha256": "3dfd652199ad220ccf30b19f4e2532492063e7e7158a74776c35553e0b7bc368",
+   "file": "laws/nest10_d20_level0.jsonl.gz",
+   "laws": 7700
+  },
+  "nest10_d20_multi": {
+   "bytes": 23625177,
+   "sha256": "df721cd209a21657728292754e70433e063646d8c1a9475be20cb82798f586f4",
+   "file": "laws/nest10_d20_multi.jsonl.gz",
+   "laws": 34398
+  },
+  "nest11_d20_face": {
+   "bytes": 451839,
+   "sha256": "c5d7119c608b30809d8b30d4f7f581ef9fdec5e6c49f8d95c3b686f7aad57226",
+   "file": "laws/nest11_d20_face.jsonl.gz",
+   "laws": 1540
+  },
+  "nest11_d20_outer": {
+   "bytes": 4132183,
+   "sha256": "52e1e7f73d22760e34bfbe62b8da77f20e61ee203fa50ffcda02f2418b2e9025",
+   "file": "laws/nest11_d20_outer.jsonl.gz",
+   "laws": 8855
+  },
+  "nest11_d20_level0": {
+   "bytes": 3350748,
+   "sha256": "4a0b959676c502ba607fcbb30da7fea824dd05ba96f69185634459ee57fa6a66",
+   "file": "laws/nest11_d20_level0.jsonl.gz",
+   "laws": 7700
+  },
+  "nest11_d20_multi": {
+   "bytes": 38272226,
+   "sha256": "5eca4d4e8d2fd33e6e2cd92c60714c94fb4b19caab7cc516efbb9b6321c0383d",
+   "file": "laws/nest11_d20_multi.jsonl.gz",
+   "laws": 54890
+  },
+  "nest12_d20_face": {
+   "bytes": 459367,
+   "sha256": "d87f4e35f44a918cb22ad997c1a9e7008b1c226149ff17a3267493eaf99ed2e1",
+   "file": "laws/nest12_d20_face.jsonl.gz",
+   "laws": 1540
+  },
+  "nest12_d20_outer": {
+   "bytes": 3356653,
+   "sha256": "cc3081e039759944a3aab05ecab0d5f650f0b401f4790a1a26690383844275b4",
+   "file": "laws/nest12_d20_outer.jsonl.gz",
+   "laws": 8855
+  },
+  "nest12_d20_level0": {
+   "bytes": 2814672,
+   "sha256": "01b4ef80651079231d9b71f7f5bfe7f4957eb882e5775fd0f33d78421d61e6ca",
+   "file": "laws/nest12_d20_level0.jsonl.gz",
+   "laws": 7700
+  },
+  "nest12_d20_multi": {
+   "bytes": 60634728,
+   "sha256": "97c9f1b61d278afbad274c6f9ad61f9d08bfe5bbfb82b46a6809ff22d1cd3462",
+   "file": "laws/nest12_d20_multi.jsonl.gz",
+   "laws": 85205
+  },
+  "nest13_d20_outer": {
+   "bytes": 3611112,
+   "sha256": "e95a3bd41e1c4db510a8038cd8524f5ac12f53c7f2fb5e9b8a5856c4d4bd0baa",
+   "file": "laws/nest13_d20_outer.jsonl.gz",
+   "laws": 8855
+  },
+  "nest13_d20_level0": {
+   "bytes": 2720991,
+   "sha256": "8cc68635b2506b85a766cc69b3e596fd437d3dcb123fa15317ccc818f482204a",
+   "file": "laws/nest13_d20_level0.jsonl.gz",
+   "laws": 6160
+  },
+  "slots13_d20": {
+   "bytes": 604823,
+   "sha256": "a4302a39500acd26a6c75705bcbb3a46ca71e0bad020195c3b276cd0e95e27fc",
+   "file": "laws/slots13_d20.jsonl.gz",
+   "laws": 1540
+  },
+  "fill20_n14": {
+   "bytes": 19959601,
+   "sha256": "1c1b1f17c103be5fabefc84aae1f107daacba2a1390925c8c13da0c89623a546",
+   "file": "laws/fill20_n14.jsonl.gz",
+   "laws": 44275
+  },
+  "fill20_n15": {
+   "bytes": 17843350,
+   "sha256": "95a3dc975abc22d5fda3eabc289d4a14e20710efd5af4cf1d5d836f2eac2a9e4",
+   "file": "laws/fill20_n15.jsonl.gz",
+   "laws": 44275
+  },
+  "fill20_n16": {
+   "bytes": 18193156,
+   "sha256": "c9f29ec0e594c64e398d3aa666401f0bdb364b50ea46d2cdc4cbc823edea37e9",
+   "file": "laws/fill20_n16.jsonl.gz",
+   "laws": 44275
+  },
+  "fill20_n17": {
+   "bytes": 16276262,
+   "sha256": "d58fca4c735efebe2880fe36ab828dad430d2d6bcb88c9fcc1508ae7c2df559c",
+   "file": "laws/fill20_n17.jsonl.gz",
+   "laws": 44275
+  },
+  "row20_n18_to_36": {
+   "bytes": 75026355,
+   "sha256": "6b5ffac56d597db1bc2c713b6b4b2a67a5a67172b69c6f6965f33e5ff9614552",
+   "file": "laws/row20_n18_to_36.jsonl.gz",
+   "laws": 177100
+  },
+  "row20_n37_to_inf": {
+   "bytes": 71365213,
+   "sha256": "417b9916be58f17295b4efffb8c85a3bd6c175c521612dae21319726708d6be1",
+   "file": "laws/row20_n37_to_inf.jsonl.gz",
+   "laws": 183260
+  }
+ },
+ "scripts_at_completion": {
+  "audit94.py": "10c90537098d63d5f29d729ddea0620608eefea78174bfb60685b41da89686f5",
+  "audit_activation.py": "ae80dde3ea83a302560a638737f16639b11b4905886cc315f3a176cfc355e661",
+  "audit_energy_clique.py": "9de0353509675b586b2eef4d4da13c182ab82bcd658f8627973feb16bd293adf",
+  "audit_fixed_size.py": "2bd03d6971492a6c83396752d620f6db641bbd5f72116bbd2fa4daddfe85f922",
+  "audit_graded.py": "62b2bcbcdf41a4f88b37f3c53da906215b00fb05c33917b714853675c166a9a0",
+  "audit_identities.py": "87d74d055401ff78b79810a2e186e9563ef43078732c20d1afcc84956edaa261",
+  "audit_integer.py": "e689eb6c551e3caec5ce4f249dcd0d315a742c8ddfdf84e2de6f92cfb13e9591",
+  "audit_moment_flow.py": "4f92a6d72f14ad3db1dedc4fdfe7e03cb5ffeb8a331a79ffa3d254a5d10c3c20",
+  "audit_pair_cap.py": "f30db51fc14d28bbd599529941d1a8a6e1e1ae6b076ce534ce1cb5e58d8c2d25",
+  "audit_precision.py": "54e1e8b9e9c0cc0d4e7b3e872819467e2f997656557009b803ae0b0f9b06273c",
+  "audit_projections.py": "2a8eca81db57295d13306f94736e5b47b71337fed438868879ed03997415e8bd",
+  "audit_rank_one.py": "03558366cd062de3fa458a07bbe0a0528acdc044d805d1867ce73bd92ccb32d3",
+  "audit_score.py": "449028ebcf776832b8da81a0b101d8ca4e622ddf9b0d40452e50f009dccaabd0",
+  "audit_sizes.py": "09f824fcea06877e65e2e422002889ac4c9d574b540ce56419c357052008f6c7",
+  "audit_slots.py": "34d5d70c823ff583d0527ebf1ebe225d9ad43e93a079a7d7ad97605175a470c8",
+  "audit_sorted_blocks.py": "bb887c6d6753fe7ca5ebc1d36c1579edf8a68598ba9d2f21564773de2351be88",
+  "audit_total_slice.py": "0a343818c4ec9da77767647dd87e7954d55891c25d2c16805137290b0b900166",
+  "audit_weighted_cap.py": "0fbe2bb7357edcf6f6ca4294d63517a9281cd71f04cec2fe21614ad6b33dc9cf",
+  "branch_search.py": "10ae94de706c58d48df65a26a4916938b2b894e6e07aeed21a2ab4d67babc9b6",
+  "build_infinite4.py": "d7da47ee6a5f656a0301d71b218eb709691f2c1f9fb8e90696e75d1294cec1c0",
+  "build_lift94.py": "c3873657194bb8098f7e7aa7cee68913f1d3c19d5fae5b2fc7f1a52420249bbf",
+  "build_reg4.py": "01a83476b1fca6aff262a86382e73e26096e495d2f1bcc0fcd08ee350f5d855f",
+  "build_rows.py": "90f7cb62823e59452270592c025de11e39235d1b9d164c76da79a5f31443d328",
+  "build_scalar.py": "03efaf0bab0a6ddaa3b4af07db668d7291b985fa787a95c56883e4fa2821c29e",
+  "build_tail94.py": "381937c77e5036831c3066724f8e66d944a6dba2189172e306773c468c610762",
+  "certificate.py": "9b1aa602a4e507575d44657813bc148e5a5e0bd9d7c5acc7a0092e8dcf9469ef",
+  "check_mesh.py": "87fe095cb12586d0a3c790e686dfd81bd8f0d07b80bce7bfc5136c990ac5871c",
+  "clique_layers.py": "f1e974ea0e094f751a62f55cdf4527279e2e2e10c16e62dd2d9f598015d63fda",
+  "cluster.py": "9d72e20c61e00a6bfd65ce642a0b3eb9b05446c3ad292bacb4834ced1c7e758a",
+  "common_pair.py": "9cea3602de840a5e3f362df513595aa9a4fd7a9733655ff057ea9bef59158bbb",
+  "compact_build.py": "7dd5586a45c64a08074e85751d5dcf9dfcec594c7f6c0f2c1cd7d85551aac7c3",
+  "coupled_layers.py": "2fb6f46d83127971623c288fa3de352871e8c7be3aa7ed911a25cfbda1cc1366",
+  "edge_inf.py": "c9581da9666e8750ddafdf3331145ca98def8d08a1280f498274fd143308ac80",
+  "elimination.py": "460e588e3c3edf8555f6d413c9ee357ab66584c8a43f1ea1a5fadf80d02bd80f",
+  "energy_clique.py": "efd44222f1a1f7943102825bc7a743d52807e3471c1287c9e33fa624c7629c3a",
+  "exact_laws.py": "59ff0b9fd3ef72a5d02e3829211931076d86d28bad8ea8f553e0e2c76bb99463",
+  "exceptional.py": "e2b2f2938029f2f80e47503d9fce79c7fffa8c4f6c41dd2a47b93121f1b4da7b",
+  "factorial.py": "d42f264a2064f551ec830076c90927bdcee754083b6789a81034487c641f47e3",
+  "fast_basis.py": "2014c68ec400e4385113b4f30e5dc8f5dc502998297004751658856d0d630675",
+  "fast_low.py": "f844c68e8883775793d2ded07ac6acfd28df9e52fda43848842432d25005c5cf",
+  "finite_rows.py": "a3305a3e362f2f73130769ab71e3050233cf932a1a3db7a2db8598334e385dac",
+  "generate.py": "0d08c0c551beb6235746ef88587f114a2f0f9dbd36f08df6d934b88e838c0d4a",
+  "graded.py": "65a398d369de91759058c90affbc24882e0ab098effe3634e8c1224b231234e9",
+  "groups.py": "6b6979393e34d53fcc58bb3a0129db94f7ac5e449c459f7df01c6274c71abcf0",
+  "guard_sizes.py": "06f7fb5fb52bdc1a70dc9872db690c744ddb416ec341488f28ed006410881dad",
+  "high_slots.py": "0d47049519b52e1a0b240977107a8fa5c477ecda119ae008cf854690b6ab3ce6",
+  "hyperedge.py": "37e608b2f98fa9f3a4a95694144c6c7459cbd7f4d6d6c8f1ff417a019da0bf93",
+  "hypergeom.py": "314367281a5995199bca84764a5f3544cfacd93ee21364dbe14878f10fd82559",
+  "integer_guard.py": "7a5d0648d98d9c395309918ba9192016c356b7d55cdf730c23f17b760b62c44c",
+  "inventory.py": "872734a339fb297924c18eb5db02d7a3f574b4ccf3e944931f1e5f29bdde2ac4",
+  "knots.py": "af9081c81a9ba035b278d8acdb294494d6104bcf19a626e49322f01850f3bf7c",
+  "lift94.py": "62e4a6c71b35fb64933539bbaf2a6a4e344469858e8cd5174f69d4ee538aea33",
+  "linear_remainder.py": "fdc7dd94e397290fdf10cae8fc34393fc8895f82c9c657d427539af34fa57890",
+  "local_build.py": "10e413740bf45f8368d16ddd2fe0bb01be5f6843cb820163d468bac3e66c6df9",
+  "make_hyper.py": "bc7e3268c8e123a0c532096e28d4888518b9cbbf12a467ec870974248cee49ab",
+  "mesh_guards.py": "6783560030cf1c43363db106dddefe31e4302d8ff9c80704878c22e43aba782b",
+  "nest_opt.py": "a8caeb133286bca57b1d66db40e049bd1293f1b95d37f87fef8e8fd56870d0fa",
+  "nested.py": "dbe76bbbc3d3af3cc32755af8eae5a6577bb31288be029c85eb60fd579d44cb7",
+  "nested_search.py": "e496ee9d7a203935f01b8c86ed09d2158379aebd72c16c34a29629308bf87c04",
+  "outward.py": "c8c22430bf15a665099c02509c1e01463c5357a398564f250ee9d50f10526266",
+  "polygon.py": "1f908a21479061bda543732df827a0a17d80c7ad7ac2fd12076815bcd11e9571",
+  "positive_fast.py": "3ac99c4ebc96a3d5c56de12dd7a356ccbf119a10de76eb1accc61ed81a710954",
+  "positive_tail.py": "edd52893b0368665f2fc5fa449373caefa4280507b425b9de4260518e6d6ca50",
+  "preceding.py": "8ed32fe1b60b4a49329f25e78ed4886d8b0e5b075849b11efc4eb536ef810c5e",
+  "probe_null.py": "4bf6d8fb85aa5a80506bba5c8b4101adef84475cd3411aa211be4d61f20ae12b",
+  "probe_peel.py": "e3fdff999ad57b439711de251eb03a50d4d4577532dfac0ff11c9148f745d67f",
+  "probe_slots.py": "5536ea107f86a68554b929fa27c55e896f45913dcbdc9358b45290744d2c0348",
+  "profile_edges.py": "f1d42b511624c03401b13a0dc8583872ef5c69291c5cb5f8ca5ad9c8185b3123",
+  "projection_guard.py": "66be9aa530a6061fbea276a5764b97fbbba4eddaaf70ec919206d237c40afc17",
+  "proof_catalog.py": "26f3c3cda16e86498f0d9bb095cb9d2357c1b4cf7c51582e69782d8c3d3116ea",
+  "rank_reserve.py": "5e4ceb9f23f241aa5d59d58c425ab498058b7f9f3209a4c2c1a3f6659be3bef9",
+  "regular5.py": "b14cccd8df52d5a25dd54e59779a27a8dc2f3c31f8376bd9431236b5983773ff",
+  "regular6.py": "4ecf64cbbb55e2e03b61f8b44c6b680a79a7adc4e7e4bf5ea96ee5e66a20abf3",
+  "regular78.py": "c0e9b6233b009223c496d6c1fdeb3065b336367d097f7f964d1d94c02c5fa94b",
+  "regular9.py": "e9eacb42c539744233807394f3b36b581c01b24d19cc90100efa30879fa81a78",
+  "regular_mesh.py": "bb9ad60f69233d10f5694d426692508b97230fe6c5a5fda096b299b2958c0ff8",
+  "repair_lines.py": "aeea430f668917eaed01ad4a5f9066fba078c2c0ebeeaf3933e5f0a01a543e6d",
+  "replay_table.py": "40cd20a0f59dc067392505f24cb7eca3bf6c0e77d21b46ab1028b05a84a03957",
+  "resume.py": "b476b3524fcfdd9e5bad11c6915d00880973e699738b15ba11493bfb29b9b19d",
+  "row_search.py": "532383528b690948f736757675cf2f9ac7b737d93c93290a1a81ca5333df64cc",
+  "rows.py": "2c824d1349b46664dd3b675f4d470dae30a7da576800692bd458cf7ebc078a8c",
+  "run_cells.py": "a87cae5fd8f81ed02c82b6b48b72e9cdc13db3ade37fbc0424934e989ed87cb6",
+  "scalar.py": "7db4d841cdd1a42f49b4f6e03a33b095297fc093b0f4f344520220551490cdf4",
+  "scan_next.py": "c43b99587c5c3dd9f304ac493be39607a644bae1bc04d65fd92b794a927ecda0",
+  "scan_unbounded.py": "b7822eb2500eaeec957f7ee873fb1cccc34eaab2825dda7bfa9a100a242ac0c1",
+  "scan_univ.py": "e39e174b61bc98374cc571c51d1fb8d68aa4ecfb6b3626928521c98f3b0df919",
+  "search_switch.py": "cbe8282a38157823443122f1ab52022ed7470611882daf1790471ec7e2419244",
+  "search_two_centers.py": "7ad4533b25725714b2a4fde53c3d9cbd7dba66bfff3a66478922770af332ee12",
+  "short_mesh.py": "88f15cad5724cf1365681538d6b962f9bb7ec600f4ca4e15789c2c11ec90d240",
+  "slot_build.py": "c6905f9fa23b9dac4198cee6687525b071fb9dd5e926db3c3ce598a0a3a27c3c",
+  "slots.py": "ffa1df175c60153666e3b5f39fca5343474d6c069ae7499473ad0d9d5ebff54d",
+  "sparse_replay.py": "795ab76e60fa546b876b8ee2cabdff72cd1711bf8598bf14ca8c5dac7d9b80f1",
+  "switch_rows.py": "85b230cfd46e5b9a7c6b29d3a2cf5bebde3ee9c244f1f172cc714f98656c8f8e",
+  "tangents.py": "41e10516a6cdd8e7127938111bf025a8e8b070fb684e31c86a4232953887ab6a",
+  "threshold.py": "df51049032b425c17d314e8e117221bc7fd73894c57c7a9ec0f0cf6531f6b67f",
+  "two_centers.py": "e49f71797630258dc36045c3c3faecebc2a3effbfc40a33341157761af7eb6d8",
+  "two_choices.py": "2a927035ccf8b0aac14e9e054a6779e7383f9579ed3e8652494b6b5e47553123",
+  "two_cliques.py": "82d55b1dfd118c2d2b921f9ca6d17cd735b06e9b03e8177481f519f455da50c0",
+  "two_sizes.py": "49313e6e7aeb6d9fb4244392fbb76ad2ef1de9a46495bd6c0c0b24a9797eaeee",
+  "unbounded.py": "dfb9e4dd5db3ddb97639e08ff26e38aed3d095048e975e18731014f813f70222",
+  "universal.py": "39e010b106664084ba3d13291422b893eae4348a4fc85b6c9425db813382baab",
+  "verify_all.py": "b4c7fdbebeaa57f978de5de994028dfed19f3753109e2eaca3bf7210f4dacc5c",
+  "verify_infinite4.py": "1d0eb3f77b1e76755ea7d284b8e53166c1a08a64edda602d90e043532b5ea63a",
+  "verify_lift94.py": "e5cf69338695a00992be10b966818c1eaa72aeb3b597c9c47f90b562ce0a8e57",
+  "verify_reg4.py": "ac9d70fc373347beeb8dc9a557541c1c1147d1e526adfffb338e73826ca29756",
+  "verify_tail94.py": "2160916853b76b563369b2622cd231a402594c5180d785a45f731a2aa91341b4",
+  "waterfill.py": "3e20e426da6154be3153f60f89849e6ec87057ab3b455cfdc3f77395b2b8df2c"
+ }
+}

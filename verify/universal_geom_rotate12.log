@@ -1,0 +1,2 @@
+cell 162 36 0 focus 26 {'nodes': 12159, 'water': 70, 'depth': 24, 'direct': 37, 'pivot': 101, 'layers': 216, 'y-pivot': 13229, 'y-layers': 6401, 'refine': 5119, 'corner': 537, 'y-corner': 2136, 'y-direct': 9, 'y-rotate': 15, 'y-marked': 676, 'y-maximum': 1}
+PASS 1 cells in 1 dimensions {'nodes': 12159, 'water': 70, 'direct': 37, 'pivot': 101, 'layers': 216, 'y-pivot': 13229, 'y-layers': 6401, 'refine': 5119, 'corner': 537, 'y-corner': 2136, 'y-direct': 9, 'y-rotate': 15, 'y-marked': 676, 'y-maximum': 1, 'depth': 24}

@@ -1,0 +1,2 @@
+cell 169 37 0 rotate 24 {'nodes': 3423, 'water': 115, 'depth': 22, 'direct': 38, 'layers': 634, 'y-layers': 1541, 'y-direct': 226, 'refine': 716, 'y-water': 41, 'rotate': 208, 'y-rotate': 285, 'capacity': 1}
+PASS 1 cells in 1 dimensions {'nodes': 3423, 'water': 115, 'direct': 38, 'layers': 634, 'y-layers': 1541, 'y-direct': 226, 'refine': 716, 'y-water': 41, 'rotate': 208, 'y-rotate': 285, 'capacity': 1, 'depth': 22}

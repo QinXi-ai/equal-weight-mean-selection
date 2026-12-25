@@ -1,0 +1,65 @@
+\definecolor{ink}{HTML}{182A3A}
+\definecolor{sea}{HTML}{08665F}
+\definecolor{soft}{HTML}{43596B}
+\definecolor{link}{HTML}{115C8D}
+\definecolor{paperblue}{HTML}{E8F1F4}
+\definecolor{tail}{HTML}{B2D7CF}
+\definecolor{copper}{HTML}{91411D}
+\definecolor{rulegray}{HTML}{B7C8CF}
+\hypersetup{linkcolor=link,citecolor=sea,urlcolor=link}
+\urlstyle{same}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{0.8pt plus .5pt minus .25pt}
+\linespread{1.045}
+\setlength{\emergencystretch}{1.5em}
+\setlist{leftmargin=1.65em,topsep=.35em,itemsep=.2em,parsep=.12em}
+\setlist[enumerate]{label={\sffamily\bfseries\color{sea}\arabic*.}}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=9000
+\predisplaypenalty=7500
+\postdisplaypenalty=800
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\color{ink}\fontsize{16.6}{19.8}\selectfont\raggedright}
+   {\textcolor{sea}{\thesection}}{.74em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\fontsize{12.5}{15.8}\selectfont\raggedright}
+   {\textcolor{sea}{\thesubsection}}{.67em}{}
+\titleformat{\paragraph}[runin]{\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.1ex plus 1ex minus .25ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .7ex minus .2ex}{.75ex}
+\titlespacing*{\paragraph}{0pt}{1.35ex plus .5ex minus .2ex}{.42em}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\fancyhead[L]{\sffamily\footnotesize\color{soft}\nouppercase{\leftmark}}
+\fancyhead[R]{\sffamily\footnotesize\color{soft}Xi Qin}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .4pt\hfill}}
+\newcommand{\pagefoot}{\sffamily\footnotesize\textbf{\thepage}\;\textcolor{soft}{/ \pageref*{lastpage}}}
+\fancyfoot[L]{\sffamily\footnotesize\color{soft}Equal-weight mean selection in every dimension}
+\fancyfoot[R]{\pagefoot}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+ \renewcommand{\headrule}{}\fancyfoot[R]{\pagefoot}
+ \fancyfoot[L]{\sffamily\footnotesize\color{soft}Preprint\enspace\textbullet\enspace Version 3.0\enspace\textbullet\enspace 25 December 2026\enspace\textbullet\enspace\DOI{25623809}\enspace\textbullet\enspace\href{https://github.com/QinXi-ai/equal-weight-mean-selection/releases/tag/v3.0}{Proof files}}}
+\newtheoremstyle{readable}{1.1ex plus .45ex}{.9ex plus .4ex}{\normalfont}{}%
+  {\bfseries\color{ink}}{.}{.48em}{\thmname{#1}\thmnumber{ #2}\thmnote{ \textcolor{sea}{(#3)}}}
+\theoremstyle{readable}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\renewcommand{\proofname}{\textcolor{sea}{\bfseries Proof}}
+\newcommand{\ones}{\mathbf{1}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\newcommand{\DOI}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi.org/10.5281/zenodo.#1}}
+\newcommand{\pathcode}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\smallcapline}[1]{{\sffamily\bfseries\color{sea}\fontsize{9.2}{11}\selectfont\MakeUppercase{#1}}}
+\newcommand{\hairline}{\par\noindent{\color{rulegray}\rule{\linewidth}{.5pt}}\par}
+\newcommand{\go}[2]{\hyperref[#1]{#2}\nobreak\hfill\pageref{#1}}

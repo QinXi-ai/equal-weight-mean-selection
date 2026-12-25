@@ -1,0 +1,2 @@
+cell 75 20 0 pivot 24 {'second-high': 1, 'nodes': 6765, 'water': 74, 'depth': 23, 'capacity': 8, 'layers': 286, 'pivot': 83, 'y-water': 337, 'refine': 2930, 'y-pivot': 11848, 'y-direct': 8, 'y-layers': 488, 'y-rotate': 191, 'direct': 2}
+PASS 1 cells in 1 dimensions {'second-high': 1, 'nodes': 6765, 'water': 74, 'capacity': 8, 'layers': 286, 'pivot': 83, 'y-water': 337, 'refine': 2930, 'y-pivot': 11848, 'y-direct': 8, 'y-layers': 488, 'y-rotate': 191, 'direct': 2, 'depth': 23}

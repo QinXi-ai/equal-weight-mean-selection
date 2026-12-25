@@ -1,0 +1,323 @@
+\section{Why the worst examples are the only ones}\label{sec:equality}
+
+To prove Theorem~\ref{thm:equality}, fix $d\ge4$, $n\ge2$ and
+$b=nC(d,n)$. By Lemma~\ref{lem:branch} every extremal simplex has
+$d+1$ vertices. We will find a law in which all but one count are
+binary. A sum of squares will then fix the masses. Finally we recover
+the shape and rule out any extra support point.
+
+\subsection{A nearest law with adjacent counts}\label{sec:adj}
+
+Center the simplex on its circumsphere and scale to unit columns
+$Y=[y_0\ \cdots\ y_d]$. Put $\ell=1+b/n$. We have $2b>\ell$
+since $b>n/(2n-1)$. A law is \emph{adjacent at $m$} if it has
+mean $m$ and each $K_i$ is either $\lfloor m_i\rfloor$ or $\lceil m_i\rceil$.
+
+\begin{lemma}\label{lem:adj}
+There is a law on nearest counts, adjacent at its own mean $m$, with
+\begin{equation}\label{eq:three}
+ Ym=\ell Yx,\qquad
+ \E[(K-x)(K-x)^\top]=bQ(x),\qquad
+ \#\{i:m_i\ge1\}\le1.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take $m$ from the stationary law in Lemma~\ref{lem:stat}.
+For any law of mean $m$, completing the square on a sphere of radius
+$R$ gives
+\begin{align}
+ &\E\norm{Y(K-x)}^2-b\bigl(nR^2-\norm{Yx}^2/n\bigr) \notag\\
+ &\quad=\E\norm{Y(K-m)}^2+\frac b{n+b}\norm{Ym}^2-bnR^2
+              +\ell^{-1}\norm{Y(m-\ell x)}^2. \label{eq:square}
+\end{align}
+The left side is nonnegative on our simplex. The last square vanishes.
+Sun's theorem~\eqref{eq:sun} now says that the minimum of the first two
+terms on the right over adjacent laws is precisely $bn$, since $R=1$.
+
+Suppose $m_i,m_j\ge1$ for distinct indices. Move one unit of mean from
+$i$ to $j$, or from $j$ to $i$. Translating the counts in the same way
+gives bijections between the adjacent laws, leaving the minimum variance
+unchanged. The average of the two new squared norms of $Ym$ increases by
+$\norm{y_i-y_j}^2$. At least one new minimum would exceed $bn$,
+contrary to~\eqref{eq:sun}.
+
+It remains to recover the entire matrix identity for an adjacent law.
+Fix $m,x$ and let $G$ be the Gram matrix of the $d$ edges from $y_0$.
+For each adjacent law at $m$ form the tail block
+\[
+ A=\bigl(\E[(K-x)(K-x)^\top]-bQ(x)\bigr)_{1:d,1:d}.
+\]
+These matrices form a compact convex set $\mathcal A$.
+Every $\tr(GA)$ is nonnegative. For a nearby positive definite $G'$,
+realize the edges as the columns of $V'$ and center the new simplex at
+its circumcenter. Its vertices $Y'$ have a common radius $R'$.
+Equation~\eqref{eq:square} and the scaled rounding theorem give
+\begin{equation}\label{eq:perturb}
+ \min_{A\in\mathcal A}\tr(G'A)
+ \ \le\ \ell^{-1}\norm{Y'(m-\ell x)}^2
+ \ =\ O(\norm{G'-G}^2).
+\end{equation}
+Indeed, in edge coordinates the circumcenter is
+$c'=\tfrac12(G')^{-1}\diag G'$. Thus
+$Y'(m-\ell x)=V'[(m-\ell x)_{1:d}+bc']$. The bracket is smooth in
+$G'$ and zero at $G$, and $V'$ stays bounded.
+
+If $0\notin\mathcal A$, strict separation gives a symmetric $H$ and
+$\eta>0$ with $\tr(HA)\ge\eta$ throughout $\mathcal A$. Taking
+$G'=G+\varepsilon H$ makes the minimum at least $\varepsilon\eta$
+for small positive $\varepsilon$, contradicting~\eqref{eq:perturb}.
+Choose a law with $A=0$. Row sums restore the full identity, and equality
+of the average and minimum costs makes every atom nearest.
+\end{proof}
+
+\newpage
+\subsection{Binary counts force small targets}
+
+Keep this one law. By~\eqref{eq:three} we may use~\eqref{eq:exchange}.
+Taking $\alpha=1,\gamma=0$ gives $m_i\ge b x_i>0$ for all $i$.
+For binary $K_i$, the diagonal gives
+$(1-2x_i)(m_i-bx_i)=(2b-\ell)x_i^2>0$. Hence $x_i<1/2$ and
+\begin{equation}\label{eq:binary}
+ m_i=\psi(x_i),\qquad
+ \psi(t)=bt+(2b-\ell)\frac{t^2}{1-2t}.
+\end{equation}
+This function is strictly convex on $(0,1/2)$.
+
+\paragraph{If all counts are binary, the masses are uniform.}
+Here $d+1>2n$. Jensen's inequality yields
+$n\ge(d+1)\psi(n/(d+1))$, or $b\le(d+1-n)/d$.
+The regular simplex attains the right side. Equality in Jensen forces
+$x_i=n/(d+1)$ for all $i$. Take any anchor and set $p=n$.
+
+\paragraph{Otherwise there is just one anchor.}
+Relabel it as $0$. Write $m_0=h+f$ with $h\ge1$ integral and
+$0\le f<1$. Adjacency gives $K_0=h+U$ with $U$ binary. Put
+\[
+ p=n-h,\quad q=\sum_{i=1}^d K_i=p-U,\quad
+ t_i=x_i\ (i>0),\quad a=\sum_{i=1}^d t_i.
+\]
+For distinct tails, the off-diagonal identity gives
+$\E K_iK_j=t_i m_j+t_j m_i-\ell t_i t_j
+\ge(2b-\ell)t_i t_j>0$, hence $p\ge2$.
+We need the population target on the tails to lie above the midpoint
+of the two count layers. In symbols,
+\begin{equation}\label{eq:positive}
+ L:=2a-2p+1>0 .
+\end{equation}
+In the all-binary case use the same notation with $h=0$, $U=K_0$.
+Then $a=dn/(d+1)$ already gives~\eqref{eq:positive}.
+
+\paragraph{Why the target is above the midpoint.}
+Suppose instead that $u=p-a\ge1/2$, so $x_0=h+u\ge3/2$.
+First, $a>1/s=2-1/n$ for $s=n/(2n-1)$. Otherwise we could
+choose just tail $i$ with probability $s t_i$ in disjoint events,
+filling all other slots with the anchor. The tail block would be
+$s\diag t+(1-2s)tt^\top=s(\diag t-tt^\top/n)$, contradicting $b>s$.
+
+Thus $n\ge4$ and $\min(x_0,n-x_0)\ge3/2$.
+The anchor diagonal gives
+\[
+ \E(U-u)^2=b x_0(1-x_0/n)\ge\tfrac32 b(1-3/(2n))>1/2 .
+\]
+Since $U$ is binary and $u\ge1/2$, this forces $u>f$. Indeed
+$\E(U-u)^2=u(1-u)+(1-2u)(f-u)$. Also
+$\operatorname{Var} U\le1/4$, so $u-f>1/2$.
+The anchor is underrepresented. Some tail $i$ must therefore have
+$m_i>t_i$, and~\eqref{eq:binary} then gives $t_i>(1-b)/(1-b/n)>1-b$.
+
+Now $K_0\ge h\ge hK_i$ pointwise. The absolute value in
+\eqref{eq:exchange} can be removed for the weights $1,h$. Consequently
+\[
+ \frac{m_0-bx_0}{h}\ge m_i+b t_i>1-b^2 .
+\]
+Yet $m_0\le h+1$ and $m_0-x_0=f-u<-1/2$ imply
+\[
+ \frac{m_0-bx_0}{h}
+ <1-b+\frac{1-3b/2}{h}
+ \le\max\{1-b,\,2-5b/2\}<1-b^2
+\]
+for $1/2<b<1$. This contradiction proves~\eqref{eq:positive}.
+Since $a<d/2$, it also gives $d\ge2p$.
+
+\newpage
+\subsection{An auxiliary geometry determines the masses}\label{sec:deficit}
+
+The law uses binary tails of sizes $p-1,p$. The original geometry
+could still be asymmetric. The full matrix identity in~\eqref{eq:three}
+lets us keep the law and change the geometry. We use Sun's matrix and
+remainder identity~\cite[Section~A, (38) and (41)]{sunearly}, with
+$j=p-1$, and give the calculation here.
+
+We want every selection of $p-1$ or $p$ distinct tails to cost the
+same in the new geometry. A diagonal term charges separately for
+repeats. A term depending on the total puts the two layers at equal
+distance from the minimum of a quadratic. To make the linear term in
+each count identical, set $k=p-1$, $D_i=L/(1-2t_i)>0$ and
+\[
+ G_t=\diag(D_i)+\ones\ones^\top,\qquad
+ V_t=\tr\bigl(G_t(\diag t-tt^\top/n)\bigr).
+\]
+For tail counts $u$ of sum $q$, expand to obtain
+\begin{align}
+ (u-t)^\top G_t(u-t)
+   &=N_t+\sum_i D_i u_i(u_i-1)+(q-k)(q-p),\label{eq:aux}\\
+ N_t&=a^2-kp+\sum_i D_i t_i^2.\notag
+\end{align}
+Every atom of our law has cost $N_t$. Taking the expectation gives
+$N_t=bV_t$ by~\eqref{eq:three}. An identity only for squared distances
+in the original geometry would not justify this step.
+
+Let $B=b_p$, $H=dB+p$, $t_*=p/H$ and $\bar t=a/d$.
+The exact cost deficit is
+\begin{equation}\label{eq:deficit}
+ BV_t-N_t=
+ \frac{kH^2(\bar t-t_*)^2}{p(1-2\bar t)}
+ +\frac{L(2B-1-B/n)}{(1-2\bar t)^2}
+       \sum_i\frac{(t_i-\bar t)^2}{1-2t_i}.
+\end{equation}
+The first term measures an error in the average target. The second
+measures the spread of the individual targets around that average.
+To verify the formula put $c=1+B/n$ and $\phi(v)=(cv^2-Bv)/(1-2v)$.
+Then
+\[
+ N_t-BV_t=ca^2-Ba-kp+L\sum_i\phi(t_i),\qquad
+ \phi(s)+\phi'(s)(v-s)-\phi(v)
+ =\frac{(2B-c)(v-s)^2}{(1-2v)(1-2s)^2}.
+\]
+Sum the second identity at $s=\bar t$. The remaining equal-coordinate
+expression, multiplied by $1-2s$, is
+\[
+ d[c(d-2p+1)-2B(d-1)]s^2+2kHs-kp
+       =-\frac{k}{p}(Hs-p)^2
+\]
+by the branch equation~\eqref{eq:root}. This proves~\eqref{eq:deficit}.
+
+Both terms in~\eqref{eq:deficit} are nonnegative. But the left side is
+$(B-b)V_t\le0$. Thus $B=b$, and the two squares force
+$\bar t=t_*$ and $t_i=\bar t$ for every tail. The branch wins.
+
+\newpage
+\subsection{The masses determine the geometry}
+
+Sun~\cite[Theorem~A.1 and Corollary~A.2]{sunearly} proves uniqueness
+near each winning profile. We have shown that every extremal simplex
+has such a profile. To apply the same subset comparison, average the
+law over all permutations of the tails. The identity
+$M=bQ(x)$ survives, because the tail targets are equal. Consequently
+every atom of the averaged law is still nearest in the \emph{original}
+geometry. Both layers have positive probability. Indeed $\E q>p-1$
+by $f<1$ (or by uniformity in the binary case), and with
+$D=d-2p+1$ and $Z=db-p$, \eqref{eq:binary} and \eqref{eq:root} give
+\[
+ p-\E q=p-d\psi(t_*)=\frac{p[pD-(p-1)Z]}{(db+p)D}>0
+\]
+since $0<Z\le D$. Every subset on either layer is therefore nearest.
+
+Return to the edge Gram matrix $G$. Add $i$ to a set $A$ of $p-1$
+tails avoiding $i$. The cost change is zero, so
+\[
+ G_{ii}-2(Gt)_i+2\sum_{j\in A}G_{ij}=0 .
+\]
+Comparing sets that differ in one label makes every off-diagonal entry
+in row $i$ equal. Symmetry makes this a common number $\gamma$.
+Writing $G=\diag(D'_i)+\gamma\ones\ones^\top$ gives
+$D'_i(1-2t_*)=\gamma L$. Hence $G=\gamma G_t$, with $\gamma>0$
+by positive definiteness. Rescaling gives exactly~\eqref{eq:shape},
+since $(1-2t_*)/L=\rho$.
+
+\subsection{There is no room for an extra point}\label{sec:extra}
+
+Consider any extremal distribution, merging coincident labels. On its
+support keep the mean fixed and vary the probabilities. The variance
+cannot decrease, since removing choices cannot improve the minimum.
+In fact the variance is constant on this polytope. If moving to another
+weight vector increased it, taking a short step in the opposite
+direction would decrease it. Such a step is feasible since the original
+weights are positive, and variance is linear at fixed mean.
+Each vertex of the polytope thus gives an extremal simplex.
+Moreover, the vector of squared norms is
+orthogonal to every affine dependence. It is the restriction of an affine
+function on the support, so the support lies on a common sphere.
+
+Place one such simplex as in~\eqref{eq:shape}. Write any support point
+as $\sum_i y_i v_i$ in its tail basis. The coefficients $y_i$ can have
+either sign. Put $s=\sum_i y_i$ and $y(A)=\sum_{i\in A}y_i$.
+The common sphere through
+zero and the basis vectors has equation
+\begin{equation}\label{eq:sphere}
+ \sum_i y_i^2+\rho s^2=(1+\rho)s .
+\end{equation}
+Use the point once, each tail in $A$ once, and fill the budget with the
+anchor. Write $q=|A|$. The cost above the minimum, using~\eqref{eq:sphere}
+and $2t_*(1+d\rho)=1+(2p-1)\rho$, equals
+\[
+ \rho(q-p)(q-p+1)+2y(A)+2\rho(q-p+1)s .
+\]
+It must be nonnegative. The two useful choices of $q$ give
+\begin{equation}\label{eq:subset}
+ y(A)\ge0\quad(|A|=p-1),\qquad
+ y(A)\ge\rho(s-1)\quad(|A|=p-2).
+\end{equation}
+\noindent
+These inequalities test a possible extra point against selections
+that use just one copy of it. They suffice to recover all its coordinates.
+
+\newpage
+\paragraph{A bound from disjoint sets.}
+If every $j$-subset sum of a vector is nonnegative
+and $1\le j$ with $2j+1\le d$, then $\sum_i y_i^2\le s^2$.
+Indeed, sum $y(A)y(B)$ over disjoint ordered $j$-sets. Every pair of
+distinct indices occurs the same positive number of times, so the sum
+is a positive multiple of $s^2-\sum_i y_i^2$. In equality, either every sum is
+zero, or the complement of a positive set has all its $j$-sums zero.
+Single exchanges show that the coordinates there vanish. Padding each
+remaining singleton with zeros shows it is nonnegative. Thus equality
+allows only zero or a positive multiple of one basis vector.
+
+\paragraph{Applying the bound.}
+Take $j=p-1$. The first inequality of~\eqref{eq:subset} gives $s\ge0$
+by averaging. Substituting $\sum_i y_i^2\le s^2$ into~\eqref{eq:sphere}
+gives $s=0$ or $s\ge1$. The equality cases at $0,1$ yield existing
+vertices. Suppose $s>1$.
+For $p=2$ the empty set in~\eqref{eq:subset} rules this out.
+Otherwise put $j=p-2$, $J=\rho(s-1)>0$. Averaging gives $dJ/j\le s$.
+Apply the fact just proved to $y-(J/j)\ones$ to get
+\[
+ \sum_i y_i^2\le s^2-2(d-1)sJ/j+d(d-1)J^2/j^2
+               \le s^2-(d-1)sJ/j.
+\]
+The branch $p$ beats or ties $p-1$. Since $b_{p-1}\le b\le(d+1-p)/d$
+and $f_{p-1}$ increases on this interval, $f_{p-1}(b)\ge0$. Using $f_p(b)=0$ in
+\eqref{eq:root}, with $D=d-2p+1$ and $Z=db-p$, gives
+\[
+ (p-1)^2(D+2)Z^2\ge p(p-2)D(Z+1)^2,
+ \qquad [D+2(p-1)^2]Z>2p(p-2)D .
+\]
+For the strict inequality, expand the first, drop the positive
+constant on the right and divide by $Z>0$. Substituting
+$\rho=Z/[2pD-(2p-1)Z]$ from~\eqref{eq:shape} gives
+$(d-1)\rho/(p-2)>1+\rho$. The last upper bound for $\sum_i y_i^2$
+is therefore strictly below $s^2-(1+\rho)s(s-1)$, contradicting
+\eqref{eq:sphere}. All points belong to the simplex. Affine independence
+fixes their masses, completing the classification.\hfill$\square$
+
+\subsection{Which dataset sizes work?}\label{sec:attain}
+At a winning branch the mass of each tail is $p/[n(db+p)]$.
+This number is rational exactly when $b$ is rational. If its reduced
+denominator is $N_0$, the anchor mass also has denominator dividing
+$N_0$. A multiset of size $N$ represents this law exactly when
+$N_0\mid N$. Taking the union over the winning branches proves
+Corollary~\ref{cor:attain}. For $n=1$ and for the scalar range, the
+two-point examples already give rational attainment.
+
+For example, at $(8,4)$ the unique winning branch requires
+\[
+   \pi_0=\frac{32-\sqrt{89}}{85},\qquad
+   \pi_i=\frac{53+\sqrt{89}}{680}\quad(1\le i\le8).
+\]
+Rounding the eight equal masses down to multiples of $1/N$ and
+putting the remaining mass on the anchor gives a sequence of multisets
+approaching the bound. At $(9,4)$ the denominators are $12$ and
+$10$. A dataset of size $60$ can realize either configuration.
+A dataset of size $61$ can realize neither.

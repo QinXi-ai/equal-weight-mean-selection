@@ -1,0 +1,224 @@
+\thispagestyle{first}
+\pdfbookmark[1]{Equal-weight mean selection in every dimension}{start}
+\noindent\smallcapline{Data selection for regression \enspace / \enspace COLT 2025, Question 1}\par
+\vspace{4mm}
+{\sffamily\bfseries\color{ink}\fontsize{27}{30}\selectfont\noindent
+ Equal-weight mean selection\\in every dimension\par}
+\vspace{3.3mm}
+\noindent{\sffamily\large\textbf{Xi Qin}}\quad
+{\sffamily\color{soft}Wuhan University}\par
+\vspace{3.2mm}
+\hairline
+\vspace{2mm}
+\noindent\smallcapline{Abstract}\par
+\vspace{1mm}
+\noindent
+Which finite populations are hardest to represent by averaging exactly
+$n$ of their points, with repetitions allowed? We compare the squared
+loss of the best such average with the loss at the population mean.
+We give the sharp ratio for every dimension $d$ and budget $n$.
+Sun and Gao obtain the same value in concurrent work. Using Sun's
+adjacent rounding theorem, we derive the upper bound and show that for
+$d\ge4$ and $n\ge2$ at most two weighted simplices, up to similarity, account for
+all equality cases. For every $d,n$, a finite multiset attaining the
+bound exists if and only if the sharp ratio is rational.
+We give an exact logarithmic search over the candidate quadratic roots,
+classify all ties and determine when a regular simplex is worst.
+
+\vspace{5mm}
+\noindent{\sffamily\bfseries\color{ink}\fontsize{16}{19}\selectfont
+ Four selections in nine dimensions}\par
+\vspace{1.8mm}
+\noindent
+Suppose a teacher may send four points, with repetitions, from a
+dataset in $\R^9$. The learner predicts their average. Four independent
+draws give an expected loss of $5/4$ times the minimum on the full
+dataset. A teacher who sees the data can always achieve \textbf{at most
+$7/6$}. For each of the following datasets, $7/6$ is the best possible.
+
+\begin{center}
+\begin{tikzpicture}[x=.00995\linewidth,y=1mm,font=\sffamily\small]
+ \node[anchor=west,text=ink,font=\sffamily\bfseries\small,inner sep=0] at (0,24) {Ten equally likely vertices};
+ \node[anchor=east,text=soft,inner sep=0] at (100,24) {A regular simplex};
+ \foreach \i in {0,...,9}{
+   \filldraw[fill=tail,draw=white,line width=.85pt] ({10*\i},13) rectangle ({10*\i+10},20);
+   \node[text=ink] at ({10*\i+5},16.5) {$1/10$};
+ }
+ \node[anchor=west,text=ink,font=\sffamily\bfseries\small,inner sep=0] at (0,7.8) {One heavier vertex};
+ \node[anchor=east,text=soft,inner sep=0] at (100,7.8) {Shorter edges to the anchor};
+ \fill[sea] (0,-3) rectangle (25,4);
+ \node[white] at (12.5,.5) {Anchor \,$3/12$};
+ \foreach \i in {0,...,8}{
+  \filldraw[fill=tail,draw=white,line width=.85pt] ({25+75*\i/9},-3) rectangle ({25+75*(\i+1)/9},4);
+  \node[text=ink] at ({25+75*(\i+.5)/9},.5) {$1/12$};
+ }
+\end{tikzpicture}
+\end{center}
+\noindent
+The bar widths show population masses. In the first dataset any four
+different vertices work best. In the second, put three copies at the
+anchor and one at each of the nine remaining vertices. The squared
+distance between two of these nine is $2$, and from the anchor to any
+of them it is $4/3$. The best selection uses the anchor once or twice,
+with distinct remaining vertices.
+Section~\ref{sec:twoexamples} computes both losses by the same identity.
+
+\smallskip
+\noindent
+One dimension lower, the sharp ratio at $(8,4)$ is irrational.
+Every finite multiset does strictly better, yet no smaller uniform
+bound is possible.
+
+\vfill
+\noindent\begin{minipage}[t]{.47\linewidth}\small\sffamily
+ \go{sec:results}{Formula and examples}\par
+ \go{sec:equality}{All equality cases}\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\small\sffamily
+ \go{sec:ties}{All ties and the cutoff}\par
+ \go{sec:cert}{How the certificates work}\par
+\end{minipage}
+\newpage
+
+\section{The sharp loss and who attains it}\label{sec:results}
+
+Let $D$ be a finite multiset in $\R^d$. Write $\mu$ for its mean and
+$V>0$ for its average squared distance from $\mu$.
+The squared loss of a prediction $a$ on the full dataset is
+\[
+ L_D(a)=\frac1{|D|}\sum_{z\in D}\norm{a-z}^2
+       =V+\norm{a-\mu}^2 .
+\]
+Question~1 of Hanneke, Moran, Shlimovich and Yehudayoff~\cite{open}
+asks for the worst ratio of the best selected loss to $V$.
+Selections have length exactly $n$ and may repeat an original point
+without a multiplicity cap~\cite[Section~7.2]{erms}.
+The learner gives each occurrence weight $1/n$. For $V=0$ the mean
+is reproduced exactly and the ratio is taken to be one.
+
+Let $v_i$ be the distinct points and $\pi_i>0$ their population masses,
+summing to one. A selection is a vector $K$ of nonnegative integer
+counts summing to $n$. Thus the requested \emph{total} loss ratio and
+its \emph{excess} are related by
+\begin{equation}\label{eq:problem}
+ \boxed{\,F(d,n)=1+C(d,n)\,},\qquad
+ C(d,n)=\sup_{v,\pi}\min_K
+ \frac{\norm{n^{-1}\sum_i K_i v_i-\mu}^2}{V}.
+\end{equation}
+The supremum ranges over finite populations with $V>0$, allowing
+real masses. On any fixed finite support the
+minimum is over finitely many continuous functions. Approximating the
+masses by positive rationals preserves the limiting ratio and yields
+multisets. This changes no supremum, but it can change attainment.
+
+\begin{theorem}[Sharp loss for every dimension and budget]\label{thm:value}
+For all positive integers $d$, $F(d,1)=2$. For $n\ge2$ put
+$b_1=n/(2n-1)$. For each integer $2\le p\le\min(n,\lfloor d/2\rfloor)$
+write $D_p=d-2p+1$ and set
+\begin{equation}\label{eq:formula}
+ b_p=
+ \frac{p[2n(d-p)-D_p]-\sqrt{pD_p[4n(d-p)(n-p)+pD_p]}}
+      {2dn(p-1)} .
+\end{equation}
+Then $\displaystyle F(d,n)=1+\frac{1}{n}\max_p b_p$, where the
+maximum includes $b_1$ even when there are no other candidates.
+\end{theorem}
+
+We call each candidate a \emph{branch}. For $d=1,2,3$ only the scalar
+branch occurs, giving $F=2n/(2n-1)$. This fills all five blanks in the
+original table, including $4/3$ at budget two and $6/5$ at budget
+three. For $d\ge4$ and $n\ge2$ the winning indices determine the shapes.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrl@{}}
+\toprule
+$d$ & $n$ & Winning $p$ & Total loss $F(d,n)$ & Multiset sizes attaining it\\
+\midrule
+ 8 & 4 & $3$ & $(623-3\sqrt{89})/512$ & None\\
+ 9 & 4 & $3,4$ & $7/6$ & Multiples of $12$ or $10$\\
+26 & 9 & $6,9$ & $14/13$ & Multiples of $36$ or $27$\\
+40 &14 & $7,8$ & $21/20$ & Multiples of $70$ or $63$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+The last column gives the \emph{original} dataset size. The selection size stays at $n$.
+\newpage
+
+\subsection{A recipe for every worst population}
+
+For $d\ge4,n\ge2$ the scalar branch is strictly suboptimal.
+Take a winning index $p$, set $b=b_p$, and designate one vertex as the
+\emph{anchor}. Put it at zero. Call the other $d$ vertices the
+\emph{tails}. The complete recipe is
+\begin{equation}\label{eq:shape}
+ \begin{gathered}
+ t=\frac{p}{db+p},\qquad
+ \rho=\frac{db-p}{2dp-(2p-1)(db+p)},\\[2pt]
+ \pi_0=1-dt/n,\qquad \pi_i=t/n\quad(1\le i\le d),\qquad
+ G=I+\rho\ones\ones^\top .
+ \end{gathered}
+\end{equation}
+Here $G$ is the Gram matrix of the tails and $\ones$ is the vector of
+ones. For explicit coordinates take
+$v_i=e_i+c\ones$, where $e_i$ is the $i$th coordinate vector and
+$c=(\sqrt{1+d\rho}-1)/d$. Two tails are at squared distance $2$
+from one another. Each is at squared distance $1+\rho$ from the
+anchor. For $p=n$ all masses and all pairwise distances are equal.
+
+\begin{theorem}[Equality cases, using Sun's rounding theorem]\label{thm:equality}
+Let $d\ge4$ and $n\ge2$. Merge any coincident labels.
+A finite population with positive masses attains the worst ratio
+if and only if it has the form~\eqref{eq:shape} for a winning $p$,
+up to translation, orthogonal
+transformation, positive scaling and permutation. Its optimal selections
+take $p-1$ or $p$ distinct tails and make up the budget with the anchor.
+There are at most two such populations up to these equivalences.
+\end{theorem}
+
+\begin{corollary}[Exact attainment by a multiset]\label{cor:attain}
+For every $d,n$, some finite multiset attains $F(d,n)$ exactly when
+$F(d,n)$ is rational. In the range of Theorem~\ref{thm:equality},
+a size $N$ works exactly when some winning branch has rational $t/n$
+whose reduced denominator divides $N$.
+\end{corollary}
+
+Irrationality alone would not imply nonattainment. Data points can have
+arbitrary real coordinates. What matters is that equality forces the
+\emph{masses} in~\eqref{eq:shape}, and every multiset has rational masses.
+
+\subsection{What is proved here and what is used}
+
+Every sharp example we construct uses at most two distinct masses.
+The challenge in the upper bound is that the input may have arbitrarily
+many masses and no symmetry.
+
+The scalar case appears in~\cite{erms}. Huang~\cite{huang,huangfour},
+Dewasurendra~\cite{pair}, Zheng~\cite{zheng} and Mishra~\cite{mishra}
+give low-dimensional, small-budget or asymptotic results. The earlier
+version of this work~\cite[Section~5.4 and Proposition~C.6]{qin} gives
+the adjacent-count lower bounds in~\eqref{eq:formula}.
+Sun~\cite{sunearly} proved sharpness in several ranges and derived the
+regular simplex cutoff for the candidate maximum. Two concurrent works
+prove the value for all parameters. Gao~\cite{gao} combines an induction
+on slopes with a moment argument. Sun~\cite{sun} proves a stronger
+rounding theorem on the sphere, which we use to classify equality.
+
+The proof of the sharp ratio and the equality cases uses no certificate
+files. The last route below illustrates a different proof for $(9,4)$.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Goal & Read & Additional input\\
+\midrule
+Value and equality & Sections~\ref{sec:lower}--\ref{sec:equality}
+  & Sun~\cite[Theorem~1.2]{sun}\\
+Ties and exact search & Section~\ref{sec:ties}, Appendix~\ref{app:arithmetic}
+  & Branch formula only\\
+Certificate for $(9,4)$ & Section~\ref{sec:cert}, Appendix~\ref{app:worked}
+  & Reader package\\
+\bottomrule
+\end{tabular*}
+\end{center}

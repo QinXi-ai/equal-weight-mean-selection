@@ -1,0 +1,6 @@
+PASS preliminary 7-8 {'onset': Fraction(997433909, 1000000000), 'eta': Fraction(2198887249, 10000000000), 'E': Fraction(15774554383, 10000000000), 'theta': Fraction(2236450489, 10000000000), 'split': Fraction(9708145869, 10000000000), 'J': Fraction(1249851971, 5000000000)}
+PASS profile 7 8 0 823/1000 2/25 leaves 1769 excluded 768 depth 23 volume 823/28000
+outward millionths {'T': 400000, 'C': 217860, 'U': 487432, 'H': 370503, 'b': 778894, 'kap': 556739, 'g': 221106, 'pair': 49729, 'tau': 272835, 'sig': 190030, 'defect': 751039, 'e': 905317, 'peak': 8133643, 'V': 7084770, 'beta': 14071, 'eta': 149415, 'ell': 74023, 'Tup': 1130641, 'G': 201348, 'Gmin': 44882, 'S': 633567, 'floorG': -40826, 'tcap': 193042, 'x': 0, 'z': 823000, 'etaR': 1577456, 'scale': 7000000}
+PASS 7 <= r <= 8, cut >= 17/100 boxes 2154 excluded 363 depth 22 volume 2469/10000
+per 1e6: lower T0 2515544 upper M/T 880888 upper W/D if V'<1/4 693829 goal 8987/12950 k 43/200
+PASS small-variance hypothesis for actual cut 7/40 rate 29/100

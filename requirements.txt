@@ -1,0 +1,6 @@
+# Tested with CPython 3.12. Lookup, example and quick use the standard library.
+# The symbolic checks in audit and full use SymPy and its dependency.
+sympy==1.14.0
+mpmath==1.3.0
+# Optional acceleration for rational intervals. See PROOF_GUIDE.md.
+# gmpy2==2.3.2

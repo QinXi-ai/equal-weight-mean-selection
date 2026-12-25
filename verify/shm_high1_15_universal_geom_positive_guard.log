@@ -1,0 +1,3 @@
+PASS exact positive covariance guard 1319 rectangles, maximum depth 20
+upper bound < 24974759/25000000
+PASS 2/T at T>=14 by monotonicity

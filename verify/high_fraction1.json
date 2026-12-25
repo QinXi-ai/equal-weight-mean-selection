@@ -1,0 +1,359 @@
+{
+ "sources": {
+  "anchor_rational.py": "f0542a91a0bd34d0a03b3122c175f30cbf5eeef4f44c66749246d77c45a993bd",
+  "guard_affine_shift.py": "f8cddfb937c87cafb61774706c847d46ac9e88aa45b33c0c2747dba712eebcf7",
+  "guard_anchor_precision.py": "1770d130ad7c120de3766529a9e0c561b8c4292f553438f7086ade860f4863b5",
+  "guard_anchor_shift.py": "267bcef678e07b904e8114315cb0f3fafd62d8f3d406eafb508631fcdc30e533",
+  "guard_anchor_water.py": "f9b3987d9b078ab77d53cfffaff0dc57104c94dd30036b80c5868c715e55dcad",
+  "guard_axis_shift.py": "908d3977352f322656574622a7a23ed7cd09f9824350d071aff997d444901753",
+  "guard_contrast.py": "97ee11e82ed125d1a1f77f85b6923fa0e65d05d2b13aa923d253de62953a361a",
+  "guard_joint_shift.py": "c8da29d27460aaecb18ee357465cbd6a27b5fb6bc616104e941d021aa83ba35a",
+  "guard_local_mass.py": "7e7fad4b57a75700727cd8e04929b4ee812793be53b668a92358c8546f8a63c0",
+  "guard_range_cost.py": "c6e8e3d67b9fd74399c1228669380002102dd042b527a190353782b99be87665",
+  "guard_residual.py": "845d2f0f2c490410ff06a83bb905d491b8ed9295b7d20195f50c6ad08c07cbdd",
+  "guard_sector_cost.py": "ea0ef3104470f588cf333ab506af9004796dc935b94ff5a0aa1d8d96d0f7c549",
+  "guard_sector_water.py": "dab71138cc6873555144c18da7ea3f53b4cb74dd1aa831007709a55c54a3cffe",
+  "guard_shifted.py": "43589c081e834b3738e78e9c5fbe24e26924979960c7d0c2c97c51cbb5c8ffdc",
+  "guard_signed_shift.py": "14ed2df320164804f9adca7da15983c542b98b1795294923a53d97a793b52d96",
+  "guard_slice_precision.py": "f44e9d854043049255c1803c0db61a789f27f4cd5125ac3a2e5690f5c85866ca",
+  "guard_spread_water.py": "13a613bb3e1123a3bd7f987f04325ce2f8a0a220dd5f102c1737fd022ea0a359",
+  "guard_two_contrasts.py": "3579d35ee17dbaf989f47038601c3fa5e3a9c49713e25c893fc7a302965ef929",
+  "guard_water_onset.py": "712538ee0b7fc7bbd259aa8da37f0045cf9fa75debfff94a527a25b8399fa42c",
+  "high_repeat.py": "f0f3e1c35d0bb546c9d3d8ac6e2932fcd7b80d80012f20a166d87bb91542b3f8",
+  "replay_affine.py": "cd433d673621671b576ad8ba84f8eee8cff3df14681360ff15a46903680f23b6",
+  "replay_axis.py": "4c88d96e138587f4ea890684f9cfd14399389fbc413f6d77bbeddf605ed1a19a",
+  "replay_joint.py": "4a08cfd52673e11cf970e96397da937b770e11a4f1e9d00a865f5eeae915b181",
+  "review_local_mass.py": "37d59336b4de6d72fa449dca67eaaa63869f2234453bd4359425bba9c8d56638",
+  "review_local_small.py": "1d5e908597dcb2bc42c00d7078241d33422c49aed453a602ad97d546c65cee24",
+  "review_local_small10.py": "4434ee899ff2b993dfcad65a3941088df882040112fb326ce5601fc748a613f9",
+  "review_peel.py": "7418aad2ed1edc84cc61f852c2178586c4b29bdede82676238c87997830d5fdf",
+  "review_sign_verify.py": "7b4babf68b514bd5c1a9a123978150a735de0ea36159909b3f5d5a5cdfc2afa6",
+  "review_signs_128_v1.jsonl": "ba07c6d015a7a3cf1885b77df274813c9f35adf2e41c6d86021b86a8aa30b49f",
+  "shm_high1.json": "632e4f0b9da42ea39b40fcf138f44d3fb5adccf534f206a2d244013b76e95132",
+  "universal_geom_centered.py": "d36116c94aaf4361ec61878f60b68cae84753e33fd32f13adf7c48d275de3ea7",
+  "universal_geom_mixed_guard.py": "b181768466983cd4d318cf9bbdf93c64ef09fd53ac044a92d48024f75535922a",
+  "universal_geom_pair.py": "d2a01df7fb1be7e59af15ddcb34e2f0f3c0732611d048c6fa0c240729f935430",
+  "universal_geom_positive_guard.py": "e107a6a34134672e5659ba3c4fd26eab42012e93f35bf66e74f6d2ad9e0d74cf"
+ },
+ "jobs": [
+  {
+   "output": "shm_high1_0_guard_anchor_shift.log",
+   "cmd": [
+    "-S",
+    "guard_anchor_shift.py"
+   ],
+   "reference": "1389a34951f0a6d13268be8064d11d9a1f2ed6c534f4c081c9b07434e5268566",
+   "normalized": "1389a34951f0a6d13268be8064d11d9a1f2ed6c534f4c081c9b07434e5268566"
+  },
+  {
+   "output": "shm_high1_1_guard_signed_shift.log",
+   "cmd": [
+    "-S",
+    "guard_signed_shift.py"
+   ],
+   "reference": "0560a526b4a86228e18b79cfe20c0082d63a1432063a464be0489fb25c61caa2",
+   "normalized": "0560a526b4a86228e18b79cfe20c0082d63a1432063a464be0489fb25c61caa2"
+  },
+  {
+   "output": "shm_high1_2_guard_sector_cost.log",
+   "cmd": [
+    "-S",
+    "guard_sector_cost.py"
+   ],
+   "reference": "94a2c7f0258cd813f77e516fd835e7c66d146c4453012d479610c5e0987ef670",
+   "normalized": "94a2c7f0258cd813f77e516fd835e7c66d146c4453012d479610c5e0987ef670"
+  },
+  {
+   "output": "shm_high1_3_guard_range_cost.log",
+   "cmd": [
+    "-S",
+    "guard_range_cost.py"
+   ],
+   "reference": "d7c9b006f5f70fd7109ab5f596a1d0c4e576193be18b1eb5e87669022936a0fa",
+   "normalized": "d7c9b006f5f70fd7109ab5f596a1d0c4e576193be18b1eb5e87669022936a0fa"
+  },
+  {
+   "output": "shm_high1_4_guard_residual.log",
+   "cmd": [
+    "-S",
+    "guard_residual.py"
+   ],
+   "reference": "7094832716b55ae967069f225f56eab1c4067e6012ca1231b4664f81272a1d0b",
+   "normalized": "7094832716b55ae967069f225f56eab1c4067e6012ca1231b4664f81272a1d0b"
+  },
+  {
+   "output": "shm_high1_5_guard_shifted.log",
+   "cmd": [
+    "-S",
+    "guard_shifted.py"
+   ],
+   "reference": "2d881aff9c7cc5a26916f3900e35f83d517d3355cceee999e69f572a4c9de5e7",
+   "normalized": "2d881aff9c7cc5a26916f3900e35f83d517d3355cceee999e69f572a4c9de5e7"
+  },
+  {
+   "output": "shm_high1_6_guard_local_mass.log",
+   "cmd": [
+    "-S",
+    "guard_local_mass.py"
+   ],
+   "reference": "9e1c6ecbb7512c17d56c64119f323f7b26a94c36c1cd514d436401d0a47febb9",
+   "normalized": "9e1c6ecbb7512c17d56c64119f323f7b26a94c36c1cd514d436401d0a47febb9"
+  },
+  {
+   "output": "shm_high1_7_guard_contrast.log",
+   "cmd": [
+    "-S",
+    "guard_contrast.py"
+   ],
+   "reference": "ee81d73268058fe266e57443f523b6062ecc6b16e09700ebbcd26f73d229ff72",
+   "normalized": "ee81d73268058fe266e57443f523b6062ecc6b16e09700ebbcd26f73d229ff72"
+  },
+  {
+   "output": "shm_high1_8_guard_water_onset.log",
+   "cmd": [
+    "-S",
+    "guard_water_onset.py"
+   ],
+   "reference": "05fc784f922db49061e95faadd83dc055458984ac63819e22ba3011845771fe8",
+   "normalized": "05fc784f922db49061e95faadd83dc055458984ac63819e22ba3011845771fe8"
+  },
+  {
+   "output": "shm_high1_9_guard_two_contrasts.log",
+   "cmd": [
+    "-S",
+    "guard_two_contrasts.py"
+   ],
+   "reference": "1d03df40e39458527697e7a74f83001dacc365b3c9bd62f0ab064a768a11b9be",
+   "normalized": "1d03df40e39458527697e7a74f83001dacc365b3c9bd62f0ab064a768a11b9be"
+  },
+  {
+   "output": "shm_high1_10_guard_slice_precision.log",
+   "cmd": [
+    "-S",
+    "guard_slice_precision.py"
+   ],
+   "reference": "6ec06488160fe4c49b3a3098a05183aa45bb90ef990ae6e104a323ddb1865527",
+   "normalized": "6ec06488160fe4c49b3a3098a05183aa45bb90ef990ae6e104a323ddb1865527"
+  },
+  {
+   "output": "shm_high1_11_guard_anchor_precision.log",
+   "cmd": [
+    "-S",
+    "guard_anchor_precision.py"
+   ],
+   "reference": "79ee0554ba883ad6ab5d38914f03d9994348f57e0be95db4decd09fe3d3ac2c9",
+   "normalized": "79ee0554ba883ad6ab5d38914f03d9994348f57e0be95db4decd09fe3d3ac2c9"
+  },
+  {
+   "output": "shm_high1_12_review_local_mass.log",
+   "cmd": [
+    "-S",
+    "review_local_mass.py"
+   ],
+   "reference": "3016f93fe33ff476283438b5debc87b72f3ca87c67dc5bab7a178b8c43fbac3f",
+   "normalized": "3016f93fe33ff476283438b5debc87b72f3ca87c67dc5bab7a178b8c43fbac3f"
+  },
+  {
+   "output": "shm_high1_13_review_local_small.log",
+   "cmd": [
+    "-S",
+    "review_local_small.py"
+   ],
+   "reference": "4aada247d2fbf8a890600caabe769b105daa22fa399ad3c94a96d354d94d277b",
+   "normalized": "4aada247d2fbf8a890600caabe769b105daa22fa399ad3c94a96d354d94d277b"
+  },
+  {
+   "output": "shm_high1_14_review_local_small10.log",
+   "cmd": [
+    "-S",
+    "review_local_small10.py",
+    "8",
+    "9",
+    "10"
+   ],
+   "reference": "658725ca872284b101f5b82fe19344e27308d57b22bd27adad20a2e9c3c18381",
+   "normalized": "658725ca872284b101f5b82fe19344e27308d57b22bd27adad20a2e9c3c18381"
+  },
+  {
+   "output": "shm_high1_15_universal_geom_positive_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_positive_guard.py"
+   ],
+   "reference": "ddb96817043cb98402efaf3304fd3ea11bf15f6c2d4d3c034b53b008f4cd0a40",
+   "normalized": "ddb96817043cb98402efaf3304fd3ea11bf15f6c2d4d3c034b53b008f4cd0a40"
+  },
+  {
+   "output": "shm_high1_16_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "A"
+   ],
+   "reference": "587e8d9fca20704d5520aac77f2be48c246be9330f9418f5f57de534759ed2a2",
+   "normalized": "587e8d9fca20704d5520aac77f2be48c246be9330f9418f5f57de534759ed2a2"
+  },
+  {
+   "output": "shm_high1_17_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "B"
+   ],
+   "reference": "11b4943e8ee45f0bc1cfc4226922565567013fca1a5d95878e81a9f40b58dbef",
+   "normalized": "11b4943e8ee45f0bc1cfc4226922565567013fca1a5d95878e81a9f40b58dbef"
+  },
+  {
+   "output": "shm_high1_18_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "C"
+   ],
+   "reference": "ee53d3b6ec2ead9ba17a789d41191d90608b1f0715cee6b090ef730e0f1b9bcc",
+   "normalized": "ee53d3b6ec2ead9ba17a789d41191d90608b1f0715cee6b090ef730e0f1b9bcc"
+  },
+  {
+   "output": "shm_high1_19_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "D"
+   ],
+   "reference": "3963b8f177e15018859a27f3a6b1a0b7a55a1f9f0c1a4ed24652321a061cbdb8",
+   "normalized": "3963b8f177e15018859a27f3a6b1a0b7a55a1f9f0c1a4ed24652321a061cbdb8"
+  },
+  {
+   "output": "shm_high1_20_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "E"
+   ],
+   "reference": "3f39834a3fa31481a73fd797bde2732e22eeaec7e1b7d4a7e5924a70a4bd44e0",
+   "normalized": "3f39834a3fa31481a73fd797bde2732e22eeaec7e1b7d4a7e5924a70a4bd44e0"
+  },
+  {
+   "output": "shm_high1_21_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "F"
+   ],
+   "reference": "e9d8fa5c1788ff298d7221e66bca85d082524fc1c4a37e16fa30ead5c3835048",
+   "normalized": "e9d8fa5c1788ff298d7221e66bca85d082524fc1c4a37e16fa30ead5c3835048"
+  },
+  {
+   "output": "shm_high1_22_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "G"
+   ],
+   "reference": "04a5d1443c3e34ee903d870797461b3020542b9b442284ef8cd14b2c40012520",
+   "normalized": "04a5d1443c3e34ee903d870797461b3020542b9b442284ef8cd14b2c40012520"
+  },
+  {
+   "output": "shm_high1_23_universal_geom_mixed_guard.log",
+   "cmd": [
+    "-S",
+    "universal_geom_mixed_guard.py",
+    "H"
+   ],
+   "reference": "85c9893064f2de5312c3ba58c3092505667249c0de837aa92821f5b771bb0f09",
+   "normalized": "85c9893064f2de5312c3ba58c3092505667249c0de837aa92821f5b771bb0f09"
+  },
+  {
+   "output": "shm_high1_24_universal_geom_pair.log",
+   "cmd": [
+    "-S",
+    "universal_geom_pair.py",
+    "A"
+   ],
+   "reference": "9dc39ff18f6d292ea3966c5df0255301a99b60146974dcc1a0ab3c7af106db09",
+   "normalized": "9dc39ff18f6d292ea3966c5df0255301a99b60146974dcc1a0ab3c7af106db09"
+  },
+  {
+   "output": "shm_high1_25_universal_geom_pair.log",
+   "cmd": [
+    "-S",
+    "universal_geom_pair.py",
+    "B"
+   ],
+   "reference": "89e3f87b839599b1026de24184e1282b0af6f56ea4ed6b2660477a189c346f49",
+   "normalized": "89e3f87b839599b1026de24184e1282b0af6f56ea4ed6b2660477a189c346f49"
+  },
+  {
+   "output": "shm_high1_26_universal_geom_pair.log",
+   "cmd": [
+    "-S",
+    "universal_geom_pair.py",
+    "C"
+   ],
+   "reference": "9ae2d75c1ae177c09ce50fbbdf444ee818e71716dc2fc89f13a0f08aea204fa0",
+   "normalized": "9ae2d75c1ae177c09ce50fbbdf444ee818e71716dc2fc89f13a0f08aea204fa0"
+  },
+  {
+   "output": "shm_high1_27_replay_axis.log",
+   "cmd": [
+    "-S",
+    "replay_axis.py",
+    "--run",
+    "a"
+   ],
+   "reference": "a525a185ab13c8f775bd783738e488b9b550d5ca245d717b0677bc769b9a23c7",
+   "normalized": "a525a185ab13c8f775bd783738e488b9b550d5ca245d717b0677bc769b9a23c7"
+  },
+  {
+   "output": "shm_high1_28_replay_axis.log",
+   "cmd": [
+    "-S",
+    "replay_axis.py",
+    "--run",
+    "b"
+   ],
+   "reference": "d54c0eef78720be8915ca9a09ecca17d9cbfbd1e23a0ebf36859e896c0e155d4",
+   "normalized": "d54c0eef78720be8915ca9a09ecca17d9cbfbd1e23a0ebf36859e896c0e155d4"
+  },
+  {
+   "output": "shm_high1_29_replay_axis.log",
+   "cmd": [
+    "-S",
+    "replay_axis.py",
+    "--run",
+    "c"
+   ],
+   "reference": "24b5f5b3e882abbb0928343fadbe513f0047007c65ebb543907eea47cff8d77f",
+   "normalized": "24b5f5b3e882abbb0928343fadbe513f0047007c65ebb543907eea47cff8d77f"
+  },
+  {
+   "output": "shm_high1_30_replay_axis.log",
+   "cmd": [
+    "-S",
+    "replay_axis.py",
+    "--run",
+    "d"
+   ],
+   "reference": "a1788465fae1d686641f32be16fb567c945b3f92b0b568f3db0173ea22de98bf",
+   "normalized": "a1788465fae1d686641f32be16fb567c945b3f92b0b568f3db0173ea22de98bf"
+  },
+  {
+   "output": "shm_high1_31_replay_affine.log",
+   "cmd": [
+    "-S",
+    "replay_affine.py"
+   ],
+   "reference": "51ab4eb68412e2b07fb3d8bed50c4cf14c191c6e9c50cd2bb17f191237abf5d6",
+   "normalized": "51ab4eb68412e2b07fb3d8bed50c4cf14c191c6e9c50cd2bb17f191237abf5d6"
+  },
+  {
+   "output": "shm_high1_32_replay_joint.log",
+   "cmd": [
+    "-S",
+    "replay_joint.py"
+   ],
+   "reference": "dedbdb6d8333145d2131dc58e170cbc2549a662d3e52719eae4f90b32100a12a",
+   "normalized": "dedbdb6d8333145d2131dc58e170cbc2549a662d3e52719eae4f90b32100a12a"
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Equal-weight mean selection · Exact calculator</title>
+<style>
+:root{color-scheme:light;--ink:#182a3a;--soft:#495e6a;--sea:#08665f;--line:#c4d2d5;--wash:#eaf3f1;--gold:#884117}
+*{box-sizing:border-box}body{margin:0;background:#f8faf9;color:var(--ink);font:16px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;width:92%;margin:auto;padding:22px 0 38px}
+header,nav,form,.line,.examples,.jump,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header{justify-content:space-between;padding-bottom:15px;border-bottom:1px solid var(--line)}
+header,nav,.muted,footer,.examples,.small{font-size:14px;color:var(--soft)}
+.kicker{font-size:12px;letter-spacing:.13em;font-weight:700;text-transform:uppercase;color:var(--sea)}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+h1{margin:21px 0 5px;font:600 clamp(28px,4vw,39px)/1.2 Cambria,Georgia,"Microsoft YaHei",serif;letter-spacing:-.02em}
+h2{margin:0;font-size:18px;line-height:1.32}
+h3{margin:0;font-size:14px;font-weight:600;color:var(--soft)}
+p{margin:5px 0 0}
+section,article,aside,nav,header,div,code,span{min-width:0;overflow-wrap:anywhere}
+input,button{font:inherit;color:inherit;border:1px solid #92a9aa;border-radius:0;background:#fff;padding:9px 13px}
+button{cursor:pointer;font-weight:600;transition:background-color .12s}
+button:hover{background:#e3edeb;color:#014b45}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0a6ba0;outline-offset:2px}
+form{align-items:end;margin:22px 0 12px;gap:18px}
+label{min-width:0;font-size:14px;flex:1;font-weight:600;display:grid;gap:4px}
+input{display:block;width:100%;font-size:18px;font-weight:500;padding:8px 12px}
+.primary{background:var(--sea);color:#fff;border-color:var(--sea);padding:10px 29px}
+.primary:hover{background:#064b46;color:white}
+button.tiny,.examples button,.jump button{font-size:14px;font-weight:500;min-height:32px;padding:4px 11px}
+.examples,.jump{gap:8px;margin:8px 0}.examples button{background:none;border-color:var(--line)}.examples button:hover{background:#dfedeb}
+#error{color:#a3310f;margin-top:12px;font-weight:600}
+.summary,.block,.columns{display:grid;align-items:stretch}
+.summary{grid-template-columns:1.3fr .72fr;background:var(--wash);border-left:5px solid var(--sea);gap:22px;padding:19px 24px}
+.summary article{align-self:center}
+#value,#winner,#threshold,td{font-family:Cambria,Georgia,"Microsoft YaHei",serif}
+#value{font-size:clamp(29px,4vw,38px);line-height:1.2;margin:5px 0 7px;font-weight:600;color:#143735}
+#interval{font-size:14px;color:var(--soft);margin-top:6px}
+#excess{font-size:16px}
+aside{padding-left:22px;border-left:1px solid #afc8c7}
+#winner,#threshold{font-size:24px;font-weight:600;line-height:1.35}
+#onlabel{margin-top:7px}
+.block{border-bottom:1px solid var(--line);gap:7px;padding:20px 0}
+#reading{font-weight:600;color:var(--sea)}
+table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}
+th,td{border-bottom:1px solid var(--line);padding:8px;overflow-wrap:anywhere}
+td{font-size:18px;background:#fff}th{font-size:14px;font-weight:600;color:var(--soft)}
+th:first-child{width:12%}th:last-child{width:24%}
+.strip{display:grid;gap:4px;grid-template-columns:repeat(11,1fr);margin:5px 0}
+.strip button{padding:6px 3px;min-width:0;background:#edf1f1;border:1px solid transparent;display:grid;gap:2px;text-align:center}
+.strip span,.strip strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:500}
+.strip strong{font-size:19px;font-weight:650;font-family:Cambria,Georgia,serif}
+.strip button.reg{background:#d8e9e6}.strip button.tied{color:var(--gold);background:#f6e8db}
+.strip button[aria-current=true]{background:var(--sea);color:#fff}
+.strip button:hover{border-color:var(--sea)}
+.columns{grid-template-columns:1fr 1fr;gap:26px}
+#sizeCheck{display:flex;align-items:center;gap:14px;margin-top:7px}
+#sizeCheck label{flex:0 0 175px}
+#sizeCheck input{font-size:16px;padding:5px 9px}
+#sizeCheck output{min-width:0;white-space:pre-line;font-size:15px}
+#command{display:block;font-size:14px;padding:10px 11px;background:#e9eeef;line-height:1.5}
+code{font-family:Consolas,monospace;overflow-wrap:anywhere}
+footer{padding-top:16px}summary{cursor:pointer;font-weight:600;margin-bottom:5px}details{margin-top:12px}
+#library{padding:13px 0;border-bottom:1px solid var(--line);margin-top:0;scroll-margin:16px}
+#library>summary{font-size:17px;color:var(--sea);margin-bottom:0}
+#library .line{align-items:end;margin:16px 0 0}
+#library label{flex:1 1 390px}
+#find{font-size:16px}
+#toc{list-style:none;padding:0;margin:7px 0 0}
+#toc li{border-top:1px solid var(--line);padding:10px 8px;display:grid;gap:10px;grid-template-columns:43px 1fr max-content;align-items:center}
+#toc li code{font-size:14px;color:var(--sea);font-weight:bold}
+#toc li small{display:block;color:var(--soft);margin-top:4px}
+#toc li a{font-size:15px;font-weight:600}
+#toc li a:last-child{font-weight:400;font-size:14px}
+#toc li.chosen{background:var(--wash)}
+#library[open] #matches{margin:12px 0 0;min-height:21px}
+#reference{font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:710px){
+ main{padding-top:14px}header{gap:8px}nav{gap:10px}h1{margin-top:14px}form{gap:8px}.primary{padding:10px 14px}
+ .summary{padding:14px 15px;grid-template-columns:1fr;gap:12px}aside{padding:12px 0 0;border-left:none;border-top:1px solid var(--line)}
+ .columns{grid-template-columns:1fr;gap:12px}.strip{grid-template-columns:repeat(6,1fr)}.strip strong{font-size:17px}
+ .block{padding:15px 0}th,td{font-size:14px;padding:7px 3px}th:first-child{width:10%}th:last-child{width:26%}
+ .examples{gap:5px}.examples button{padding:3px 7px}.jump button{font-size:13px}label{font-size:13px}
+ #sizeCheck{display:grid;grid-template-columns:1fr;gap:6px}
+ #toc li{grid-template-columns:40px 1fr;gap:6px;padding:9px 3px}
+ #toc li a:last-child{grid-column:2}
+}
+@media(max-width:400px){form{display:grid;grid-template-columns:1fr 1fr}.primary{grid-column:1/-1;padding:7px 13px}}
+@media print{body{background:white}form,.examples,.jump,nav,footer{display:none}section{break-inside:avoid}main{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker" data-zh="COLT 2025 · 问题一 · 证明包 3.0">COLT 2025 · Question 1 · Proof archive 3.0</div>
+  <nav><a href="README.md" data-zh="复现指南">Reproduction</a><a href="PROOF_GUIDE.md" data-zh="英文证明导览">Proof guide</a><a href="#library" id="browse" data-zh="查找附录">Find a note</a><a href="guide/reader-zh.pdf" data-zh="中文导读">中文导读</a><a href="verify/table_index_v21.csv" data-zh="证据索引">Proof index</a><button class="tiny" id="language" type="button">中文</button></nav>
+</header>
+<h1 data-zh="等权均值选择的精确常数">Equal-weight mean selection</h1>
+<p class="muted" data-zh="从数据集中选 n 个点，允许重复。查出最坏总损失比、取等质量和对应的上界证明。">Choose exactly n original points, allowing repetitions. Find the worst loss ratio, the masses that force it and the proof for your pair.</p>
+<form id="query" novalidate>
+  <label><span data-zh="维数 d">Dimension d</span><input id="d" value="9" inputmode="numeric" required autocomplete="off" spellcheck="false"></label>
+  <label><span data-zh="选择预算 n">Selection budget n</span><input id="n" value="4" inputmode="numeric" required autocomplete="off" spellcheck="false"></label>
+  <button class="primary" type="submit" data-zh="精确查值">Calculate</button>
+</form>
+<div class="examples"><span data-zh="例子">Examples</span>
+ <button data-pair="8,4" data-zh="无理值 (8, 4)">Irrational (8, 4)</button>
+ <button data-pair="9,4" data-zh="两种形状 (9, 4)">Two shapes (9, 4)</button>
+ <button data-pair="26,9" data-zh="非相邻并列 (26, 9)">Separated tie (26, 9)</button>
+ <button data-pair="40,14" data-zh="同形异质量 (40, 14)">Same shape (40, 14)</button>
+ <button data-pair="1000000,10000" data-zh="高维">High dimension</button>
+</div>
+<p id="error" role="alert"></p>
+<div id="result" aria-live="polite" hidden>
+  <section class="summary">
+    <article>
+      <h3 id="target"></h3>
+      <div id="value"></div>
+      <div id="excess"></div>
+      <div id="interval"></div>
+      <p id="reading"></p>
+    </article>
+    <aside>
+      <h3 data-zh="最优分支 p">Winning branches p</h3><div id="winner"></div>
+      <h3 id="onlabel" data-zh="正单纯形首次取等的维数">First dimension for the regular simplex</h3><div id="threshold"></div>
+      <div class="jump"><button id="before" data-zh="起点前一维">One before</button><button id="onset" data-zh="跳至起点">Go to cutoff</button></div>
+    </aside>
+  </section>
+  <section class="block">
+    <h2 data-zh="哪些点集取等">Populations attaining the bound</h2>
+    <p id="attain"></p>
+    <table id="profiles">
+      <thead><tr><th>p</th><th data-zh="锚点质量">Anchor mass</th><th data-zh="单个尾点">Mass per tail</th><th>ρ</th><th data-zh="多重集大小 N">Multiset sizes N</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="recipe" class="muted"></p>
+    <div id="sizeCheck" hidden>
+      <label><span data-zh="试一个原始数据量 N">Test a dataset size N</span><input id="size" inputmode="numeric" value="60" autocomplete="off" spellcheck="false"></label>
+      <output id="counts" for="size"></output>
+    </div>
+  </section>
+  <section class="block">
+    <div class="line"><h2 data-zh="相邻维数的最优分支">How the winner changes with dimension</h2><span class="muted" id="fixed"></span></div>
+    <div class="strip" id="strip"></div>
+    <div class="muted" data-zh="上排为维数，下排为最优分支。深绿为当前维数，浅绿为正单纯形，橙色表示并列。选择任一维数即可切换。">Dimension above, branch below. Dark green marks the current dimension, pale green the regular simplex and amber a tie. Select any column to explore.</div>
+  </section>
+  <section class="block">
+    <div class="columns">
+      <div><h2 id="method"></h2><p id="region" class="muted"></p><p id="where"></p>
+       <p><a id="reference"></a> &ensp; <a id="guide" class="small">Markdown</a></p>
+       <p class="muted" id="referenceTitle"></p>
+      </div>
+      <div><h2 data-zh="在解压后的根目录运行">Run from the extracted archive</h2><p id="indexLine" class="muted"></p><code id="command"></code></div>
+    </div>
+  </section>
+</div>
+<details id="library">
+ <summary data-zh="数学附录的双语目录 · 119 篇">Bilingual guide to the 119 mathematical notes</summary>
+ <p class="muted" data-zh="点击题名，跳转到中文合订本对应页。A06 是九维选四点的例子。有关中心选择与偏移层的校勘，见 A17、A18 和 A27。">Each title opens the corresponding page in the Chinese reference. Start with A06 for the example. For the corrections to centering and shifted layers see A17, A18 and A27.</p>
+ <div class="line">
+    <label><span data-zh="按篇号、中英文标题或文件名搜索">Search by ID, English or Chinese title, or filename</span><input id="find" type="search" autocomplete="off" maxlength="160" spellcheck="false" aria-controls="toc"></label>
+    <button id="thisNote" type="button" data-zh="本次查值的推导">Current derivation</button>
+    <button id="clearSearch" type="button" data-zh="全部篇目">All notes</button>
+ </div>
+ <p class="muted" id="matches" role="status"></p>
+ <ol id="toc"></ol>
+ <div class="jump"><a href="guide/mathematical-notes-zh.pdf" data-zh="合订本首页">Full reference PDF</a> &ensp; <a href="NOTES_ZH.md" data-zh="中文附录索引">Markdown index</a> &ensp; <a href="#query" data-zh="返回查值">Back to calculator</a></div>
+</details>
+<footer>
+ <p data-zh="此页使用本地大整数精确计算。查表只定位证明，完整算术验证另见复现指南。等号分类引用 Qian Sun 的球面舍入定理。">All comparisons use local integer arithmetic. The index locates the proof. The separate replay checks its arithmetic. The equality classification uses Qian Sun’s sphere rounding theorem.</p>
+ <details><summary data-zh="算法与索引信息">Algorithm and index details</summary>
+ <p data-zh="采用英文稿附录的二分法。p = 1 表示两点构型。p ≥ 2 表示相邻总数 p−1、p。d = 3、n = 2 时正单纯形达到标量值，但分支编号只包含 1。">Binary search follows the arithmetic appendix. Branch 1 uses two points. Branch p ≥ 2 uses p−1 or p distinct tails. At (3, 2) the regular simplex attains the scalar value although only branch 1 is listed.</p>
+ <p data-zh="索引包含 77,881 个互不重叠的矩形。CSV 行号从 1 起，包含表头。此页需要支持 BigInt 的浏览器，输入各限 256 位十进制数字。">The embedded partition has 77,881 disjoint rectangles. CSV line numbers start at one and include the header. The page requires a browser with BigInt and accepts up to 256 digits per input.</p>
+ <p>CSV SHA-256 &ensp;<code>@@SHA@@</code></p>
+ </details>
+</footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), put=(id,text)=>{el(id).textContent=text};
+const [paths,rectangles,notes]=JSON.parse(el('data').textContent);
+const langNodes=Array.from(document.querySelectorAll('[data-zh]'),e=>[e,e.textContent,e.dataset.zh]);
+let zh=false;
+const L=(en,cn)=>zh?cn:en;
+function root(x){
+ if(x<0n)throw new Error('Invalid radicand');
+ if(x<2n)return x;
+ let a=1n<<BigInt(Math.ceil(x.toString(2).length/2));
+ for(;;){const b=(a+x/a)>>1n;if(b>=a)return a;a=b}
+}
+function onset(n){
+ if(n<=2n)return [n===1n?1n:3n,1n,false];
+ const p=(n+1n+root(n))/2n,q=(n-1n)*p*(n-p),a=root(q);
+ return [n+p+root(q-1n),p,a*a===q];
+}
+function scaled(d,n,j){
+ if(n===1n)return [d,0n,1n];
+ if(j===1n)return [d*n,0n,2n*n-1n];
+ const a=n*(j-1n),b=j*(2n*n*(d-j)-(d-2n*j+1n)),c=n*j*(d-j)*(d-j+1n);
+ return [b,b*b-4n*a*c,2n*a];
+}
+function test(d,n,j){
+ const [b,q,den]=scaled(d,n,j),a=n*(j-1n),c=n*j*(d-j)*(d-j+1n),h=j*(j+1n);
+ function sign(m,k){let t=m*b-den*k;if(t<0n)return -1;let v=t*t-m*m*q;return v>0n?1:v<0n?-1:0}
+ return [sign(b+2n*(n-1n)*(j-1n)*h,c+2n*a*(d-j)*h),sign(b,c+a*h*(j+2n))];
+}
+function winners(d,n,on=onset(n)){
+ if(n===1n)return [0n];
+ if(d<4n)return [1n];
+ if(n===2n)return [2n];
+ if(d>=on[0])return d===on[0]&&on[2]?[on[1],n]:[n];
+ if(d<6n)return [2n];
+ if(d<12n){const a=test(d,n,2n)[0];return a<0?[2n]:a>0?[3n]:[2n,3n]}
+ let l=2n,h=n-1n<d/3n?n-1n:d/3n;
+ while(l<h){
+  const m=(l+h)/2n,[a,b]=test(d,n,m);
+  if(a>0&&b>0)l=m+1n;else h=m;
+ }
+ const a=test(d,n,l)[0];if(a>0)throw new Error('Branch comparison failed');
+ return a===0?[l,l+1n]:[l];
+}
+function gcd(a,b){while(b){[a,b]=[b,a%b]}return a<0n?-a:a}
+function fraction(a,c){
+ if(!c)throw new Error('Zero denominator');
+ if(c<0n){a=-a;c=-c}
+ const g=gcd(a,c);
+ return {text:c===g?String(a/g):String(a/g)+'/'+String(c/g),num:a/g,den:c/g};
+}
+// Print (a + b sqrt(q)) / c and preserve exact rational denominators.
+function exact(a,b,q,c){
+ const t=root(q);
+ if(t*t===q||!b)return fraction(a+b*t,c);
+ if(c<0n){a=-a;b=-b;c=-c}
+ const k=gcd(gcd(a,b),c);
+ a/=k;b/=k;c/=k;
+ const g=gcd(a,c);
+ let r=q*b*b;
+ if(r%(g*g)===0n){a/=g;r/=g*g;c/=g}
+ return {text:'('+a+(b<0n?' − √':' + √')+r+') / '+c,den:null};
+}
+// (u + v X) / (l + h X) for X = d n C.
+function ratio(u,v,l,h,X){
+ const [k,q,c]=X,t=root(q),a=c*u+v*k,g=c*l+h*k;
+ if(t*t===q)return fraction(a-v*t,g-h*t);
+ return exact(a*g-v*h*q,a*h-v*g,q,g*g-h*h*q);
+}
+function interval(a,q,c){
+ const places=12,scale=10n**BigInt(places),V=q*scale*scale,t=root(V),s=a*scale-t;
+ let lo=s/c;
+ if(t*t<V&&s%c===0n)lo--;
+ const fmt=v=>{const y=String(v).padStart(places+1,'0');return y.slice(0,-places)+'.'+y.slice(-places)};
+ return t*t===V&&s%c===0n?fmt(lo):'['+fmt(lo)+', '+fmt(lo+1n)+']';
+}
+function solve(d,n){
+ const on=onset(n),w=winners(d,n,on),X=scaled(d,n,w[0]),[a,q,c]=X,C=c*d*n;
+ return {w,X,on,F:exact(a+C,-1n,q,C),C:exact(a,-1n,q,C),b:exact(a,-1n,q,c*d),bounds:interval(a+C,q,C)};
+}
+function population(d,n,p,X){
+ const tail=ratio(p,0n,n*p,n,X);
+ const anchor=ratio((n-d)*p,n,n*p,n,X);
+ const rho=ratio(-p,1n,2n*d*p-(2n*p-1n)*p,1n-2n*p,X);
+ return {tail,anchor,rho};
+}
+function locate(d,n){
+ // Bounds saturate only beyond the last finite endpoints in the index.
+ const D=Number(d>27000n?27000n:d),N=Number(n>8529418n?8529418n:n);
+ let l=0,h=rectangles.length;
+ while(l<h){const m=(l+h)>>1;if(rectangles[m][0]<=D)l=m+1;else h=m}
+ if(N<=11)l=10;
+ for(let i=l-1;i>=0;i--){
+  const [a,b,x,y,j,loc]=rectangles[i];
+  if(a<=D&&(!b||b>=D)&&x<=N&&(!y||y>=N))return {a,b,x,y,loc,line:i+2,path:paths[j]};
+ }
+ throw new Error('Proof index error');
+}
+let currentNote='';
+const pdfAt=page=>'guide/mathematical-notes-zh.pdf#page='+page;
+const pageText=page=>L('p. '+page,'第 '+page+' 页');
+function showNotes(){
+ if(!el('library').open)return;
+ const terms=el('find').value.trim().toLowerCase().split(/\s+/);
+ const list=document.createDocumentFragment();
+ let count=0;
+ for(const [file,[id,page,en,cn]] of Object.entries(notes)){
+  const keys=[file,id,en,cn].join(' ').toLowerCase();
+  if(!terms.every(t=>keys.includes(t)))continue;
+  const item=document.createElement('li'),code=document.createElement('code'),body=document.createElement('div');
+  const title=document.createElement('a'),label=document.createElement('small'),source=document.createElement('a');
+  code.textContent=id;
+  if(id===currentNote)item.className='chosen';
+  title.href=pdfAt(page);title.textContent=L(en,cn)+' · '+pageText(page);
+  label.textContent=L(cn,en);label.lang=L('zh-CN','en');
+  source.href='verify/'+file;source.textContent='Markdown';source.title=file;
+  source.setAttribute('aria-label',id+' · '+file);
+  body.append(title,label);item.append(code,body,source);list.append(item);
+  count++;
+ }
+ el('toc').replaceChildren(list);
+ put('matches',count?L(count+' of 119 notes','共 119 篇，匹配 '+count+' 篇'):
+   L('No match. Try A06, simplex, or stationarity.','未找到匹配项。可试 A06、单纯形或驻点。'));
+}
+function evidence(d,n){
+ const {a,b,x,y,loc,line,path}=locate(d,n),[m,source,guide]=path;
+ const names={
+  unit:['One draw','一次选择'],base:['Small budgets','小预算构造'],column:['Fixed budget','固定预算整列'],
+  row:['Fixed dimension','固定维数整行'],low:['Low dimensions','低维极值交换'],water:['Water level bound','水位判据'],
+  bridge:['Budget intervals','预算区间桥接'],geometry:['Geometric inequalities','几何约化'],
+  frontier:['Individual certificate','单格证书'],projection:['Candidate sampling','候选投影证书']
+ };
+ const label=names[m]||['Interval proof '+m,'分档区间证明 '+m];
+ put('method',L('Proof · ','证明 · ')+L(...label));
+ const fmt=(k,p,q)=>!q?k+' ≥ '+p:p===q?k+' = '+p:p+' ≤ '+k+' ≤ '+q;
+ put('region',fmt('d',a,b)+'    ·    '+fmt('n',x,y));
+ const aTag=document.createElement('a');aTag.textContent=source;aTag.href='verify/'+source;
+ el('where').replaceChildren(aTag,document.createTextNode('  '+(typeof loc==='number'?L('line '+loc,'第 '+loc+' 行'):loc)));
+ const article=d===9n&&n===4n?'C94_PROOF_ZH.md':guide;
+ const [id,page,en,cn]=notes[article];
+ currentNote=id;el('thisNote').disabled=false;
+ el('guide').href='verify/'+article;el('guide').title=article;
+ el('reference').href=pdfAt(page);
+ put('reference',id+' · '+L('Chinese PDF','数学附录')+' · '+pageText(page));
+ put('referenceTitle',L(en,cn));showNotes();
+ put('indexLine',L('Proof index line '+line+' including the header.','证据索引第 '+line+' 行，行号含表头。'));
+ let family=['low','unit','base','column','row','frontier'].includes(m)?'base':/^R[4-9]$/.test(m)?'bands high':/^R/.test(m)||m==='water'?'high':m;
+ if(family==='projection')family+=' --batches '+source.match(/\d+/)[0];
+ const example=d===9n&&n===4n;
+ const quick=!example&&n!==1n&&(family==='base'||(m==='projection'&&family!=='projection --batches 8'));
+ if(quick)put('indexLine',el('indexLine').textContent+L(' Record check only. The reader package omits weights needed for a full replay.',' 此命令核对记录，轻量包未收录整批复算所需的全部权重。'));
+ const task=example?'example':quick?'quick --only '+(m==='projection'?'projection':'base'):'full --only '+family;
+ put('command',n===1n?L('Analytic proof in Section 2.1.','英文稿第 2.1 节直接证明。'):'python -B reproduce.py '+task);
+}
+function fill(d,n){el('d').value=d;el('n').value=n;render()}
+function sizeCheck(d,choices){
+ const value=el('size').value.trim();
+ if(!/^\d{1,256}$/.test(value)||BigInt(value)<2n){
+  put('counts',L('Enter an integer N ≥ 2 with at most 256 digits.','请输入至少为 2 的整数，最多 256 位。'));return;
+ }
+ const N=BigInt(value),solutions=[];
+ for(const [p,tail] of choices){
+  if(!tail.den||N%tail.den)continue;
+  const k=N/tail.den*tail.num,a=N-d*k;
+  solutions.push(L('p = '+p+'   ·   Anchor × '+a+', each of the '+d+' tails × '+k+'.',
+                  'p = '+p+'   ·   锚点 '+a+' 份，'+d+' 个尾点各 '+k+' 份。'));
+ }
+ if(solutions.length){put('counts',solutions.join('\n'));return}
+ put('counts',L('No dataset of this size attains the worst ratio.','这个大小的多重集不能精确取到最坏损失比。'));
+}
+function render(){
+ try{
+  for(const k of ['d','n']){
+   const val=el(k).value.trim();
+   if(!/^\d{1,256}$/.test(val)||BigInt(val)===0n)throw new Error(L('Enter positive whole numbers with at most 256 digits each.','请输入不超过 256 位的正整数。'));
+  }
+  const d=BigInt(el('d').value),n=BigInt(el('n').value),res=solve(d,n),{w,on,X,F,C,b,bounds}=res,T=on[0];
+  put('target',L('Full loss ratio','总损失比')+'   F('+d+', '+n+')');
+  put('value',F.text);
+  put('excess',L('Excess','超额误差')+'   C = '+C.text+'      ·      nC = '+b.text);
+  put('interval','F '+(bounds.startsWith('[')?'∈ ':'= ')+bounds);
+  put('reading',w.length>1?(d===T?L('Tie at the regular simplex cutoff.','正单纯形起点并列。'):L('Two different mass assignments on the same simplex.','两种不同质量分配在同一单纯形上并列。')):
+      d>=T?L('The regular simplex is worst.','正单纯形达到最坏值。'):w[0]===1n?L('A two-point population suffices.','两点即可取等。'):L('One asymmetric simplex is worst.','唯一的非正单纯形取等。'));
+  put('threshold',T);put('winner',n===1n?L('One draw','单样本'):w.join(', '));
+  el('onset').disabled=String(T).length>256||T===d;
+  el('before').disabled=T===1n||T-1n===d||String(T-1n).length>256;
+  el('onset').onclick=()=>fill(T,n);el('before').onclick=()=>fill(T-1n,n);
+  const classify=d>=4n&&n>1n;
+  el('profiles').hidden=!classify;el('rows').replaceChildren();
+  el('sizeCheck').hidden=!classify||!F.den;
+  if(classify){
+   put('attain',F.den?L('Equality is possible exactly at sizes divisible by at least one denominator below.','当且仅当数据量是下列任一分母的正整数倍时，可以取等。'):
+          L('The forced masses are irrational. A finite multiset can approach the bound but cannot attain it.','取等质量是无理数。有限多重集可以任意逼近上确界，无法精确取到。'));
+   const choices=[];
+   for(const p of w){
+    const {tail,anchor,rho}=population(d,n,p,X),row=document.createElement('tr');
+    choices.push([p,tail]);
+    for(const v of [p,anchor.text,tail.text,rho.text,tail.den?L('Multiples of '+tail.den,tail.den+' 的倍数'):L('None','无')]){
+     const td=document.createElement('td');td.textContent=v;row.append(td);
+    }
+    el('rows').append(row);
+   }
+   if(F.den){
+    el('size').oninput=()=>sizeCheck(d,choices);
+    el('size').oninput();
+   }
+   put('recipe',L('Use the origin and '+d+' tails. Squared distances are 2 between tails and 1 + ρ to the origin. Choose p−1 or p distinct tails and fill the budget with the origin.',
+     '取原点为锚，另设 '+d+' 个尾点。尾点之间距离平方为 2，到锚的距离平方为 1 + ρ。选 p−1 或 p 个不同尾点，其余名额给锚。'));
+  }else{
+   put('attain',L('A two-point example has masses ','两点取等例子的质量为 ')+fraction(1n,2n*n).text+L(' and ',' 和 ')+fraction(2n*n-1n,2n*n).text+L('.','。'));
+   put('recipe',L('This range is outside the equality classification. Other populations may also attain the bound.','本范围不在完整等号分类定理内，可能还有其他取等构型。'));
+  }
+  put('fixed','n = '+n);el('strip').replaceChildren();
+  const start=d<=6n?1n:d-5n;
+  for(let i=start;i<start+11n;i++){
+   const ws=winners(i,n,on),p=n===1n?'—':ws.join(',');
+   const btn=document.createElement('button'),above=document.createElement('span'),below=document.createElement('strong');
+   above.textContent=i;below.textContent=p;btn.append(above,below);
+   btn.title='d = '+i+'   p = '+p;btn.setAttribute('aria-label',btn.title);btn.setAttribute('aria-current',i===d?'true':'false');
+   btn.className=ws.length>1?'tied':i>=T?'reg':'';btn.disabled=String(i).length>256;
+   btn.onclick=()=>fill(i,n);el('strip').append(btn);
+  }
+  evidence(d,n);
+  el('result').hidden=false;put('error','');
+ }catch(err){el('result').hidden=true;put('error',err.message);currentNote='';el('thisNote').disabled=true;showNotes()}
+}
+function setLanguage(toChinese){
+ zh=toChinese;document.documentElement.lang=zh?'zh-CN':'en';
+ for(const [node,en,cn] of langNodes)node.textContent=L(en,cn);
+ put('language',L('中文','English'));
+ document.title=L('Equal-weight mean selection · Exact calculator','等权均值选择 · 精确查表');
+ render();
+}
+el('language').onclick=()=>setLanguage(!zh);
+el('library').ontoggle=showNotes;
+el('find').oninput=showNotes;
+el('clearSearch').onclick=()=>{el('find').value='';showNotes();el('find').focus()};
+el('thisNote').onclick=()=>{el('find').value=currentNote;showNotes()};
+el('browse').onclick=event=>{
+ event.preventDefault();el('library').open=true;
+ el('find').value='';showNotes();
+ el('library').scrollIntoView();el('find').focus({preventScroll:true});
+};
+el('query').onsubmit=event=>{event.preventDefault();render()};
+for(const b of document.querySelectorAll('[data-pair]'))b.onclick=()=>fill(...b.dataset.pair.split(','));
+const params=new URLSearchParams(location.search);
+for(const k of ['d','n','size'])if(params.has(k))el(k).value=params.get(k);
+setLanguage(params.get('lang')==='zh');
+function followChapterLink(){if(location.hash==='#library')el('browse').click()}
+window.addEventListener('hashchange',followChapterLink);
+followChapterLink();
+</script>
+</body>
+</html>

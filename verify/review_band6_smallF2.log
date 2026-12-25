@@ -1,0 +1,5 @@
+PASS preliminary 6-7 restricted {'eta': Fraction(412524257, 2000000000), 'E': Fraction(12723312751, 10000000000), 'theta': Fraction(2110638307, 10000000000), 'split': Fraction(4519020551, 5000000000), 'J': Fraction(1249735761, 5000000000), 'emax': Fraction(16472554443, 10000000000)}
+PASS profile 6 7 191/250 819/1000 2/125 leaves 4624 excluded 457 depth 15 volume 11/4200
+outward millionths {'T': 537500, 'C': 168187, 'U': 505678, 'H': 325485, 'b': 793737, 'kap': 565871, 'g': 258573, 'pair': 84547, 'tau': 309560, 'sig': 258573, 'defect': 478413, 'e': 867355, 'peak': 7854122, 'V': 5364771, 'beta': 18325, 'eta': 173243, 'ell': 98808, 'Tup': 1063648, 'G': 155700, 'Gmin': 50421, 'S': 612975, 'floorG': -66715, 'tcap': 238948, 'x': 764000, 'z': 819000, 'etaR': 1272332, 'scale': 6000000}
+PASS small 6 7 191/250 819/1000 4/25 37/200 29/100 e 2511812941/5000000000 leaves 167 excluded 24 depth 20 volume 1287/64000 goal 129/200 H 2
+outward millionths {'T0': 2090129, 'M/T': 891983, 'W/D': 644387}

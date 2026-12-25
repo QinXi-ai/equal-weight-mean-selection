@@ -1,0 +1,9 @@
+PASS preliminary 7-8 {'onset': mpq(997433909,1000000000), 'eta': mpq(2198887249,10000000000), 'E': mpq(15774554383,10000000000), 'theta': mpq(2236450489,10000000000), 'split': mpq(9708145869,10000000000), 'J': mpq(1249851971,5000000000)}
+PASS profile 31/4 8 751/1000 193/250 13/2000 leaves 3548 excluded 231 depth 14 volume 21/124000
+outward millionths {'T': 612500, 'C': 247736, 'U': 659013, 'H': 428234, 'b': 832270, 'kap': 651950, 'g': 167730, 'pair': 38657, 'tau': 253264, 'sig': 167498, 'defect': 356046, 'e': 819673, 'peak': 7962779, 'V': 5742456, 'beta': 10756, 'eta': 159292, 'ell': 89116, 'Tup': 981860, 'G': 110598, 'Gmin': 56510, 'S': 531069, 'floorG': -2302, 'tcap': 169910, 'x': 751000, 'z': 772000, 'etaR': 1305797, 'scale': 7000000}
+BEGIN axis 31/4 8 751/1000 193/250 13/2000 37/200 29/100 polyfast precheck seconds 12.53
+profile extents {'1/4': (0.712535, 0.877977), '1/2': (0.675984, 0.914528), '3/4': (0.647127, 0.943385), '1': (0.624042, 0.968393), '5/4': (0.6125, 0.98186)}
+PASS axis verification leaves 288 excluded 67 depth 13 volume 6458762729308704002271/2402500000000000000000
+outward millionths {'M': 13697412, 'act': 0, 'eps': 429130, 'anchor': 692832, 'small': 397669, 'W': 3168252, 'Lam': 1458268, 'R': 431436, 'X': 244572, 'energy': 776005, 'kdy': 192223, 'dz': 1756491, 'ratio': 998952, 'ik': 83334, 'iS': 111808}
+END axis 31/4 8 751/1000 193/250 13/2000 37/200 29/100 polyfast passed True seconds 39.09
+cache CacheInfo(hits=1439, misses=215, maxsize=2048, currsize=215) CacheInfo(hits=158092, misses=13450, maxsize=8192, currsize=8192) CacheInfo(hits=252541, misses=8533, maxsize=16384, currsize=8533)

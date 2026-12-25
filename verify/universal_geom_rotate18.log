@@ -1,0 +1,2 @@
+cell 79 21 0 mixed 28 {'second-high': 1, 'depth': 26, 'nodes': 37697, 'water': 67, 'capacity': 9, 'direct': 4, 'pivot': 137, 'layers': 244, 'y-layers': 16969, 'refine': 17423, 'y-pivot': 46816, 'corner': 965, 'y-corner': 27109, 'y-rotate': 6, 'y-marked': 4928, 'y-split-condition': 11}
+PASS 1 cells in 1 dimensions {'second-high': 1, 'nodes': 37697, 'water': 67, 'capacity': 9, 'direct': 4, 'pivot': 137, 'layers': 244, 'y-layers': 16969, 'refine': 17423, 'y-pivot': 46816, 'corner': 965, 'y-corner': 27109, 'y-rotate': 6, 'y-marked': 4928, 'y-split-condition': 11, 'depth': 26}

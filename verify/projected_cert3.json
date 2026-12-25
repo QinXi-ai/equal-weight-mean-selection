@@ -1,0 +1,3042 @@
+[
+ {
+  "d": 34,
+  "n": 12,
+  "b": "189/272",
+  "rows": [
+   {
+    "key": "proj12_d34_high35_de9a1fa4c68897b4",
+    "sha256": "7634c7547043a34b425c8b67026eef6f8290e1456e96379e2ec4bfec60b3c188",
+    "size": 164,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 4
+   },
+   {
+    "key": "proj12_d34_high34_5bbafb881c155875",
+    "sha256": "cd5cbf8c2a23ed47bccafbace427360af6004d2fd0bc326c7c18620432cfc339",
+    "size": 197,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 6
+   },
+   {
+    "key": "proj12_d34_high33_79afbf6be32c8b5d",
+    "sha256": "d5f35f5e99246801ae0ebe0d74139d2a2feb2e7572cb9948832aa24c7bff50e9",
+    "size": 240,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high32_f4bf3f1b8860a202",
+    "sha256": "68dd9dcc3e060295e3e4ca6a6955058dd3a6c3deb45cf27cf39717950c0ea60d",
+    "size": 228,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high31_0a52f5ad2d2f4246",
+    "sha256": "77e52c73f934e48f1242425015f0646a653a5d3a42da534395df7a7833ee3f6f",
+    "size": 218,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high30_943de52698f9a0a4",
+    "sha256": "1e4dc9f39d21bf2d8f7ca7ff18246120081342c34ff3fd176611a04f25209c72",
+    "size": 217,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high29_edfdf3bed6603749",
+    "sha256": "868abfc8d52a45039354cbdb58497a4149cca47e4a5218946e52155cbfde5711",
+    "size": 227,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high28_3059f09f86a9b5e6",
+    "sha256": "06bdf47aeb56fd9c22864a71bf453527d974fb4f71069b082e474b5d01490570",
+    "size": 223,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high27_0ea31ffe53085255",
+    "sha256": "ddf842c43c24b8a77f10a52e6cb6b3bb095acf4161aaf24e18adc3d2ad9dd763",
+    "size": 216,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj12_d34_high26_d0ae75b80a7ce670",
+    "sha256": "5ae2cefe69bc7c67af8a1ab52fdbd5f73b7637cb49745c6306bccd1d3ab4818b",
+    "size": 707,
+    "kinds": {
+     "degree5": 1
+    },
+    "profiles": 1,
+    "laws": 7,
+    "atoms": 65
+   },
+   {
+    "key": "proj12_d34_high25_5dde2b4009dbf303",
+    "sha256": "658adc8d43ef83e5f7e2c35014dd5f647c6f609f44c503087d4a373bfb7d86dd",
+    "size": 2343,
+    "kinds": {
+     "slots": 11
+    },
+    "profiles": 11,
+    "laws": 11,
+    "atoms": 111
+   },
+   {
+    "key": "proj12_d34_high24_27597a1f9e356d39",
+    "sha256": "98eb6ee3813146ac035f92cecd7920936c5c0d16a8f7f1d1646fa08d1e1f054b",
+    "size": 2439,
+    "kinds": {
+     "slots": 12
+    },
+    "profiles": 12,
+    "laws": 12,
+    "atoms": 122
+   },
+   {
+    "key": "proj12_d34_high23_2604cbc27cc85212",
+    "sha256": "42b28121b3357771b31c7d30344039963338d0eb3ac6f3dca083cb0c0c313fe6",
+    "size": 2619,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high22_994bac203650b0f4",
+    "sha256": "843670abe4540eaa6b96d4aa2fa725f24841c0ad57412e88b6921216a7435a73",
+    "size": 2901,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high21_348e3a8b6d162f25",
+    "sha256": "14e4981d9fb38c24410ae2a38c5b6ea44ccd7d89d399d3d1555e426d5e8d2cf2",
+    "size": 2955,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high20_702c0ffe4c29c477",
+    "sha256": "ed7b3d5b2c27a5f22054ad65e5fda9b3eac638b946d62d7ba5ff53ba1da85b3a",
+    "size": 2807,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high19_6b51397bc1448485",
+    "sha256": "65956cf5588e9296d605242a84904f4ecef08f09f03091605fefe8e7aee7cbcd",
+    "size": 2782,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high18_4537c6c725695c91",
+    "sha256": "74beeaf47766c431263d6cb6a163a0134a57470b21541f1249d8dbdaaaa037da",
+    "size": 2775,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high17_7c2934777dacc582",
+    "sha256": "d74ec1e2373adb720c78363fef2246d16155ea5296dafd5d6e3a999c14617a04",
+    "size": 2860,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high16_66bbcabf70a12d59",
+    "sha256": "b0a4cf03db76fd5d3b7ffb9f10ac14b2a99ff11bba68ca6ee721e6b1e86a560b",
+    "size": 2918,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high15_21d9592496f316bb",
+    "sha256": "f9c37c31ea9916e56133054653390d62372d544862995c677a85d4938080dd48",
+    "size": 2790,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj12_d34_high14_7eb1062a15b52959",
+    "sha256": "f2cd0c6c79935919a2c0c126a74ffcb593b974d4e7a02b1c0dc48c42f8c25954",
+    "size": 4917,
+    "kinds": {
+     "slots": 12,
+     "degree7": 1
+    },
+    "profiles": 13,
+    "laws": 27,
+    "atoms": 284
+   },
+   {
+    "key": "proj12_d34_high13_3560c1e5d2a3ec1d",
+    "sha256": "bf8b39947849777a1cc2ac29c1df17adb1704d0d777f1819fb4e1406ebf62827",
+    "size": 5986,
+    "kinds": {
+     "slots": 12,
+     "degree8": 1
+    },
+    "profiles": 13,
+    "laws": 34,
+    "atoms": 362
+   },
+   {
+    "key": "proj12_d34_high12_ce597acab9a98f24",
+    "sha256": "cf256b01bf1b14b495ccaad76b58f6ac477c16d8eb623d48267a3a47c5dcfa9a",
+    "size": 22108,
+    "kinds": {
+     "slots": 11,
+     "degree8": 1,
+     "degree12": 1
+    },
+    "profiles": 13,
+    "laws": 110,
+    "atoms": 1448
+   },
+   {
+    "key": "proj12_d34_high11_df554c95135b0ff6",
+    "sha256": "5271f58a651f1b7ea8793445a6388d20e8e18a0cb03466f3ad285ca5319fc187",
+    "size": 25915,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high10_7442aa5426e05127",
+    "sha256": "38609244e885edbb307a96639d2c74bd8094db67dc7b13f69752eae3e82076be",
+    "size": 24869,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high9_d20bf7e707564b51",
+    "sha256": "42d1d46be58c634e49e55fcd578290497585233ea67587b86954bc5debe2e6a6",
+    "size": 25948,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high8_3f1f8924aff26269",
+    "sha256": "30a9186bdc6ffe508acfe50e8fe34bfd56d2a729cf34b1d5559c742c2528e1c9",
+    "size": 25041,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high7_c4559de2ba23d759",
+    "sha256": "9dc3d7c667e8483e8886c2341335646475725d8e7beb6c4a90485f7116a1bf93",
+    "size": 24859,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high6_ac9f87bac3b01a0a",
+    "sha256": "a92f0df33061c0a3fb32f3ca9e43d59c46dd03727038730a7f3483643ef9da76",
+    "size": 25160,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high5_3b3d805dfe41792a",
+    "sha256": "e3238936b9b5f653a9f4687c535d29a0524cfb896cae58587377ea8e6081359a",
+    "size": 26174,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high4_b0d8bf8801aa7414",
+    "sha256": "0f708ec4732e018004684246da5db3a53d6edbd94cacada130d9e333d4c5f33d",
+    "size": 25105,
+    "kinds": {
+     "slots": 91
+    },
+    "profiles": 91,
+    "laws": 91,
+    "atoms": 1228
+   },
+   {
+    "key": "proj12_d34_high3_e096a1a031d1216a",
+    "sha256": "359cba2e8fb04df3f94d5baaa8baab236578085d81f3454d702055df19aa40c1",
+    "size": 191369,
+    "kinds": {
+     "slots": 444,
+     "degree7": 7,
+     "degree6": 4
+    },
+    "profiles": 455,
+    "laws": 528,
+    "atoms": 8560
+   },
+   {
+    "key": "proj12_d34_high2_fd5ee546c4d65aae",
+    "sha256": "be9629ee48bcc4ab511b1c492435454d4b61d9e10ee499c8eeb8983857619956",
+    "size": 249740,
+    "kinds": {
+     "slots": 347,
+     "degree9": 31,
+     "degree10": 24,
+     "degree11": 21,
+     "degree8": 17,
+     "degree12": 2,
+     "degree7": 11,
+     "degree6": 2
+    },
+    "profiles": 455,
+    "laws": 923,
+    "atoms": 13761
+   },
+   {
+    "key": "proj12_d34_layer0p0_fbb902dee9b0c157",
+    "sha256": "6b5e25eecebbbe08f935a86cce7b579d57471db8806e34550e17ae4165da8f3c",
+    "size": 137541,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer0p1_2fe938ac329bf258",
+    "sha256": "382828160719cf0379ca34f4543a59cef04c58e87df800f4f9e69eb3d84a08c7",
+    "size": 136301,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer0p2_946e3bbbd7fc065f",
+    "sha256": "e8e3ef1d6d72b1fea12f2ef6c7cdbb1c929fe5ad628e9f128c4833e9d5dbede4",
+    "size": 136549,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer0p3_d90d4336e4c514ab",
+    "sha256": "d0b98546f4fe028362c92568e2312328d88e9bd076322693b81b58e0d818fd47",
+    "size": 148384,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer1p0_60f340905819f42e",
+    "sha256": "1aa2f00c4aa4e4d19b6fb164df7bda1b911ee87424ee83a44cdd71d570063e1b",
+    "size": 134666,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer1p1_d3f215c01493cd69",
+    "sha256": "a42eaf91de775bb71836ca6744521dde0b86c39354224cd26795069e4bc2a8b3",
+    "size": 133531,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer1p2_3119fc80fb57e617",
+    "sha256": "0cf27ac0c397720c1f4bc0b8a9a51db8c196183bb0e362afa0dad4038249bce4",
+    "size": 145957,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer1p3_aea4bd41e38e288f",
+    "sha256": "f26bc6ce7de4f0ffaa87c75b3cd1b704041afbb6afc8f90a7ce6c193e3b55ef8",
+    "size": 141806,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer2p0_2f1fe3f386f35443",
+    "sha256": "5cd84d48cb7e72045796ea0da5a5b4a9b1facd55eec41340b84a1ba0c673aeba",
+    "size": 475359,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer2p1_5028eb23ee95dfb5",
+    "sha256": "d3e3a368774d9236c7be6428d4b91fb89fea3d4c8c17ac6a8455f866d39e46eb",
+    "size": 473339,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer2p2_bfba783795dd520e",
+    "sha256": "4a744e19fcb99f6d2e73a02a99211813fb166bd3489b0dba801df8923502065b",
+    "size": 482203,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer2p3_bf53602d639588de",
+    "sha256": "a063ba2512fca97245e2a107e35b497e8f45ae6b254635085d3d5030d58c0463",
+    "size": 471548,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer2p4_c23d6a5531eda878",
+    "sha256": "f97189188229a4d7c534d7ee922776dd9353880096962fcc3c5586a26a426846",
+    "size": 517085,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer3p0_52ed362d16fdda74",
+    "sha256": "cb588c0b437dd0d6ddd94629f1510cc82d40d25e47ce921982800be0529fac6f",
+    "size": 171895,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer3p1_a08c9333533bf63e",
+    "sha256": "fe2adfb87951fd293f4777f5d9d3ecbb1cd8f1a0e43ef9f113741db5aff1baf7",
+    "size": 169320,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer3p2_ac32e232b30a6e13",
+    "sha256": "075caaa900979ba17ae4ef46a3176334e59367db3ea133d3cfeaf774f04aa450",
+    "size": 170867,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer3p3_1ad848c551c047d3",
+    "sha256": "4aeb1a46d1f878a105a14ed0816361e0b1d46034a63f2a0399baa80820179950",
+    "size": 169774,
+    "kinds": {
+     "binary": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 8400
+   },
+   {
+    "key": "proj12_d34_layer4p0_f5ef8ea59e6410cd",
+    "sha256": "7913a99025946b74bea4bd50582ae4ef7d37b93a2ce7f2ac5330909afab2918b",
+    "size": 464762,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer4p1_7c6ab32ef69ce97c",
+    "sha256": "ce25ec55ce1c67ee1cdc1de03d48f55fde57deb42fbcc00333558f5320cc2a34",
+    "size": 474867,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer4p2_7948461ba17fcdce",
+    "sha256": "064395745368b06f494d4f0721a8e119b0d78b7a55d5338c75e5d91ba5edf36f",
+    "size": 472530,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer4p3_9d7df7abdc3e6e88",
+    "sha256": "30986fd9a7f9165e9197671068bc63992ab1c2d421a7f34ef2a4f1c12fc13f31",
+    "size": 472604,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer4p4_9de845add228e643",
+    "sha256": "86f497ebbfafd0218aead10010062842885ebb72eceb23709368cc0aa182eb16",
+    "size": 462082,
+    "kinds": {
+     "binary": 1365
+    },
+    "profiles": 1365,
+    "laws": 1365,
+    "atoms": 23465
+   },
+   {
+    "key": "proj12_d34_layer5p0_0693111878d9078b",
+    "sha256": "00fb18deb9ce90f70eec7bc1d3c7de5832b9e67464a3ae13356b0f442b93ce3f",
+    "size": 106225,
+    "kinds": {
+     "binary": 364
+    },
+    "profiles": 364,
+    "laws": 364,
+    "atoms": 5216
+   },
+   {
+    "key": "proj12_d34_layer5p1_9243ebb01f78913b",
+    "sha256": "6da4428d4db1997a9067a7cbf7e8815b18923cc0c79ebcfa8eb3ecd6c231447f",
+    "size": 101693,
+    "kinds": {
+     "binary": 364
+    },
+    "profiles": 364,
+    "laws": 364,
+    "atoms": 5216
+   },
+   {
+    "key": "proj12_d34_layer5p2_710ae8ffe0ab9408",
+    "sha256": "5c360e443ea0a915b2525522454a668517201f9b5383fe343407369f4596526e",
+    "size": 96503,
+    "kinds": {
+     "binary": 364
+    },
+    "profiles": 364,
+    "laws": 364,
+    "atoms": 5216
+   },
+   {
+    "key": "proj12_d34_layer5p3_81c3b779e3319875",
+    "sha256": "f23405c8e7b0821408735b84992602853fb64b7cdc406d6eb2583f5627e84c6c",
+    "size": 103072,
+    "kinds": {
+     "binary": 364
+    },
+    "profiles": 364,
+    "laws": 364,
+    "atoms": 5216
+   }
+  ],
+  "size": 7680480,
+  "profiles": 23653,
+  "laws": 24332,
+  "atoms": 392107
+ },
+ {
+  "d": 38,
+  "n": 13,
+  "b": "70079003/100000000",
+  "rows": [
+   {
+    "key": "proj13_d38_high39_5a81b964b8a79aa2",
+    "sha256": "6f5c88436744d051c75184d8c791cc1783bccb7325f6f8dc37d5ac2643294fba",
+    "size": 191,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 4
+   },
+   {
+    "key": "proj13_d38_high38_2876d69cdddd064c",
+    "sha256": "4a87ae18d13167e3505df1fe9025e31104c96215161cde1790f40951b4c7b5fe",
+    "size": 241,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 6
+   },
+   {
+    "key": "proj13_d38_high37_d0d8632bf73dfe5a",
+    "sha256": "132eba045c1b01e89cca1f8e387f11cb6caa0dfca4c7ac4adbf94fb0e7c820a0",
+    "size": 332,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high36_8ca14d71988fa6b2",
+    "sha256": "1b83a128c16b637d8af59b5288a8dae9dee3b54a0d7d276b48ade1484a3125a6",
+    "size": 330,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high35_2f05e73ef7de4304",
+    "sha256": "eb87b011ddb1dcab2c608defda8e3edf2e404ea093bef5a0517e04541b885363",
+    "size": 323,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high34_76d3c558606531d6",
+    "sha256": "f0963d5796158f1d7f0b1a6348f2df849d47970e1f8d81a55bd59b069d273bf8",
+    "size": 322,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high33_d69a270f6b010f05",
+    "sha256": "7e3a1fc081d0de6d4d159c3b6c11db98bb46178a949cfa6b2fe2a9e6185db454",
+    "size": 316,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high32_7896136af0433432",
+    "sha256": "7e245a03a626d11c81b792e7876884ac3a3974b6c3aec670615b94624cf43818",
+    "size": 320,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high31_d6e9829c245d7528",
+    "sha256": "e9225686c3b4aa0088139d2502365f822115e9b8d3ca48509b74bc40ff122fbd",
+    "size": 321,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high30_9b1b330704b9caf3",
+    "sha256": "c655eb6feb3ddd43932b82f70b500d739aa9591c54a9f969d03bcf11022dd0cf",
+    "size": 322,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d38_high29_f38dc9025e478270",
+    "sha256": "34be52b3fc03bb51611bff27cc053a7c77fc75411a705c69f95c39961b4bd001",
+    "size": 3889,
+    "kinds": {
+     "slots": 11
+    },
+    "profiles": 11,
+    "laws": 11,
+    "atoms": 111
+   },
+   {
+    "key": "proj13_d38_high28_6436fa148bb6549f",
+    "sha256": "d60e52a90146200fda65b987dbe73d709fbcf503a621b9e116c150015d85bc4b",
+    "size": 4266,
+    "kinds": {
+     "slots": 12
+    },
+    "profiles": 12,
+    "laws": 12,
+    "atoms": 122
+   },
+   {
+    "key": "proj13_d38_high27_018ad643b6903d85",
+    "sha256": "cc90aa8b14d71834bdb03a0436e4f725def57281c054c36c8c9f2593172bc0ab",
+    "size": 4487,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj13_d38_high26_d8b1aad9e31678c4",
+    "sha256": "20c65e259b928987127681d45a186393366b3f9d831ce936acfa43fdeb189b0f",
+    "size": 4934,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high25_0985ea8cd02e43ec",
+    "sha256": "0926869bcbaea67bf31daede15d547025b159223e313727d21ce98a528e4df6e",
+    "size": 4927,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high24_bf349a7aaabdb0e5",
+    "sha256": "69aec98b8ca96720497531b4c25d0d53505e4ab20a536c78d15ace2f27c3f2f7",
+    "size": 4955,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high23_e8496f0d85692ee3",
+    "sha256": "e009ac0331f4a884693546076245e7fae45d42cf7a865ee5f6510ec29eb2a087",
+    "size": 5003,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high22_680851790e5a9240",
+    "sha256": "d12a35b12cf7744d71fc486aa8d8133a32cc2a2f33eba52ff406615276c15d01",
+    "size": 5021,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high21_cd8a6b724a4a6f9b",
+    "sha256": "93369e5ded5adf0d3881bb92633761a45e5490a2b61f33252eb1521c633d2860",
+    "size": 5074,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high20_0292488b7ed312bf",
+    "sha256": "afb12e875aec025fcb458731b07f53e44f4f7b9056a1a287f46a94230ff7e02a",
+    "size": 5004,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high19_f97392d0e0f80e37",
+    "sha256": "1c1539ff10c04b769de422f712a0e97d194616c2e612921f5e36c80478e0cc2b",
+    "size": 4971,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high18_a574851368d366c8",
+    "sha256": "a7082660756ecf5bcbaf32de20666a55e7085440d3f1ff01f4942f3ca319c525",
+    "size": 4903,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high17_5f036bb073d8dacc",
+    "sha256": "d548cd33773e367c7ca6b11ff993b7eeb1feee813e2524b8ffa99a2f50d959f9",
+    "size": 4926,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d38_high16_798551f9fd38d85a",
+    "sha256": "0f1fd227255331c75af3e47dc7dc530c198901564c7a908253346243b9309e4d",
+    "size": 49754,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high15_944989f107084af3",
+    "sha256": "03321bec2641840f79ddde9d35732ca66b0e1c4c419c331d5c132018a3831d90",
+    "size": 49099,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high14_87105d31faa2e5e4",
+    "sha256": "d108f5d0205b854ae68a1fc26cce32b0c05f4281f6ab7d38d45c8304d3cf9688",
+    "size": 49563,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high13_8c882f5f22e580e1",
+    "sha256": "78f0100866aeb59d3cdf8ab2cb4ab0b9a7c9204df6dbc2ee7f5fbf4a0fd35a95",
+    "size": 50112,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high12_0d8f8cf3ae85a063",
+    "sha256": "13134fb0718f6ae5ccbfed40ad8bc6f36fa8a845c32f2d609f08f17017b2063f",
+    "size": 49787,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high11_a9fe6795dcdf71e7",
+    "sha256": "f31e6569ae511d8c10075521b993d2e781bca0b24fe22554ea9ee25213a2682e",
+    "size": 48991,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high10_903971b07eb507e1",
+    "sha256": "0146b0f8099c3c8a9a5ab8cb3b97f6de411bc948160e15b4a84d60cb58191605",
+    "size": 49947,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high9_a1feb8a17d591932",
+    "sha256": "75e63a30766dcd2d3c56decc98fd6c5d5c187729d877f0b3c5175f6ee3f34b7c",
+    "size": 50061,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high8_4562f4a7e3f78a0b",
+    "sha256": "28334cd2fc9ac1fde44f2b9436549a1af4cb502a7bf39a6b60b3db2d1232e2d0",
+    "size": 49991,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high7_77a20cb3a3a6815e",
+    "sha256": "a2eebfe0a463dd01d7b7f9ac756a43b500fb58b0a59815e65a5f3c679e40daa6",
+    "size": 48360,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high6_d19deb9377fbab86",
+    "sha256": "65a22e20282489abc659bdb0b225d6dfc629c523acd376750099d7b212162bb5",
+    "size": 48936,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high5_ee2cc3a774e906d9",
+    "sha256": "023870961002a9d40cd6af1894b66b69ebecb503b6d470199dce179e3c162fec",
+    "size": 50322,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d38_high4_0548eef9e27405a1",
+    "sha256": "fde4bf206bcf321f1b273f17bbf52e5d17be12002735a2dce7e4b4a91d7c8403",
+    "size": 326235,
+    "kinds": {
+     "slots": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 9520
+   },
+   {
+    "key": "proj13_d38_high3_e0ef2abc357ca2b2",
+    "sha256": "91aa41b1b08028f79899125ff45c7312c7e2c5aafe61c9a55864fe3b9d901e0c",
+    "size": 373900,
+    "kinds": {
+     "slots": 548,
+     "degree7": 10,
+     "degree6": 2
+    },
+    "profiles": 560,
+    "laws": 642,
+    "atoms": 10609
+   },
+   {
+    "key": "proj13_d38_high2_e3de9499784c7fe5",
+    "sha256": "62935d5a368e874232fc2ec79c4923f7338e3f30a21046c9f5aad670177a6cfe",
+    "size": 595311,
+    "kinds": {
+     "slots": 419,
+     "degree11": 49,
+     "degree9": 29,
+     "degree10": 28,
+     "degree12": 10,
+     "degree8": 15,
+     "degree13": 1,
+     "degree7": 8,
+     "degree6": 1
+    },
+    "profiles": 560,
+    "laws": 1214,
+    "atoms": 18703
+   },
+   {
+    "key": "proj13_d38_layer0p0_55642557ab3a36f9",
+    "sha256": "88e218d04859d4065986f8867af66466cd4adb2361e10ae8edb6cbafa6cdf384",
+    "size": 271939,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer0p1_21c0d4fc6f179daa",
+    "sha256": "64f0c66f73cd6c7e0793ae466ab74c92cfb421d47eb14adfad11229fd992605f",
+    "size": 276603,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer0p2_4ef9f2a3aed65a52",
+    "sha256": "195bd8d76eaa9cd0d9ff006ffec4647c715630dd0f51576dfaa894066e0356c3",
+    "size": 280589,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer0p3_85e0fa458df4f54f",
+    "sha256": "8b1953b0789fceca4f4f275f0fe2bcaa909b9e4aec1b6c0f4fa0e8e82e45d072",
+    "size": 330421,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer1p0_7f9f304e4abd14ed",
+    "sha256": "760bb9b72901eba0f6736e6f04645c5e7e7c9c667c90a87d2f66b6add54240cc",
+    "size": 211993,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer1p1_ff7461ff199085bc",
+    "sha256": "db33d066df9763dc8112d118d26385a4e9ec31b4465f7b16b7972cb9e55a6840",
+    "size": 211783,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer1p2_f860553b113d877d",
+    "sha256": "9b8ed82af59b86555d8ebec30b3626ea1f28e743aeb5135edd9c93f7d56a5d73",
+    "size": 215844,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer1p3_40bb4cb8abf7f2f0",
+    "sha256": "246bdde7fb7fa229928093d82239bb90c3115cf99710b5cecb0be8a8fcfb369e",
+    "size": 215433,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer2p0_473b2b5a9c5aab1d",
+    "sha256": "3d44b9ec1e1e2f706982ea035fc4f77d5f8a47dd53f37194041ebbcc2f5a5fb0",
+    "size": 239367,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer2p1_6a1e58bd27a93058",
+    "sha256": "a26e8f79bc6fd531879d514c53331169723e59fb249a70dd71978c057594df76",
+    "size": 239557,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d38_layer3p0_d913b673b7f7922a",
+    "sha256": "df8968ec1071c1b6d3e100d67089a7237f0876259925c179f2bf0f61b150770f",
+    "size": 935982,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer3p1_67ccbbe575f6de3f",
+    "sha256": "5daa6defceea6c7fdfea042baca3b1789af7131cc1c3ee9bf762ecb3d03f9932",
+    "size": 891255,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer3p2_9f6522c0a0a05260",
+    "sha256": "b999523be188520a6e4cad16dbf572698eae6e29f62f9b060d54f20b645a62b1",
+    "size": 936526,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer3p3_6b52f160a45d9e95",
+    "sha256": "e6d3897c3443b150639c4a274825706d18619c8e818edafcd5b844832ebdd08b",
+    "size": 948603,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer4p0_136bce5c196b9ec9",
+    "sha256": "91c1c83c4da8f2e86d9c720ca63580aad433c4bf5dae5392177891c34f91e2c3",
+    "size": 3832104,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer4p1_1173b2d23ac07ffe",
+    "sha256": "c3bb2c50e1b4f48a4db66707a31cb6d69b0b528a02c39ed81cde2a20749ba48e",
+    "size": 3866628,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer4p2_92975eccbadfab64",
+    "sha256": "409e10b9302975124e6a983aaf4637e4280389da2d564c22339ad96c8e6662b8",
+    "size": 3703011,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer4p3_18f915d33495bd7b",
+    "sha256": "2c6a9da5b58496532bebe508aeb5be68836c64fc8ef2fda35937ece68346cda7",
+    "size": 3834214,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer5p0_57dc0f7f46805eee",
+    "sha256": "b2bc647a0853e2b090030c2f75cfdfa46ed7b6debda35c494fbc30e6b023f9d1",
+    "size": 8097035,
+    "kinds": {
+     "binary": 11628
+    },
+    "profiles": 11628,
+    "laws": 11628,
+    "atoms": 256020
+   },
+   {
+    "key": "proj13_d38_layer5p1_a3f2bc9dfb925a19",
+    "sha256": "7044b220389f3d39d2b3b8124ceefda127f08ac196a528ef52f33a05f26782c2",
+    "size": 7902854,
+    "kinds": {
+     "binary": 11628
+    },
+    "profiles": 11628,
+    "laws": 11628,
+    "atoms": 256020
+   },
+   {
+    "key": "proj13_d38_layer5p2_20cf38eacbfb5230",
+    "sha256": "a6a999e6dc1b0b8ef6923c8616cd9530d367f95067a26ae043575c8a65672951",
+    "size": 7488133,
+    "kinds": {
+     "binary": 11628
+    },
+    "profiles": 11628,
+    "laws": 11628,
+    "atoms": 256020
+   },
+   {
+    "key": "proj13_d38_layer5p3_914a4c379d1f3568",
+    "sha256": "0ae4302457a621c1dc0a78f3c205c5e8667c6b49f8a6292276e156a156e5e4bd",
+    "size": 7781528,
+    "kinds": {
+     "binary": 11628
+    },
+    "profiles": 11628,
+    "laws": 11628,
+    "atoms": 256020
+   },
+   {
+    "key": "proj13_d38_layer5p4_98a618f94c6def12",
+    "sha256": "99cc6b53755a934d8f4ee949b5f51f2efb9b9b6e38b3e58f866ace25af1494db",
+    "size": 7722373,
+    "kinds": {
+     "binary": 11628
+    },
+    "profiles": 11628,
+    "laws": 11628,
+    "atoms": 256020
+   },
+   {
+    "key": "proj13_d38_layer6p0_98df717d772da732",
+    "sha256": "b4034289a0f1eee77e1ac6d40cd89f2f2a1efc1ae4c71958e9ecef67266383b4",
+    "size": 3686855,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer6p1_b7f7c3685628649b",
+    "sha256": "1b77424c00782af4b121f32e4552c3495e9d331238109e059634283051450fb2",
+    "size": 3768599,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer6p2_f066632230017bc5",
+    "sha256": "63651f6293bf358c10c5f375ecd600a26e94cc8e6f34d863551ae42cfdef5a1f",
+    "size": 3732104,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer6p3_33f83cd434edf769",
+    "sha256": "ac43a1fa0988637dfdc9e3a5376405315bbd5abd94c40a95b9d79be8ad3fad4c",
+    "size": 3641349,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer6p4_12b194465819a520",
+    "sha256": "f4ce3d3bd29e7d27b58c6572c968cfe9abbc3e94a467e7ea2ed392da9e68049c",
+    "size": 3894531,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer6p5_00d50e0134f15fc9",
+    "sha256": "3ad1ddb9af918acb62fe2e141f882fc75ad24998ea286e9d0b248206eb048c51",
+    "size": 3687697,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d38_layer7p0_dc121f065f409509",
+    "sha256": "11e158e4198691092d904e27e5bdd81c36eb10ffccdb82941f062f9cc0c55c76",
+    "size": 1147675,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer7p1_3affdd51fabeac9b",
+    "sha256": "9ff27c6a308ba44a94fa84aba9203f38165f6e7943f8e23dee562ba56fc3325c",
+    "size": 1392376,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer7p2_b99f0c1686a9f733",
+    "sha256": "399af0c64245a6a84ce6f5afa66b93d94310d97588638f0e2a6da8f806f3db56",
+    "size": 1369567,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d38_layer7p3_87c1514a8dda28ce",
+    "sha256": "f9b1fa2909118179ec724c23531ef770e39bee48d0d8908f87db57d208a4a653",
+    "size": 1139075,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   }
+  ],
+  "size": 89849350,
+  "profiles": 144506,
+  "laws": 145242,
+  "atoms": 2978902
+ },
+ {
+  "d": 39,
+  "n": 13,
+  "b": "17601003/25000000",
+  "rows": [
+   {
+    "key": "proj13_d39_high40_0c3fbeab4aa1d315",
+    "sha256": "436accc57c21304e188b3276ded3f0981f5f5b2c1f06577fa14d3ae423fbc4ef",
+    "size": 182,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 4
+   },
+   {
+    "key": "proj13_d39_high39_48c4a11b46ca9a47",
+    "sha256": "8a49a17d1d2fa440c6d07cb4b945e5d6bd56b1827447745a4f4f236209ff16c1",
+    "size": 238,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 6
+   },
+   {
+    "key": "proj13_d39_high38_bcb889b314872594",
+    "sha256": "6aa2e38494ad472d6dd3907cdb681b4581723b18ec4215719bd3fc44b84cfbc6",
+    "size": 326,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high37_b77d8e9b5dd1b0bc",
+    "sha256": "e1f83ce2ded8af3377c77cf995435dfe10ae8c280f7279c25dab862ebcf5b3af",
+    "size": 330,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high36_c60951be6424cdda",
+    "sha256": "0ceb1bc4e6cd09a44fc802deb82861449b32b0483c79664ae8edcb94fabcd9c3",
+    "size": 309,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high35_06a208293e66190f",
+    "sha256": "5f7a9c40595e2fa9e0fbc15c03293778097220045338ae07641a094c3951f79b",
+    "size": 303,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high34_eaa211796605f113",
+    "sha256": "d8b12c235afb11e16c5b80a733bc6c6eba8675e49d1bac6615488723af479397",
+    "size": 305,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high33_d450670fd99dbcbf",
+    "sha256": "c4298c13d646d308d3c3e99d6ad87fbbcb7f8d0adf5535fe71d7e791b10a5693",
+    "size": 310,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high32_4f2974f783cd2f00",
+    "sha256": "da844b7ee7353fbaff917d7988ff1aacb142e56beb75373ef36917de06471e4c",
+    "size": 323,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d39_high31_93746ea1d0ab6922",
+    "sha256": "5095eb151204fd875ff9c682671059e21dbdba991e83aa74db640bb42dcc3c0a",
+    "size": 3241,
+    "kinds": {
+     "slots": 10
+    },
+    "profiles": 10,
+    "laws": 10,
+    "atoms": 100
+   },
+   {
+    "key": "proj13_d39_high30_7bee8ef0c91c4f0a",
+    "sha256": "0a4ed0bdc1cdaf64c37373774fdd91a607d5d156a6fbcad31900cd35423f44db",
+    "size": 3703,
+    "kinds": {
+     "slots": 11
+    },
+    "profiles": 11,
+    "laws": 11,
+    "atoms": 111
+   },
+   {
+    "key": "proj13_d39_high29_154752eb629b7164",
+    "sha256": "4bae571f0b488aac2b8605cf26c3f94fe0e0835e9b06dc386ff0cb35b3f4d6c0",
+    "size": 4186,
+    "kinds": {
+     "slots": 12
+    },
+    "profiles": 12,
+    "laws": 12,
+    "atoms": 122
+   },
+   {
+    "key": "proj13_d39_high28_1ea9ddd509f2b0a6",
+    "sha256": "cc1df02de30de57d8e1e19cda2497265fb46b31fd0b7d2ccb10cc15b464d31c2",
+    "size": 4334,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj13_d39_high27_73f2c85eb20710b2",
+    "sha256": "7e25b0e92a7a5b65c4a4058ce19c3020f9e000f2e0566deff9ca545567737d19",
+    "size": 4786,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high26_f147c16374cb6f08",
+    "sha256": "a4e706f7693b2530c76e4dbbbd52e7259da796e914cc4b5623215a5e8fd8ccbd",
+    "size": 4720,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high25_7a3213509d323133",
+    "sha256": "1e1894242fb948813db562781b179746b15b467493411755d5364bb12f2d6ed7",
+    "size": 4933,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high24_1f0fbb299a57d203",
+    "sha256": "a86d619c740ea135f95fff2e84f080467154300ef3c2aaed7462cd7d4cd4b426",
+    "size": 4817,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high23_9bcb5d0d4f928d00",
+    "sha256": "44a07fdc42b358999b912d82ecb93531d9e691888177bbbde869376935f3bf9f",
+    "size": 4629,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high22_088a851a265edfc9",
+    "sha256": "14d29e1287c0b51d27562234e594a44ce8ba57eb9c9fa934d1af29e748a54c36",
+    "size": 4708,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high21_0528054b42b67a8b",
+    "sha256": "a0f657e11219cc3c4b8d2b80f0ddb7808118a2540b561ed9a4ce5920e8bb8620",
+    "size": 4895,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high20_e5bf9b07a4ba07ae",
+    "sha256": "6a854a4dc3cbd22fb6a48917bd78ab67cc8da7444d2a74d276f4e2d59742a258",
+    "size": 4762,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high19_ec76e45a84920352",
+    "sha256": "fc763ddc670a811635ba22d8332e62c72f6143e2259689f1c30fb1fe2f3c6cfb",
+    "size": 4849,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d39_high18_63927331d7bf3095",
+    "sha256": "400da3fdd9ea3826f3b7b95d7df0f7423f0a6ac368f2e91215fd2e9d5983a9ec",
+    "size": 47566,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high17_11bd49c4caf2cc2a",
+    "sha256": "47070baf6842e4fa9f7d0b1a0048e9d23f41030a31e4a2271efa5febbf1bdfae",
+    "size": 47769,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high16_1b1f972bce489e83",
+    "sha256": "ea07fcfa59ac4e8ca6af25a7fc9b70625b8d75bd1e81322820edec9d5df3db4f",
+    "size": 47059,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high15_4433f4123b259d9f",
+    "sha256": "7e1dda2745947122696ed36de8db12876f4d32ade9364ba9a23ac3bee3047b03",
+    "size": 46450,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high14_5db5290ddfd76b4a",
+    "sha256": "4bc7d6706cf964bc7dd50c352255e456ccb2c29fa9628f43fa60e68268eb7841",
+    "size": 47179,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high13_648e87fb7d9ce2a1",
+    "sha256": "6e6eae9d5ca9372cb21dddfbc24f9f964abfbf7b3d17fc2f60340cc5b4cff695",
+    "size": 46631,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high12_f4fbeadb68535cdc",
+    "sha256": "e237f1f59c5094bf01efc397da84be3e60d4cb98e182374796bb958f13b30bbb",
+    "size": 47462,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high11_b7444088c4d65c59",
+    "sha256": "e0e838dede62a23861bf610242e029dcec16ded166f3b505ba7d9b058860f32e",
+    "size": 47388,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high10_68408c09849275c3",
+    "sha256": "15b4917b4294920880b2f21366c6a3a9b2fcc59496cfff30f71e87fd8bf1bf5d",
+    "size": 47216,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high9_2a12df9b7e361cc8",
+    "sha256": "ecfa1749e03f2567da72808c31ef161bfbad0fc369b611de53663c9a1cedd613",
+    "size": 47707,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high8_8793ccbf598aa9d8",
+    "sha256": "d4e6f485a39849c2eff80d651afa25bd4c1d340199ee714ce2c30ec9f69b47ba",
+    "size": 46322,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high7_b64f2a2fc6f6ae55",
+    "sha256": "04c845ff44227f97694d7348bede9714d56fabd41a6aca5587db725a8ffade6a",
+    "size": 45874,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high6_2fbf25d4829f34f6",
+    "sha256": "3a32358c1e200da6e698e7f45488538581b60565418175bd1ae211ec39f78c45",
+    "size": 45985,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high5_891416979367b433",
+    "sha256": "953f74c3e0d32b0cd83664586122a19886b1c5238af07e1fc2bcf71d20664f3e",
+    "size": 46775,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d39_high4_4c8470e57b06ddf1",
+    "sha256": "95973f4d0daae5f4fa795b067b460b865147a22964fdf0af7a3e48a6433a9251",
+    "size": 299032,
+    "kinds": {
+     "slots": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 9520
+   },
+   {
+    "key": "proj13_d39_high3_e88bac9583240c41",
+    "sha256": "06f67c15b5340d77193d2eff06dd616284d9d1c6f4e8091fe0193446002c861c",
+    "size": 378509,
+    "kinds": {
+     "slots": 538,
+     "degree7": 15,
+     "degree8": 2,
+     "degree6": 4,
+     "degree9": 1
+    },
+    "profiles": 560,
+    "laws": 718,
+    "atoms": 11815
+   },
+   {
+    "key": "proj13_d39_high2_a44537ad79ac3a79",
+    "sha256": "8b873f4d111c5d9cb0cef76e78a77b88cd63f175f5702ac03337755a9c0ead73",
+    "size": 603251,
+    "kinds": {
+     "slots": 384,
+     "degree11": 64,
+     "degree9": 37,
+     "degree10": 29,
+     "degree13": 3,
+     "degree12": 7,
+     "degree8": 20,
+     "degree7": 15,
+     "degree6": 1
+    },
+    "profiles": 560,
+    "laws": 1361,
+    "atoms": 20932
+   },
+   {
+    "key": "proj13_d39_layer0p0_6aec31af5551b529",
+    "sha256": "228d12ca00a11216cac8989e7b98abc60c55fb9187c316ef3a55e86f92116ff9",
+    "size": 246454,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d39_layer0p1_230bcdf36420df88",
+    "sha256": "4a2668b3509b0374531cbe5fc18e7b039f7cf5b3d87573d6050df7e6779f5b48",
+    "size": 239175,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d39_layer0p2_4cf2b7d312ed7236",
+    "sha256": "17c2fdf410305fcccae4ca1bab8b3de82a323aacf9ad20b5506de61aba1d4ae1",
+    "size": 245973,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d39_layer0p3_8eb89d24218d13e0",
+    "sha256": "09c350142b0f02ee012dd70fb74a9cde022bba1a028e354b512c0bfe901dd174",
+    "size": 292129,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d39_layer1p0_dd8a54c244a713a8",
+    "sha256": "a76d2bc898e1b702e862d476f017394c062eb3410b5436a624c1f718eb49fafd",
+    "size": 781269,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer1p1_8ddd50b9c42ae115",
+    "sha256": "c703c3f61b62c27e92a77a5a738c04023ea8dd1ccd318f87e60231ccf3256832",
+    "size": 763955,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer1p2_e0da8a205976355e",
+    "sha256": "9a900c6f53ab1dd3e3b12fc4c8d6fda980203efe7b71a8d6bd57ab15508e47ff",
+    "size": 736571,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer1p3_bdb4563a48354e04",
+    "sha256": "c12cbdc0f8674dda475a87c16b47c5cc2cd7b80c3581b581024ba5590b6398d3",
+    "size": 758744,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer2p0_605ae2dbe1e984c7",
+    "sha256": "82149e33e8b6d5458c9ae6987a6963c1dd7f777721645854d77fe07181184356",
+    "size": 3717451,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer2p1_fe2709df59bf4618",
+    "sha256": "0de9e98964169b5cf82c766fbc5090de6a369db8871d03662f62a6618d431363",
+    "size": 3807375,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer2p2_b38fbe07897a1b5e",
+    "sha256": "fd584b14ba521a70f9986da442ffac6661d2f1e75067441116fff4387334d06d",
+    "size": 3834706,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer2p3_71449087d14aca40",
+    "sha256": "d3cf7ee2b0730198e965c7583a931a953269accc3cf2d07f63b71f6e2ea804e0",
+    "size": 3760933,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer2p4_c056ef5315b177c1",
+    "sha256": "92866a4e5bd7805b2db1876160c321ff687c14143459cdeafa3a48107d8e0a37",
+    "size": 3772986,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p0_92546e0963c89025",
+    "sha256": "ac9236e378dbf8c97b98739f55aa98b9f31d9817339cdde6d1c6a928947ff198",
+    "size": 3868379,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p1_3a410c0244bab696",
+    "sha256": "002beb002523d3218afe66dfabd4b7dd3a9eed697b5c43f2969d58754238585a",
+    "size": 4079927,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p2_a502b8507aeb34f2",
+    "sha256": "2b9c8fa7d571ea1798c3fb36cda478c1b8a3eb5daaa2fd11e1b1a82d24fd0414",
+    "size": 3835237,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p3_5dd77029596bc357",
+    "sha256": "6e701c1a261fd287ef88c5cf6b9c9e0072878721e17f47bdd1f0f8a7b63ca0fb",
+    "size": 3789518,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p4_880de8dd42194506",
+    "sha256": "9815f09f6af116886194eb4c43eb60b73055ad82e136df031f5ca4b0606a8df5",
+    "size": 3799891,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer3p5_31a76f9368fd8e1d",
+    "sha256": "6f64fc5547bcc486c9f0bbf327ae3b7c5ba741f4c9db015b68e27255833e2be6",
+    "size": 3739315,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d39_layer4p0_33f3d791616a2dd1",
+    "sha256": "0ba7774110be4f3264a617a193bed2606a20301d44feea9c12680fd74d527a57",
+    "size": 168586,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d39_layer4p1_9d6cfa6a38228360",
+    "sha256": "869069367bbcb6fb3294b36fc03fa246fbc34562f557a4dd3e5dafc70b923f7f",
+    "size": 173531,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d39_layer4p2_f57fc6ee905e2b58",
+    "sha256": "6ea16fe10dac703251c7b9524d06564591583155127e5f76f63746b2ef7b5c4f",
+    "size": 161475,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d39_layer4p3_a8c63aea4d90f02f",
+    "sha256": "f710aee89fc40cfa9f34586fe28b3acf09a52b702f90ed2db88c3eac581e4a8e",
+    "size": 164005,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d39_layer5p0_8c271391278e7351",
+    "sha256": "47083bced733bf94fddc8cfa1b7ce77eeb8ae6f8d2c8a9830a9a76b36121e600",
+    "size": 1272475,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer5p1_b06b93c2d689e7ad",
+    "sha256": "39a1bc51e9fc2423be9aa3e50fd931a4bde7cfebbceef1b7cc38452b7193d214",
+    "size": 1494152,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer5p2_5faebf97df359be4",
+    "sha256": "59d615de0647d1abfe8accd3b718776aabbe3c4599d1748aed7605c237ebd42a",
+    "size": 1485517,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d39_layer5p3_4a8c7c47f514f7a6",
+    "sha256": "e769fa08589fc987c82acbe59c09385943ae51ca789ab8562728667a6973c523",
+    "size": 1240706,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   }
+  ],
+  "size": 54229799,
+  "profiles": 90499,
+  "laws": 91458,
+  "atoms": 1797297
+ },
+ {
+  "d": 40,
+  "n": 13,
+  "b": "70750363/100000000",
+  "rows": [
+   {
+    "key": "proj13_d40_high41_76baa03de18e18d0",
+    "sha256": "af37b027202e022be579543d1ad61fe26e9b13d9d393b1257f26941a7061bf3d",
+    "size": 191,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 4
+   },
+   {
+    "key": "proj13_d40_high40_87367d33626d6fd1",
+    "sha256": "bec820799730e04921ea16fdc3e0dc8eb78e96089e5822124b1d52d3f3bb714c",
+    "size": 225,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 6
+   },
+   {
+    "key": "proj13_d40_high39_ac90d107d9567b56",
+    "sha256": "01f7920c352cff1cbf597165dd7804e53a59ff0fc4bb3f097bbff7215fb19b6d",
+    "size": 323,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high38_c5fb8b555b1ad116",
+    "sha256": "a236364e706a0c4bd770421fa472a93c523796766cf19e179a0893c95160b096",
+    "size": 322,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high37_c39dffba83ed9fda",
+    "sha256": "67f20e36d02f626d48b224c018d9edbd85de453b15793741d1bf9123f00191fa",
+    "size": 326,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high36_70341b372ec17a05",
+    "sha256": "9291f448aa605175d2993cd0cde289ebdf9c26c87b00672bdfa2612230e50dad",
+    "size": 310,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high35_23a025998dba86f4",
+    "sha256": "e26df32c37016d621d27dad0d02072d73b9bdaad3626e59b702b4dfd0b81c2e0",
+    "size": 315,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high34_3c775339bc1b3f1e",
+    "sha256": "a0e80971d029ef93550f12bbe02b3f2ba62934f88acec3c170902cd092daf35f",
+    "size": 312,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high33_644b554b02819986",
+    "sha256": "d30727a3ca9ba5019e6b01f6b5b2423d7696c7dd19122dde830bc1ce16ad9fb4",
+    "size": 313,
+    "kinds": {
+     "slots": 1
+    },
+    "profiles": 1,
+    "laws": 1,
+    "atoms": 7
+   },
+   {
+    "key": "proj13_d40_high32_52c403c4ab13c7dc",
+    "sha256": "bc7b10a87f2c83bf72d91014d8c85374e315f54c483c522ae0595f6b59c11d6e",
+    "size": 3243,
+    "kinds": {
+     "slots": 10
+    },
+    "profiles": 10,
+    "laws": 10,
+    "atoms": 100
+   },
+   {
+    "key": "proj13_d40_high31_7a8799d840f2355c",
+    "sha256": "e44a5cfa9d1ad816b6546e34bcc11cd3029031e246dc391ae919e5ed3d98353f",
+    "size": 3538,
+    "kinds": {
+     "slots": 11
+    },
+    "profiles": 11,
+    "laws": 11,
+    "atoms": 111
+   },
+   {
+    "key": "proj13_d40_high30_0b02ba23c0ceef72",
+    "sha256": "2b542878385d96a91585afc369496d3e850d7d33e2f9d03f7ee282b9b4a6cf63",
+    "size": 3918,
+    "kinds": {
+     "slots": 12
+    },
+    "profiles": 12,
+    "laws": 12,
+    "atoms": 122
+   },
+   {
+    "key": "proj13_d40_high29_472e65bd50fde604",
+    "sha256": "dcae8fc72d98921c6aaadfc4378d752aa3c23ccdb42a1586eb05dfda3891748c",
+    "size": 4127,
+    "kinds": {
+     "slots": 13
+    },
+    "profiles": 13,
+    "laws": 13,
+    "atoms": 133
+   },
+   {
+    "key": "proj13_d40_high28_ed8df3217d29cfe0",
+    "sha256": "bb4fb3b315139c2d46c51a72de9d57351b35bc04b39cc4846318f444a70405b5",
+    "size": 4522,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high27_1f8d0fda2c139984",
+    "sha256": "0554fa71983042c6c947323bd4f34f511c7e99e375c213358b2e48aa762ef5d4",
+    "size": 4554,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high26_9fca784f6ce03eec",
+    "sha256": "aa1b04c5ebb75e41ed53daea19d99d46e39ce0cccc241bceba58d28b14cc14e9",
+    "size": 4605,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high25_bd84e54f8f77d393",
+    "sha256": "fe4e93e2efd4cea6acd87ff5ff9cdac5ca597c963d32b38b7e5ed8c32682f05a",
+    "size": 4607,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high24_1fb357319b9c9180",
+    "sha256": "97d073b1897221012c20ba7c344db89beccaf643a681f1a84dd001d92aa62794",
+    "size": 4599,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high23_2937c5113fad82e1",
+    "sha256": "6eb2658c69c825acd55b447ea833d81f8a132a392bab0e9f7cfe541226e1a774",
+    "size": 4513,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high22_ec0aa99d655720f9",
+    "sha256": "5764f95edc676a2b4063e10728a319987345896b4166f6845b65d143c196e6b5",
+    "size": 4543,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high21_8813f234905f7d5f",
+    "sha256": "d037ff0ae0223315c98f5534d362239cc78edaaf84422c4508fff911d5298f49",
+    "size": 4628,
+    "kinds": {
+     "slots": 14
+    },
+    "profiles": 14,
+    "laws": 14,
+    "atoms": 144
+   },
+   {
+    "key": "proj13_d40_high20_2bee9f84cdec2d1b",
+    "sha256": "3060d53645186f72dcf62549e8c8669ed85635ef9f9a1f1214c1b879dedb5c70",
+    "size": 46850,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high19_83f5bf49c8318cda",
+    "sha256": "c478910b091c1e75046c1e0a7bed3501d36d5e90d9948fd13a19ecb5354a98fa",
+    "size": 47197,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high18_4f31dcc35f73d2b2",
+    "sha256": "f641117b4efe65fb1a52ac464f7a5ba2bf4185c3f60c03cd7b99857f8923e7bd",
+    "size": 47022,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high17_a682f57917ba488a",
+    "sha256": "7897f68c9e51effc1d2072ec00fef6062914d4a80fa909a706e2f7ca6450957f",
+    "size": 46436,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high16_790464053fccc932",
+    "sha256": "ce7eea1574e86446e6ad92406cb26e9367cf6273ff7b7f18f7435cdfc114860f",
+    "size": 46357,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high15_129f9c22ee87ad55",
+    "sha256": "e122313ac78050c5f0b6be6b2e5b67f5350989d7e225773d6f0d6beaef3ff42c",
+    "size": 47333,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high14_dc90ceedd5f8c0e8",
+    "sha256": "93f2ef54b07ff60108fa8fbf4d331dfcd45330f946b66cbb6e059b92cdc2245a",
+    "size": 46469,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high13_d828fb4cda26f50b",
+    "sha256": "9362dcedda0decd6437a7e5fbba4f65bbb50f76ba4825c2d34fb787c504f38c3",
+    "size": 47192,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high12_38579fb1aa1f895a",
+    "sha256": "28f1d0e0941f6555b4f0c0cf6c539f103c1998e8e0cd94a770f4be2eb075b401",
+    "size": 47672,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high11_5008fb9150277c6b",
+    "sha256": "830a9180dd81965c62bddd227d61cfe54323f04a274c356a1462c7214066c6bc",
+    "size": 46897,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high10_4b1194134a4011fe",
+    "sha256": "ab5249cb4428637ae9967cf6de8da340063bdaeab6fd42b12d23b8a6fe27d1f3",
+    "size": 48004,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high9_8df8e606a3901415",
+    "sha256": "e5be82a5a902b79765d33458ca617f2a1b315b11a4612c866886f079f4e02437",
+    "size": 47328,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high8_cbd86dcbe15b65cd",
+    "sha256": "5b758eb061ea2344d997a5a6434564b798c293989cc6ad4efc51fb3b3de9a4b5",
+    "size": 46554,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high7_86e4732cccd9a248",
+    "sha256": "3d6456d05998c6f6a3b8de06c1dbb2872146dc97a19476e7aedb80959a8d8a80",
+    "size": 46441,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high6_22bf738b6d99cc28",
+    "sha256": "ad02da189308c87e64ed8e1b1af735f3136eba5256142320affd7b95834d7b69",
+    "size": 45945,
+    "kinds": {
+     "slots": 105
+    },
+    "profiles": 105,
+    "laws": 105,
+    "atoms": 1434
+   },
+   {
+    "key": "proj13_d40_high5_3dedfc92394ee237",
+    "sha256": "62f9290802806f741f60b737eb6f0f0d4402a7d16153d33a17973b2876b9c2f4",
+    "size": 318368,
+    "kinds": {
+     "slots": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 9520
+   },
+   {
+    "key": "proj13_d40_high4_b0d66a4a3308ab69",
+    "sha256": "337f3d78d2e7d58b5e1f781077efa6e89c478b779ac441a476c895e933372dcb",
+    "size": 308880,
+    "kinds": {
+     "slots": 560
+    },
+    "profiles": 560,
+    "laws": 560,
+    "atoms": 9520
+   },
+   {
+    "key": "proj13_d40_high3_99b6437e55e1bed0",
+    "sha256": "03a2bc74a8367f48e13b309c8532af5a8abac3dec7f41eba23ff5e63528227cc",
+    "size": 443758,
+    "kinds": {
+     "slots": 523,
+     "degree7": 20,
+     "degree6": 9,
+     "degree9": 5,
+     "degree8": 2,
+     "degree5": 1
+    },
+    "profiles": 560,
+    "laws": 831,
+    "atoms": 13628
+   },
+   {
+    "key": "proj13_d40_high2_55ce6cbd812f544a",
+    "sha256": "9b8d5b4862efc7ba28cdec89bad7ee9c50cd446346d21717d0eed53bc1748764",
+    "size": 632934,
+    "kinds": {
+     "slots": 364,
+     "degree11": 61,
+     "degree10": 31,
+     "degree9": 45,
+     "degree13": 1,
+     "degree12": 6,
+     "degree8": 24,
+     "degree7": 21,
+     "degree6": 7
+    },
+    "profiles": 560,
+    "laws": 1422,
+    "atoms": 21949
+   },
+   {
+    "key": "proj13_d40_layer0p0_69c899fee08bb661",
+    "sha256": "b3837f2cc56651d5f7113ad2e288dde2acc7eec4dc8423a3f3dcef2783ca7f57",
+    "size": 249329,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer0p1_76c72d67a52f745d",
+    "sha256": "50d4ac0e058fbcdc837f09183a9a88254b65b043f370cdaee2f04095d2d55acc",
+    "size": 258198,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer0p2_6a5f52107dd3b6a9",
+    "sha256": "5725a3dd6be51155b63d7e87d418e87323715066909eff0f05072ce40a8461fb",
+    "size": 252361,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer0p3_2d856254682a0113",
+    "sha256": "d99eabc5d311ff9bdee5168eb490c4b9963679eb9026ff9f37bf69ba2d65862b",
+    "size": 293227,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer1p0_6741377dbe09f553",
+    "sha256": "bec18b586e2181045045de9d9173eff475f2914cd22427d024c7ef321bb21abf",
+    "size": 123613,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer1p1_43b4f70e70a1bcf8",
+    "sha256": "b1bfcc93df79683205ff9ba19f8d93e02dbe6ae29ec0afb9da5643c49dcb2e65",
+    "size": 128890,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer2p0_b9cd6cbdad8aa333",
+    "sha256": "22647dcfeb0e2320e2f96e23fae2439325ec080082da17461f349a47505ab67b",
+    "size": 214224,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer2p1_8aedb416d953be96",
+    "sha256": "8bf3c0579081eefdbe34e2591e8fcbcc63a10222ad9ad7a2300663f8902f0664",
+    "size": 210800,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer3p0_a459e521056c2850",
+    "sha256": "2b95793247bb80a4e03e0e45661dfebff6c317ff21b808f308f7e9bf5c11e538",
+    "size": 823439,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d40_layer3p1_ebed667ab2af268d",
+    "sha256": "879b68e6e8e6dc717c18166e58cc869fc7c952473c594f055e176ad572034c8d",
+    "size": 803577,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d40_layer3p2_16925b23453c9c48",
+    "sha256": "cbb0aa5dcfbb124d8d82d2eb14ca54b092dfa107836c0e687eaee4416ef09231",
+    "size": 835786,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d40_layer3p3_f5c48d1166fb5aa7",
+    "sha256": "39ffde9fdfec97f19e36054491be6c593a7b231d0093eabf093c641e85c077af",
+    "size": 847629,
+    "kinds": {
+     "binary": 1820
+    },
+    "profiles": 1820,
+    "laws": 1820,
+    "atoms": 32305
+   },
+   {
+    "key": "proj13_d40_layer4p0_7bab14297cf4b090",
+    "sha256": "fc870ed167582cc973016d65260063320d3208b0c2fc72b2d3bf45ea4ec626a3",
+    "size": 3193915,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer4p1_ef986da35f6cc6f9",
+    "sha256": "c9f5bf941ff58f22a5862544ac305883df82ea615fd6068db92b145b06bb72a5",
+    "size": 3243321,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer4p2_e6baf933aee2b797",
+    "sha256": "7ef701728f9075eec22316f0d511469bb316628ea17321107b0c38a7471d21e0",
+    "size": 3351857,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer4p3_0a2619064e1955a1",
+    "sha256": "45df26c8f3c6be7da74281d0a24e135ed10d5bbd3adf162c947fa9ed0fcbf2c9",
+    "size": 3193648,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer4p4_dd8365bb2661e0b8",
+    "sha256": "5e2cc4dcafbfd1b9fb4393fecfc3df4ddce5440b13da333a7bfafc1d6484ebd6",
+    "size": 3348682,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p0_a6bd29d10ba300a4",
+    "sha256": "4cb387b08e819119dc03166aea608892c34abe0e5c6373bd5cb4f477ec8f3e50",
+    "size": 3745158,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p1_7703de0fb1d5c63a",
+    "sha256": "11f6d9fcb299ab5eb0abe0badeeef93c513529dbf29d51b07391b37106df69f0",
+    "size": 3921067,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p2_5e2bab43ac41f441",
+    "sha256": "4628f384bf13a4c3b532161edb97cfefe62411e3e2231f24040fe1574960a245",
+    "size": 3645415,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p3_69c6deebd661cced",
+    "sha256": "708571afeac5aba52ebfc3e54b8dd81894950c225d9c38188665e0b3ba3404ae",
+    "size": 3598120,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p4_ce82f3963a189591",
+    "sha256": "a84375b572f3b0037f5766de8c052ab7319469e46d86a660841b89420b50d2dc",
+    "size": 3625142,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer5p5_1f75d94167c86304",
+    "sha256": "d4825a62d1e22f0c2ae20d135b297c9f70de73a416a0cea490b40d978e9640a1",
+    "size": 3651415,
+    "kinds": {
+     "binary": 6188
+    },
+    "profiles": 6188,
+    "laws": 6188,
+    "atoms": 127855
+   },
+   {
+    "key": "proj13_d40_layer6p0_7912aee29eda8d84",
+    "sha256": "d33de5f121484a11ac9357aea028efe24b6fa61bbf02eeeb2595605acd91c24f",
+    "size": 173693,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer6p1_f2609b22bbf86e0f",
+    "sha256": "14bb44e5db0b3c8b15a0f1c1bf72f9d52f9694079a9bab5fa741b7444796000e",
+    "size": 173625,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer6p2_cd2c59855d982e90",
+    "sha256": "f3e719db206cb062d58be23e1c1238bfdce7b67425ee956c32bffda8e0376a5b",
+    "size": 167323,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer6p3_585df6a44bed295c",
+    "sha256": "ac79056ac5d35d0a5dffec0baeb3338f87ef7dbaa49733f3f27ae8201f6f5ba7",
+    "size": 165705,
+    "kinds": {
+     "binary": 455
+    },
+    "profiles": 455,
+    "laws": 455,
+    "atoms": 6682
+   },
+   {
+    "key": "proj13_d40_layer7p0_c2037317b5c4a2ee",
+    "sha256": "2785086d12eb2478b6a6cf9828c79501fe461b7be6ce2ecf463cbd30525f7b90",
+    "size": 350720,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer7p1_7bc698c16a5ce7e2",
+    "sha256": "e5c8e8e2badab149c54f6efabbee1b85318e39c5346fa3f43a58d221de84067d",
+    "size": 420346,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer7p2_3d3020892fd269c0",
+    "sha256": "4f9f7c663d715280ea52b364bc104242e9dbccf58cdf804d8737ed43075dc60c",
+    "size": 436170,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   },
+   {
+    "key": "proj13_d40_layer7p3_e1c3921bbc2bba6f",
+    "sha256": "da6d7812c1ec689bbb24e3e42e404549b3b02194909b6d5810e9f624710ca458",
+    "size": 349909,
+    "kinds": {
+     "binary": 680
+    },
+    "profiles": 680,
+    "laws": 680,
+    "atoms": 10390
+   }
+  ],
+  "size": 48257975,
+  "profiles": 88860,
+  "laws": 89993,
+  "atoms": 1757421
+ }
+]

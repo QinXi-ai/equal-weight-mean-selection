@@ -1,0 +1,329 @@
+\section{Two adjacent layers explain each candidate}\label{sec:lower}
+
+Count before dividing by $n$. Write $x_i=n\pi_i$ for the \emph{target
+counts} and put the data points in the columns of $X$. Define
+\[
+ Q(x)=\diag x-xx^\top/n,\qquad
+ V_c=\tr(XQ(x)X^\top)=nV .
+\]
+The mean error vector is $X(K-x)/n$. Its squared length divided by
+$V$ is the excess. Multiplying the excess by $n$ gives
+$\norm{X(K-x)}^2/V_c$. The constants $b,B$ use this count scale.
+
+\subsection{Where the quadratic comes from}
+
+Start with two points, $0$ and $1$. Put mass $1/(2n)$ at $1$.
+The target count of ones is $1/2$, halfway between two integers.
+Both nearest integers give excess $1/(2n-1)$. For $n=1$ this
+already solves the problem. A random draw has expected squared error
+$V$, and the two-point example forces it. Assume $n\ge2$ from now on.
+
+The same idea works in higher dimensions. We place the target
+halfway in \emph{cost} between two ways of spending the budget.
+Fix an index $2\le p\le\min(n,\lfloor d/2\rfloor)$ and take $d$
+interchangeable tails with Gram matrix $I+\rho\ones\ones^\top$.
+The anchor is at zero. Each tail has target count $t$.
+For tail counts $k_i$ with sum $q$, the squared count error is
+\begin{equation}\label{eq:design}
+ \underbrace{\sum_i k_i(k_i-1)}_{\text{repeated tails}}
+ \ +\ \underbrace{dt^2+(1-2t)q+\rho(q-dt)^2}_{\text{cost of the total }q}.
+\end{equation}
+At a fixed $q\le d$, using different tails is best. The remaining
+cost is quadratic in $q$. For $\rho>0$ its minimum over integers
+is shared by $p-1$ and $p$ precisely when the two costs agree, or
+\[
+  1-2t=\rho(2dt-2p+1).
+\]
+Thus $p$ records the larger of two optimal numbers of distinct tails.
+
+To choose $t$, put $L=2dt-2p+1$ and $\rho=(1-2t)/L$.
+Work for the moment where $L>0$, $0<t<1/2$ and $dt<n$.
+The common minimum $N$ and the count variance are
+\[
+ N=dt^2+\rho[(dt)^2-p(p-1)],\qquad
+ V_c=dt(1-t/n)+\rho dt(1-dt/n).
+\]
+How large can $N/V_c$ be? Try to bound it by $B$. With
+$D=d-2p+1$ and $H=dB+p$, expansion gives
+\begin{align}
+ L(N-BV_c)
+  &=d[(1+B/n)D-2B(d-1)]t^2 \notag\\
+  &\quad+2(p-1)Ht-p(p-1). \label{eq:tangency}
+\end{align}
+We want the right side to be nonpositive and to touch zero.
+Its linear and constant terms suggest the exact square
+$-(p-1)(Ht-p)^2/p$. Matching the quadratic term gives the
+equation on the next page. The touching point is $t=p/H$.
+It remains to check that the root and the touching point are legal.
+
+\newpage
+\subsection{Choosing the right root}
+
+\begin{lemma}\label{lem:branch}
+Let $n\ge2$ and $s=n/(2n-1)$. For $2\le p\le n$, $2p\le d$, set
+$D=d-2p+1$ and $u=(d+1-p)/d$. The number $b_p$ in
+\eqref{eq:formula} is the unique root in $(s,u]$ of
+\begin{equation}\label{eq:root}
+ f_p(B)=(2-1/n)B-1-\frac{(p-1)(dB-p)^2}{pdD}=0 .
+\end{equation}
+Every such branch increases strictly with $d$. Hence the maximum
+$b_*=\max_p b_p$ is constant through dimension three and strictly
+increases at each dimension $d\ge4$.
+\end{lemma}
+
+\begin{proof}
+We have $ds>p$ and $s<u$, since
+$d(2n-1)(u-s)=d(n-1)-(p-1)(2n-1)\ge2n-p-1>0$.
+Now $f_p(s)<0$, $f_p(u)=u(1/p-1/n)\ge0$, and
+$f_p'(B)\ge2/p-1/n>0$ for $B\le u$.
+Solving the quadratic gives the smaller root in~\eqref{eq:formula}.
+
+Hold $B=b_p$ fixed. As the dimension varies continuously over $y\ge d$,
+\[
+ \frac{\mathrm d}{\mathrm dy}\frac{(yB-p)^2}{y(y-2p+1)}
+ =\frac{(yB-p)[2py-(2p-1)(yB+p)]}{y^2(y-2p+1)^2}>0 .
+\]
+Since $B\le(y+1-p)/y$, the bracket is at least $y-2p+1$.
+The old root makes the new $f_p$ negative, so the root increases.
+The first branch above $s$ appears at $d=4$.
+\end{proof}
+
+\subsection{Verifying the construction}\label{sec:construct}
+
+To check the square in~\eqref{eq:tangency}, subtract its proposed
+quadratic coefficient from the actual one. The difference is
+\[
+ d[(1+B/n)D-2B(d-1)]+\frac{p-1}{p}(dB+p)^2=-dD f_p(B).
+\]
+Thus $B=b_p$ gives the required square. Write $H=dB+p$,
+$W=2dp-(2p-1)H$.
+In the construction~\eqref{eq:shape}, $t=p/H$, $\rho=(dB-p)/W$.
+We have $W\ge D>0$, $0<t<1/2$, and $2dt-2p+1=W/H>0$.
+The anchor has positive mass. To see this, substitute
+$v=p(d-n)/(dn)<u$ in~\eqref{eq:root} to obtain
+\[
+ -dn^2D f_p(v)
+ =(d^2+d-2p)(n-p)^2+p(3d-2p-1)(n-p)+p(d-p)>0 .
+\]
+Thus $v<B$, which is equivalent to $dt<n$.
+
+At this target $N=BV_c$. Subtract it from~\eqref{eq:design}.
+For every count vector, including those with repetitions, we obtain
+\begin{equation}\label{eq:excess}
+ (k-t\ones)^\top G(k-t\ones)-BV_c
+ =\sum_i k_i(k_i-1)+\rho(q-p)(q-p+1).
+\end{equation}
+Both penalties are nonnegative on integers. They vanish together
+exactly for $p-1$ or $p$ distinct tails with all remaining copies
+at the anchor. Taking the best branch proves $nC(d,n)\ge b_*$.
+
+We optimized within a symmetric family. Both upper bounds below
+allow arbitrary Euclidean distances and arbitrary positive masses.
+
+\newpage
+\subsection{Why four selections have two worst examples}\label{sec:twoexamples}
+
+Return to $(d,n)=(9,4)$. Both $p=3$ and $p=4$ give $B=2/3$.
+Fix the number $q$ of selections outside the anchor.
+Taking different tails makes the first penalty in~\eqref{eq:excess}
+zero. The table gives the second penalty, the extra squared error on
+the count scale. The two zeros in each row are the two optimal layers.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Population &$\rho$& $q=0$ & $q=1$ & $q=2$ & $q=3$ & $q=4$\\
+\midrule
+One heavier vertex ($p=3$) & $1/3$ & $2$ & $2/3$ &
+  $\textcolor{sea}{\mathbf0}$ & $\textcolor{sea}{\mathbf0}$ & $2/3$ \\
+Regular simplex ($p=4$) & $1$ & $12$ & $6$ & $2$ &
+  $\textcolor{sea}{\mathbf0}$ & $\textcolor{sea}{\mathbf0}$ \\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+For $p=3$ we have $t=1/3$, $V_c=3$ and best squared error $BV_c=2$.
+For $p=4$ these numbers are $2/5$, $18/5$ and $12/5$. Dividing
+each error by $nV_c$ gives $1/6$, hence total loss ratio $7/6$.
+More generally, $p=n$ gives $B=(d+1-n)/d$, $\rho=1$,
+$t=n/(d+1)$ and the equally weighted regular simplex.
+
+In eight dimensions the regular simplex gives $1+5/32=1.15625$.
+The heavier anchor at $p=3$ raises the ratio to about $1.16152$.
+Section~\ref{sec:attain} will explain why no multiset gives this last
+ratio exactly.
+
+\section{From arbitrary data to a single simplex}\label{sec:upper}
+
+We prove the upper bound using the adjacent rounding theorem of
+Sun~\cite{sun}. The reduction below also underlies the equality
+classification and the certificate method in Section~\ref{sec:cert}.
+
+\subsection{Keep the mean and minimize the variance}\label{sec:reduce}
+
+On the original labels vary the weights, preserving their sum and
+mean, and minimize the second moment. A vertex solution has affinely
+independent support, since an affine dependence allows a perturbation in
+both directions. Hence at most $d+1$ points remain. Variance can only
+decrease. The best selection error can only increase as choices
+disappear. If the new variance vanishes, the original mean was itself a
+point, so the original selection error was zero.
+
+An extremal simplex exists for real masses. Apply the reduction to a
+maximizing sequence, center and scale to variance one, and take a
+subsequence with fixed support size and convergent weights. Points of
+positive limiting weight stay bounded, so we can make them converge as
+well. The contribution of a disappearing label to the mean has norm at
+most $\sqrt{\pi_i}$. The surviving population thus has mean zero and
+variance $V_*\le1$. Each of its finitely many selections was available
+along the sequence. Its minimum squared error $e_*$ therefore satisfies
+$e_*\ge C(d,n)>0$. This excludes $V_*=0$, and
+$e_*\le C(d,n)V_*\le C(d,n)$ forces equality. Reduce once more if needed.
+
+Independent sampling gives $nC(d,n)\le1$.
+Equality is impossible for $n\ge2$. On an extremizer every legal count
+would have positive sampling probability and hence be nearest. Splitting
+the budget between two different vertices gives at least three values
+of a strictly convex quadratic, which cannot all be equal.
+
+\newpage
+\subsection{What a law on counts can prove}\label{sec:moments}
+
+A \emph{law} is a probability distribution on legal count vectors. Put
+$M=\E[(K-x)(K-x)^\top]$. If
+\begin{equation}\label{eq:matrix}
+ M\preceq B Q(x),
+\end{equation}
+then $BQ(x)-M$ is positive semidefinite. Taking the trace against
+$X^\top X$ bounds the best excess by $B/n$ in every geometry.
+The matrix $M$ includes the squared bias. Requiring $\E K=x$ can be
+costly. With two labels and target $0<t<1/2$ for the first, an
+unbiased count has variance at least $t(1-t)$. Dividing by $t(1-t/n)$
+gives more than $s=n/(2n-1)$. Zero copies give less.
+
+\paragraph{A short proof for two selections in the plane.}
+The reduction leaves at most three points, or four in dimension three.
+Choose a heaviest point as the origin. Each other point $i$ is selected
+once with probability $4\pi_i/3$, in mutually exclusive events. Fill all
+remaining slots with the origin. These probabilities fit because the
+origin has mass at least $1/4$. On the nonorigin coordinates,
+$\E K=(2/3)x$ and $\E KK^\top=(2/3)\diag x$. Thus
+$M=(2/3)Q(x)$, also on the full matrix by zero row sums.
+Together with the two-point example this gives $F=4/3$.
+This is the heavy-point construction of Dewasurendra~\cite{pair}.
+
+\subsection{One law satisfies both stationarity equations}\label{sec:stationarity}
+
+Call a count vector \emph{nearest} if it minimizes the squared error.
+At an extremal simplex, small changes of both the shape and the
+population masses must leave some nearest count with no first-order
+gain. Combining these constraints gives a single law.
+
+\begin{lemma}\label{lem:stat}
+Let $B=nC(d,n)$ and take an extremal simplex with target $x$.
+Translate its circumcenter to zero, writing its columns as $Y=[y_i]$.
+There is a law on nearest counts of mean $m$ such that
+\begin{equation}\label{eq:stat}
+ M=BQ(x),\qquad Ym=(1+B/n)Yx .
+\end{equation}
+For $D_K=Y(K-x)$ it satisfies $\E K_iD_K=B x_i y_i$ and
+\begin{equation}\label{eq:exchange}
+ \E|\alpha K_i-\gamma K_j|\ge B(\alpha x_i+\gamma x_j)
+ \qquad(i\ne j,\ \alpha,\gamma\ge0).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take vertex $0$ as a temporary origin. Let $G$ be the positive definite
+Gram matrix of the other vertices relative to it, $t$ their targets, and
+$k$ their counts. The function
+\[
+ \min_k\bigl[(k-t)^\top G(k-t)
+       -B\tr\bigl(G(\diag t-tt^\top/n)\bigr)\bigr]
+\]
+has an interior maximum of zero in $(G,t)$. The convex hull of the
+joint gradients of the minimizing terms contains zero. Otherwise strict
+separation gives a direction increasing all of them, and the other
+finitely many terms have positive slack. The convex coefficients give
+one law. Differentiation in $G$ gives $M=BQ(x)$ on the tail block.
+Both matrices have zero row sums, so this is the full identity.
+Differentiation in $t$ gives
+\[
+ G[(1+B/n)t-\E k]=(B/2)\diag G .
+\]
+The circumcenter has coordinates $\tfrac12G^{-1}\diag G$, proving
+the second identity in~\eqref{eq:stat}. Thus
+$\E K_iD_K=YM e_i+x_iY(m-x)=Bx_iy_i$.
+
+Put $W=\alpha K_i-\gamma K_j$. If $W>0$ one can move a copy from
+$i$ to $j$. If $W<0$ one can move it back. Nearestness yields
+$2W\ip{D_K}{y_i-y_j}\le |W|\norm{y_i-y_j}^2$.
+Take expectations and use the equal norms of $y_i,y_j$.
+\end{proof}
+
+\newpage
+\subsection{A short route to the value}\label{sec:sun}
+
+The stationarity equations tell us which vector to round.
+The target $x$ describes the population. The mean $m$ describes the
+nearest selections. Rounding at $m$ lets us use an unbiased rounding
+theorem even though the law can be biased relative to $x$.
+
+We state the external result with the scaling used here. Sun's
+Theorem~1.2~\cite{sun} says that for at most $d+1$ unit columns $Y$
+and any nonnegative $m$ of integer sum $n$, some law of counts of sum
+$n$ has $\E K=m$, each $K_i\in\{\lfloor m_i\rfloor,\lceil m_i\rceil\}$,
+and
+\begin{equation}\label{eq:sun}
+ \E\norm{Y(K-m)}^2+\frac{b_*}{n+b_*}\norm{Ym}^2\le b_* n .
+\end{equation}
+Sun's index $j$ is $p-1$ here. Lemma~\ref{lem:branch} reduces the
+maximum over dimensions up to $d$ in that theorem to $b_*$.
+
+Normalize our extremal simplex to circumradius one, so
+$V_c=n-\norm{Yx}^2/n$. Write $B=nC(d,n)$ and take $m$ from
+Lemma~\ref{lem:stat}. For \emph{every} law of mean $m$, the relation
+$Ym=(1+B/n)Yx$ and the minimum count error $BV_c$ give
+\[
+ \E\norm{Y(K-m)}^2+\frac B{n+B}\norm{Ym}^2
+ =\E\norm{Y(K-x)}^2+\frac Bn\norm{Yx}^2
+ \ \ge\ Bn .
+\]
+If $B>b_*$, replacing $B$ by $b_*$ in the coefficient loses at most
+\[
+ \frac{n(B-b_*)}{(n+B)(n+b_*)}\,n^2 < n(B-b_*),
+\]
+because $\norm{Ym}\le n$. This contradicts~\eqref{eq:sun}.
+Thus $B=b_*$, completing Theorem~\ref{thm:value}.
+\hfill$\square$
+
+\subsection{A bound for data near a low-dimensional space}
+
+The formula can be useful even when the ambient dimension is large.
+Suppose the leading $r$ principal components of a dataset account for
+all but a fraction $\varepsilon$ of its variance, where $1\le r\le d$.
+The best selected loss ratio on this dataset is at most
+\[
+                      1+C(r,n)+\varepsilon .
+\]
+For instance, with four selections, if three components account for
+$99\%$ of the variance, this gives $1.21$ in any dimension.
+
+To see this, center the data and write a point as $(X,Y)$ in the
+leading and residual subspaces. Put $u=C(r,n)$. Among distributions
+$q$ on the same labels with $\E_q X=0$, minimize
+$u\E_q\norm{X}^2+(1+u)\E_q\norm{Y}^2$ at a vertex.
+Its value is at most $(u+\varepsilon)V$ and it uses at most $r+1$
+points. Even after multiplying the $Y$ coordinates by $\sqrt{1+1/u}$,
+these points span an affine space of dimension at most $r$.
+Set $\nu=\E_q Y$. By the definition of $u$, some selected average
+$(\widehat X,\widehat Y)$ satisfies
+\[
+ \norm{\widehat X}^2+(1+1/u)\norm{\widehat Y-\nu}^2
+ \le u\E_q\norm X^2+(1+u)\E_q\norm{Y-\nu}^2 .
+\]
+Use $\norm{\widehat Y}^2\le(1+1/u)\norm{\widehat Y-\nu}^2
++(1+u)\norm\nu^2$ to conclude.
+The argument chooses a selection on the original labels and controls
+both parts of its error. See Mishra~\cite[Section~9]{mishra}
+for limitations on residual variance guarantees.
